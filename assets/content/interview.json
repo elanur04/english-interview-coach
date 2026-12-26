@@ -1,0 +1,1790 @@
+[
+ {
+  "id": "hr",
+  "name": "Kendini anlat",
+  "description": "İK görüşmesinin ilk on dakikası",
+  "questions": [
+   {
+    "id": "intro",
+    "level": "A2",
+    "q": "Tell me about yourself.",
+    "tr": "Bana kendinden bahset.",
+    "points": [
+     {
+      "tr": "Kim olduğun ve ne okuduğun",
+      "any": [
+       "student",
+       "study",
+       "studying",
+       "university",
+       "engineer",
+       "graduate",
+       "öğrenci",
+       "mühendis",
+       "mezun"
+      ]
+     },
+     {
+      "tr": "İlgilendiğin alan",
+      "any": [
+       "interested",
+       "enjoy",
+       "love",
+       "focus",
+       "passion",
+       "seviyorum",
+       "ilgi",
+       "alan"
+      ]
+     },
+     {
+      "tr": "Yaptığın bir proje ya da iş",
+      "any": [
+       "project",
+       "built",
+       "developed",
+       "made",
+       "worked",
+       "app",
+       "proje",
+       "geliştirdim",
+       "yaptım"
+      ]
+     },
+     {
+      "tr": "Neden burada olduğun",
+      "any": [
+       "internship",
+       "looking for",
+       "want to",
+       "position",
+       "join",
+       "would like",
+       "staj",
+       "arıyorum",
+       "istiyorum"
+      ]
+     }
+    ],
+    "answer": "I am a final-year computer engineering student. I enjoy building applications and working with data. Last year, I built a mobile app with two friends, and I was responsible for the database. Now I am looking for an internship where I can work in a real team and improve my skills.",
+    "phrases": [
+     {
+      "en": "I am a final-year student in ...",
+      "tr": "... bölümü son sınıf öğrencisiyim"
+     },
+     {
+      "en": "I was responsible for ...",
+      "tr": "... kısmından ben sorumluydum"
+     }
+    ],
+    "answerTr": "Bilgisayar mühendisliği son sınıf öğrencisiyim. Uygulama geliştirmeyi ve veriyle çalışmayı seviyorum. Geçen yıl iki arkadaşımla bir mobil uygulama geliştirdim, veritabanından ben sorumluydum. Şimdi gerçek bir ekipte çalışabileceğim ve kendimi geliştirebileceğim bir staj arıyorum."
+   },
+   {
+    "id": "why-us",
+    "level": "B1",
+    "q": "Why do you want to work here?",
+    "tr": "Neden burada çalışmak istiyorsun?",
+    "points": [
+     {
+      "tr": "Şirket hakkında bildiğin bir şey",
+      "any": [
+       "your company",
+       "your product",
+       "your team",
+       "read",
+       "heard",
+       "use your",
+       "ürün",
+       "ekibiniz",
+       "şirket",
+       "okudum"
+      ]
+     },
+     {
+      "tr": "Bunun sana neden uyduğu",
+      "any": [
+       "because",
+       "interested",
+       "match",
+       "fit",
+       "same",
+       "area",
+       "grow",
+       "çünkü",
+       "alan",
+       "ilgi",
+       "uygun"
+      ]
+     },
+     {
+      "tr": "Ne katabileceğin",
+      "any": [
+       "help",
+       "contribute",
+       "bring",
+       "my skills",
+       "experience",
+       "katkı",
+       "yardım",
+       "deneyim"
+      ]
+     }
+    ],
+    "answer": "I use your product almost every week, and I like how simple it is. I read that your team works on data tools, which is the area I want to grow in. I think my experience with SQL and Python can help the team from the first month.",
+    "phrases": [
+     {
+      "en": "I read that your team ...",
+      "tr": "Ekibinizin ... yaptığını okudum"
+     },
+     {
+      "en": "This is the area I want to grow in.",
+      "tr": "Gelişmek istediğim alan bu."
+     }
+    ],
+    "answerTr": "Ürününüzü neredeyse her hafta kullanıyorum ve ne kadar sade olduğunu seviyorum. Ekibinizin veri araçları üzerinde çalıştığını okudum; bu, gelişmek istediğim alan. SQL ve Python deneyimimle ilk aydan itibaren ekibe katkı sağlayabileceğimi düşünüyorum."
+   },
+   {
+    "id": "strength",
+    "level": "B1",
+    "q": "What is your greatest strength?",
+    "tr": "En güçlü yönün ne?",
+    "points": [
+     {
+      "tr": "Tek ve net bir güçlü yön",
+      "any": [
+       "strength",
+       "good at",
+       "best",
+       "strong",
+       "güçlü",
+       "iyi olduğum"
+      ]
+     },
+     {
+      "tr": "Bunu gösteren bir örnek",
+      "any": [
+       "for example",
+       "for instance",
+       "once",
+       "last",
+       "when",
+       "project",
+       "örneğin",
+       "proje",
+       "geçen"
+      ]
+     },
+     {
+      "tr": "İşe nasıl yarayacağı",
+      "any": [
+       "help",
+       "useful",
+       "team",
+       "because",
+       "so",
+       "işe yara",
+       "ekip",
+       "katkı"
+      ]
+     }
+    ],
+    "answer": "My greatest strength is that I do not give up easily when I debug a problem. For example, in my last project our app was very slow, and I spent two days finding the reason. It was one missing index. I think this patience is useful in any software team.",
+    "phrases": [
+     {
+      "en": "My greatest strength is ...",
+      "tr": "En güçlü yönüm ..."
+     },
+     {
+      "en": "For example, in my last project ...",
+      "tr": "Örneğin son projemde ..."
+     }
+    ],
+    "answerTr": "En güçlü yönüm, bir sorunu çözerken kolay pes etmemem. Örneğin son projemde uygulamamız çok yavaştı ve nedenini bulmak için iki gün harcadım. Eksik olan tek bir indeksti. Bu sabrın her yazılım ekibinde işe yarayacağını düşünüyorum."
+   },
+   {
+    "id": "weakness",
+    "level": "B1",
+    "q": "What is your biggest weakness?",
+    "tr": "En zayıf yönün ne?",
+    "points": [
+     {
+      "tr": "Gerçek ama işi engellemeyen bir zayıflık",
+      "any": [
+       "weakness",
+       "difficult",
+       "hard for me",
+       "used to",
+       "not good",
+       "struggle",
+       "sometimes",
+       "zorlan",
+       "zayıf",
+       "bazen"
+      ]
+     },
+     {
+      "tr": "Bunun için ne yaptığın",
+      "any": [
+       "now",
+       "started",
+       "working on",
+       "practise",
+       "practice",
+       "improve",
+       "learn",
+       "artık",
+       "başladım",
+       "çalışıyorum"
+      ]
+     },
+     {
+      "tr": "Gördüğün ilerleme",
+      "any": [
+       "better",
+       "progress",
+       "improved",
+       "easier",
+       "since",
+       "faster",
+       "learn more",
+       "hızlan",
+       "daha çok",
+       "daha iyi",
+       "geliş"
+      ]
+     }
+    ],
+    "answer": "I sometimes find it difficult to ask for help, because I want to solve everything myself. I noticed that this costs time. Now I set a limit: if I am stuck for one hour, I ask a teammate. It has made me faster, and I learn more.",
+    "phrases": [
+     {
+      "en": "I noticed that ...",
+      "tr": "... olduğunu fark ettim"
+     },
+     {
+      "en": "Now I set a limit.",
+      "tr": "Artık kendime bir sınır koyuyorum."
+     }
+    ],
+    "answerTr": "Bazen yardım istemekte zorlanıyorum, çünkü her şeyi kendim çözmek istiyorum. Bunun zaman kaybettirdiğini fark ettim. Artık kendime bir sınır koyuyorum: bir saat takılırsam bir arkadaşıma soruyorum. Bu beni hızlandırdı ve daha çok öğreniyorum."
+   },
+   {
+    "id": "five-years",
+    "level": "B1",
+    "q": "Where do you see yourself in five years?",
+    "tr": "Beş yıl sonra kendini nerede görüyorsun?",
+    "points": [
+     {
+      "tr": "Gelişmek istediğin alan",
+      "any": [
+       "engineer",
+       "analyst",
+       "developer",
+       "data",
+       "software",
+       "area",
+       "field",
+       "mühendis",
+       "analist",
+       "geliştirici",
+       "alan"
+      ]
+     },
+     {
+      "tr": "Öğrenmek istediğin şey",
+      "any": [
+       "learn",
+       "improve",
+       "skills",
+       "experience",
+       "better",
+       "deneyim",
+       "öğren",
+       "geliş"
+      ]
+     },
+     {
+      "tr": "Bu işle bağlantısı",
+      "any": [
+       "internship",
+       "here",
+       "this",
+       "start",
+       "first step",
+       "team",
+       "staj",
+       "ilk adım",
+       "ekip"
+      ]
+     }
+    ],
+    "answer": "In five years, I would like to be a data engineer who can design a system from start to finish. To get there, I need real experience with large data and a good team. This internship would be the right first step for me.",
+    "phrases": [
+     {
+      "en": "In five years, I would like to be ...",
+      "tr": "Beş yıl içinde ... olmak isterim"
+     },
+     {
+      "en": "This would be the right first step.",
+      "tr": "Bu doğru bir ilk adım olur."
+     }
+    ],
+    "answerTr": "Beş yıl içinde bir sistemi baştan sona tasarlayabilen bir veri mühendisi olmak isterim. Bunun için büyük verilerle gerçek deneyim kazanmam ve iyi bir ekipte öğrenmem gerekiyor. Bu staj benim için doğru bir ilk adım olur."
+   },
+   {
+    "id": "your-questions",
+    "level": "B1",
+    "q": "Do you have any questions for us?",
+    "tr": "Bize sormak istediğin bir şey var mı?",
+    "points": [
+     {
+      "tr": "Ekip ya da günlük iş hakkında bir soru",
+      "any": [
+       "team",
+       "day",
+       "work",
+       "project",
+       "intern",
+       "ekip",
+       "gün",
+       "proje"
+      ]
+     },
+     {
+      "tr": "Gelişim ya da geri bildirim hakkında bir soru",
+      "any": [
+       "feedback",
+       "learn",
+       "mentor",
+       "grow",
+       "improve",
+       "geri bildirim",
+       "öğren",
+       "geliş"
+      ]
+     },
+     {
+      "tr": "Sonraki adımlar hakkında bir soru",
+      "any": [
+       "next step",
+       "hear",
+       "when",
+       "process",
+       "sonraki adım",
+       "süreç",
+       "ne zaman"
+      ]
+     }
+    ],
+    "answer": "Yes, I have three questions. What does a normal day look like for an intern in your team? How do you give feedback to interns? And what are the next steps in the process?",
+    "phrases": [
+     {
+      "en": "What does a normal day look like?",
+      "tr": "Normal bir gün nasıl geçiyor?"
+     },
+     {
+      "en": "What are the next steps?",
+      "tr": "Sonraki adımlar neler?"
+     }
+    ],
+    "answerTr": "Evet, üç sorum var. Ekibinizde bir stajyerin normal bir günü nasıl geçiyor? Stajyerlere geri bildirimi nasıl veriyorsunuz? Ve sürecin sonraki adımları neler, ne zaman haber alırım? Ayrıca ekibin şu an en çok hangi konuda zorlandığını merak ediyorum."
+   }
+  ]
+ },
+ {
+  "id": "project",
+  "name": "Projeler ve davranış",
+  "description": "Deneyimini örnekle anlatman istenir",
+  "questions": [
+   {
+    "id": "best-project",
+    "level": "B1",
+    "q": "Tell me about a project you are proud of.",
+    "tr": "Gurur duyduğun bir projeyi anlat.",
+    "points": [
+     {
+      "tr": "Projenin çözdüğü problem",
+      "any": [
+       "problem",
+       "help",
+       "users",
+       "need",
+       "because",
+       "people",
+       "sorun",
+       "yardım",
+       "insan",
+       "ihtiyaç"
+      ]
+     },
+     {
+      "tr": "Senin yaptığın kısım",
+      "any": [
+       "I built",
+       "I wrote",
+       "I developed",
+       "I designed",
+       "I was responsible",
+       "my part",
+       "I made",
+       "tasarladım",
+       "yazdım",
+       "geliştirdim",
+       "yaptım"
+      ]
+     },
+     {
+      "tr": "Kullandığın teknolojiler",
+      "any": [
+       "python",
+       "flutter",
+       "dart",
+       "java",
+       "sql",
+       "database",
+       "react",
+       "using",
+       "used",
+       "with",
+       "python",
+       "sql",
+       "flutter",
+       "veritabanı",
+       "java"
+      ]
+     },
+     {
+      "tr": "Sonuç ya da öğrendiğin şey",
+      "any": [
+       "result",
+       "learned",
+       "learnt",
+       "finally",
+       "now",
+       "faster",
+       "users",
+       "sonunda",
+       "sonuç",
+       "öğrendim",
+       "kullandı"
+      ]
+     }
+    ],
+    "answer": "I built a small app that helps students share lecture notes. I noticed that people were sending the same files again and again. I designed the database and wrote the backend in Python. In the end, our whole class used it during the exams, and I learned how important simple design is.",
+    "phrases": [
+     {
+      "en": "I noticed that people were ...",
+      "tr": "İnsanların ... yaptığını fark ettim"
+     },
+     {
+      "en": "In the end, ...",
+      "tr": "Sonunda ..."
+     }
+    ],
+    "answerTr": "Öğrencilerin ders notlarını paylaşmasına yardım eden küçük bir uygulama yaptım. İnsanların aynı dosyaları tekrar tekrar gönderdiğini fark etmiştim. Veritabanını ben tasarladım ve arka ucu Python ile yazdım. Sonunda bütün sınıf sınav döneminde kullandı ve sade tasarımın ne kadar önemli olduğunu öğrendim."
+   },
+   {
+    "id": "hard-problem",
+    "level": "B1",
+    "q": "Describe a difficult problem and how you solved it.",
+    "tr": "Zor bir problemi ve nasıl çözdüğünü anlat.",
+    "points": [
+     {
+      "tr": "Durum",
+      "any": [
+       "project",
+       "app",
+       "system",
+       "team",
+       "when",
+       "was",
+       "proje",
+       "uygulama",
+       "ekip"
+      ]
+     },
+     {
+      "tr": "Zorluk",
+      "any": [
+       "problem",
+       "difficult",
+       "hard",
+       "slow",
+       "bug",
+       "error",
+       "challenge",
+       "seconds",
+       "failed",
+       "sorun",
+       "zor",
+       "yavaş",
+       "saniye",
+       "hata"
+      ]
+     },
+     {
+      "tr": "Attığın adımlar",
+      "any": [
+       "first",
+       "then",
+       "after",
+       "tested",
+       "checked",
+       "searched",
+       "tried",
+       "önce",
+       "sonra",
+       "kontrol",
+       "denedim"
+      ]
+     },
+     {
+      "tr": "Sonuç",
+      "any": [
+       "finally",
+       "result",
+       "solved",
+       "fixed",
+       "worked",
+       "faster",
+       "less than",
+       "after that",
+       "in the end",
+       "sonunda",
+       "çözdüm",
+       "açıldı",
+       "hızlan"
+      ]
+     }
+    ],
+    "answer": "In my database project, one page took ten seconds to open. First, I checked the network, but it was fine. Then I looked at the query and saw that it read the whole table. I added an index, and the page opened in less than one second. After that, I started to test my queries with more data.",
+    "phrases": [
+     {
+      "en": "First, I checked ...",
+      "tr": "Önce ... kontrol ettim"
+     },
+     {
+      "en": "Then I saw that ...",
+      "tr": "Sonra ... olduğunu gördüm"
+     }
+    ],
+    "answerTr": "Veritabanı projemde bir sayfanın açılması on saniye sürüyordu. Önce ağı kontrol ettim, sorun yoktu. Sonra sorguya baktım ve bütün tabloyu okuduğunu gördüm. İndeks ekledim ve sayfa bir saniyeden kısa sürede açıldı. O günden sonra sorgularımı daha çok veriyle denemeye başladım."
+   },
+   {
+    "id": "conflict",
+    "level": "B2",
+    "q": "Tell me about a disagreement in your team.",
+    "tr": "Ekibinde yaşadığın bir anlaşmazlığı anlat.",
+    "points": [
+     {
+      "tr": "Anlaşmazlığın konusu",
+      "any": [
+       "disagree",
+       "different",
+       "wanted",
+       "opinion",
+       "idea",
+       "anlaşmazlık",
+       "farklı",
+       "istedi",
+       "fikir"
+      ]
+     },
+     {
+      "tr": "Karşı tarafı dinlediğin",
+      "any": [
+       "listen",
+       "understand",
+       "asked",
+       "point",
+       "explain",
+       "dinledim",
+       "anlat",
+       "sordum"
+      ]
+     },
+     {
+      "tr": "Ortak çözüm",
+      "any": [
+       "together",
+       "decided",
+       "agreed",
+       "solution",
+       "compromise",
+       "both",
+       "birlikte",
+       "karar verdik",
+       "anlaştık",
+       "çözüm"
+      ]
+     },
+     {
+      "tr": "Sonuç ya da ders",
+      "any": [
+       "result",
+       "learned",
+       "learnt",
+       "finally",
+       "better",
+       "sonunda",
+       "öğrendim"
+      ]
+     }
+    ],
+    "answer": "In a group project, my friend wanted to use a new framework, but I thought we did not have enough time to learn it. I asked him to explain the benefits, and I listened carefully. We decided to test both ideas for one day. In the end, we chose the simple solution, and I learned that a small test is better than a long discussion.",
+    "phrases": [
+     {
+      "en": "I asked him to explain ...",
+      "tr": "Ondan ... açıklamasını istedim"
+     },
+     {
+      "en": "We decided to test both ideas.",
+      "tr": "İki fikri de denemeye karar verdik."
+     }
+    ],
+    "answerTr": "Bir grup projesinde arkadaşım yeni bir framework kullanmak istedi, ben ise öğrenmek için yeterli zamanımız olmadığını düşünüyordum. Ondan faydalarını anlatmasını istedim ve dikkatle dinledim. İki fikri de bir gün denemeye karar verdik. Sonunda sade çözümü seçtik ve küçük bir denemenin uzun bir tartışmadan iyi olduğunu öğrendim."
+   },
+   {
+    "id": "failure",
+    "level": "B2",
+    "q": "Tell me about a time you failed.",
+    "tr": "Başarısız olduğun bir zamanı anlat.",
+    "points": [
+     {
+      "tr": "Ne olduğu",
+      "any": [
+       "failed",
+       "mistake",
+       "late",
+       "wrong",
+       "lost",
+       "missed",
+       "geç",
+       "hata",
+       "başarısız",
+       "kaybett"
+      ]
+     },
+     {
+      "tr": "Sorumluluğu aldığın",
+      "any": [
+       "I did not",
+       "my fault",
+       "my mistake",
+       "I should have",
+       "responsib",
+       "I forgot",
+       "benim hatam",
+       "sorumlu",
+       "yapmalıydım"
+      ]
+     },
+     {
+      "tr": "Öğrendiğin ve değiştirdiğin şey",
+      "any": [
+       "learned",
+       "learnt",
+       "now",
+       "since",
+       "changed",
+       "next time",
+       "o zamandan beri",
+       "öğrendim",
+       "artık"
+      ]
+     }
+    ],
+    "answer": "In my second year, I finished a project two days late. It was my mistake, because I started with the design and left the difficult part to the end. I told my teacher early and lost some points. Since then, I always start with the most uncertain part of a project.",
+    "phrases": [
+     {
+      "en": "It was my mistake.",
+      "tr": "Bu benim hatamdı."
+     },
+     {
+      "en": "Since then, I always ...",
+      "tr": "O zamandan beri hep ..."
+     }
+    ],
+    "answerTr": "İkinci sınıfta bir projeyi iki gün geç teslim ettim. Bu benim hatamdı, çünkü tasarımla başlayıp zor kısmı sona bıraktım. Hocama erkenden haber verdim ve biraz puan kaybettim. O zamandan beri her projeye en belirsiz kısımdan başlıyorum."
+   },
+   {
+    "id": "deadline",
+    "level": "B1",
+    "q": "How do you work under pressure or with a short deadline?",
+    "tr": "Baskı altında ya da kısa sürede nasıl çalışırsın?",
+    "points": [
+     {
+      "tr": "İşi parçalara ayırma ve öncelik",
+      "any": [
+       "plan",
+       "first",
+       "important",
+       "priorit",
+       "list",
+       "small",
+       "liste",
+       "önemli",
+       "öncelik",
+       "plan"
+      ]
+     },
+     {
+      "tr": "İletişim",
+      "any": [
+       "tell",
+       "talk",
+       "communicate",
+       "team",
+       "early",
+       "ask",
+       "ekib",
+       "söyle",
+       "haber"
+      ]
+     },
+     {
+      "tr": "Bir örnek",
+      "any": [
+       "for example",
+       "once",
+       "last",
+       "when",
+       "project",
+       "örneğin",
+       "geçen"
+      ]
+     }
+    ],
+    "answer": "I make a list and start with the most important task. If I see that something will be late, I tell my team early. For example, last term we had one week to finish a report. We cut two small features and delivered the main part on time.",
+    "phrases": [
+     {
+      "en": "I start with the most important task.",
+      "tr": "En önemli işten başlarım."
+     },
+     {
+      "en": "We delivered it on time.",
+      "tr": "Zamanında teslim ettik."
+     }
+    ],
+    "answerTr": "Bir liste yapar ve en önemli işten başlarım. Bir şeyin gecikeceğini görürsem ekibime erkenden söylerim. Örneğin geçen dönem bir raporu bitirmek için bir haftamız vardı. İki küçük özelliği çıkardık ve ana kısmı zamanında teslim ettik."
+   },
+   {
+    "id": "learn-new",
+    "level": "B1",
+    "q": "How do you learn a new technology?",
+    "tr": "Yeni bir teknolojiyi nasıl öğrenirsin?",
+    "points": [
+     {
+      "tr": "Kaynak seçimi",
+      "any": [
+       "documentation",
+       "course",
+       "tutorial",
+       "read",
+       "video",
+       "book",
+       "dokümantasyon",
+       "kurs",
+       "okur",
+       "video"
+      ]
+     },
+     {
+      "tr": "Uygulama yapma",
+      "any": [
+       "build",
+       "small project",
+       "practise",
+       "practice",
+       "try",
+       "write",
+       "yapar",
+       "küçük",
+       "dener"
+      ]
+     },
+     {
+      "tr": "Bir örnek",
+      "any": [
+       "for example",
+       "last",
+       "when",
+       "learned",
+       "learnt",
+       "örneğin",
+       "öğrendim"
+      ]
+     }
+    ],
+    "answer": "I read the official documentation first, but only the main parts. Then I build something small with it, because I learn best by doing. For example, I learned SQL by analysing data about my own spending.",
+    "phrases": [
+     {
+      "en": "I learn best by doing.",
+      "tr": "En iyi yaparak öğrenirim."
+     },
+     {
+      "en": "I read the official documentation first.",
+      "tr": "Önce resmî dokümantasyonu okurum."
+     }
+    ],
+    "answerTr": "Önce resmî dokümantasyonu okurum ama yalnızca temel bölümlerini. Sonra onunla küçük bir şey yaparım, çünkü en iyi yaparak öğrenirim. Örneğin SQL'i kendi harcamalarımla ilgili verileri analiz ederek öğrendim."
+   }
+  ]
+ },
+ {
+  "id": "cs",
+  "name": "Programlama temelleri",
+  "description": "Kavramı sade bir dille açıklaman beklenir",
+  "questions": [
+   {
+    "id": "oop",
+    "level": "B1",
+    "q": "What are the main ideas of object-oriented programming?",
+    "tr": "Nesne yönelimli programlamanın temel fikirleri neler?",
+    "points": [
+     {
+      "tr": "Sınıf ve nesne",
+      "any": [
+       "class",
+       "object",
+       "sınıf",
+       "nesne"
+      ]
+     },
+     {
+      "tr": "Kapsülleme",
+      "any": [
+       "encapsulation",
+       "hide",
+       "private",
+       "kapsül",
+       "gizle"
+      ]
+     },
+     {
+      "tr": "Kalıtım",
+      "any": [
+       "inheritance",
+       "inherit",
+       "extend",
+       "kalıtım"
+      ]
+     },
+     {
+      "tr": "Çok biçimlilik",
+      "any": [
+       "polymorphism",
+       "different ways",
+       "same method",
+       "çok biçimli"
+      ]
+     }
+    ],
+    "answer": "Object-oriented programming organizes code into classes and objects. The main ideas are encapsulation, inheritance, polymorphism and abstraction. Encapsulation hides the inner details of an object. Inheritance lets one class reuse another, and polymorphism lets different classes answer the same method in their own way.",
+    "phrases": [
+     {
+      "en": "The main ideas are ...",
+      "tr": "Temel fikirler şunlardır ..."
+     },
+     {
+      "en": "It lets one class reuse another.",
+      "tr": "Bir sınıfın başka bir sınıfı kullanmasını sağlar."
+     }
+    ],
+    "answerTr": "Nesne yönelimli programlama, kodu sınıflar ve nesneler halinde düzenler. Temel fikirleri kapsülleme, kalıtım, çok biçimlilik ve soyutlamadır. Kapsülleme nesnenin iç ayrıntılarını gizler. Kalıtım bir sınıfın diğerini yeniden kullanmasını, çok biçimlilik ise farklı sınıfların aynı metoda kendi yöntemiyle cevap vermesini sağlar."
+   },
+   {
+    "id": "array-list",
+    "level": "B1",
+    "q": "What is the difference between an array and a linked list?",
+    "tr": "Dizi ile bağlı liste arasındaki fark ne?",
+    "points": [
+     {
+      "tr": "Bellekteki yerleşim",
+      "any": [
+       "memory",
+       "next to each other",
+       "contiguous",
+       "node",
+       "pointer",
+       "link",
+       "bellek",
+       "yan yana",
+       "düğüm"
+      ]
+     },
+     {
+      "tr": "Erişim hızı",
+      "any": [
+       "access",
+       "index",
+       "fast",
+       "o(1)",
+       "constant",
+       "o(n)",
+       "eriş",
+       "sıra numara",
+       "yavaş"
+      ]
+     },
+     {
+      "tr": "Ekleme ve silme",
+      "any": [
+       "insert",
+       "add",
+       "delete",
+       "remove",
+       "insertion",
+       "ekle",
+       "sil"
+      ]
+     }
+    ],
+    "answer": "An array keeps its items next to each other in memory, so you can access any item directly by its index. A linked list is made of nodes, and each node points to the next one. Access is slower, because you have to walk through the list. However, adding an item at a known position is cheap in a linked list, while an array has to move the other items.",
+    "phrases": [
+     {
+      "en": "You can access any item directly.",
+      "tr": "Her öğeye doğrudan erişebilirsin."
+     },
+     {
+      "en": "However, ...",
+      "tr": "Buna karşılık ..."
+     }
+    ],
+    "answerTr": "Dizi, öğelerini bellekte yan yana tutar; bu yüzden sıra numarasıyla her öğeye doğrudan erişilir. Bağlı liste ise düğümlerden oluşur ve her düğüm bir sonrakini gösterir. Erişim daha yavaştır, çünkü listede yürümek gerekir. Buna karşılık bilinen bir yere eklemek bağlı listede ucuzdur, dizide diğer öğeleri kaydırmak gerekir."
+   },
+   {
+    "id": "big-o",
+    "level": "B2",
+    "q": "What is Big O notation, and why is it useful?",
+    "tr": "Big O gösterimi nedir, neden işe yarar?",
+    "points": [
+     {
+      "tr": "Girdi büyüdükçe artış",
+      "any": [
+       "grow",
+       "input",
+       "size",
+       "larger",
+       "increase",
+       "girdi",
+       "büyü",
+       "art"
+      ]
+     },
+     {
+      "tr": "Zaman ya da bellek",
+      "any": [
+       "time",
+       "memory",
+       "space",
+       "zaman",
+       "bellek"
+      ]
+     },
+     {
+      "tr": "Bir örnek",
+      "any": [
+       "for example",
+       "binary search",
+       "o(n)",
+       "o(log n)",
+       "loop",
+       "örneğin",
+       "ikili arama",
+       "o(n)"
+      ]
+     },
+     {
+      "tr": "Neden kullanıldığı",
+      "any": [
+       "compare",
+       "choose",
+       "better",
+       "scale",
+       "karşılaştır",
+       "seç"
+      ]
+     }
+    ],
+    "answer": "Big O notation describes how the time or memory of an algorithm grows as the input gets larger. For example, searching a list one by one is O(n), while binary search on a sorted list is O(log n). It is useful because we can compare two solutions without running them.",
+    "phrases": [
+     {
+      "en": "It describes how ... grows.",
+      "tr": "... nasıl arttığını anlatır."
+     },
+     {
+      "en": "We can compare two solutions.",
+      "tr": "İki çözümü karşılaştırabiliriz."
+     }
+    ],
+    "answerTr": "Big O gösterimi, girdi büyüdükçe bir algoritmanın zamanının ya da belleğinin nasıl arttığını anlatır. Örneğin bir listeyi tek tek aramak O(n), sıralı listede ikili arama O(log n)'dir. İki çözümü çalıştırmadan karşılaştırabildiğimiz için işe yarar."
+   },
+   {
+    "id": "stack-queue",
+    "level": "B1",
+    "q": "What is the difference between a stack and a queue?",
+    "tr": "Stack ile queue arasındaki fark ne?",
+    "points": [
+     {
+      "tr": "Stack: son giren ilk çıkar",
+      "any": [
+       "last in",
+       "lifo",
+       "last item",
+       "son giren"
+      ]
+     },
+     {
+      "tr": "Queue: ilk giren ilk çıkar",
+      "any": [
+       "first in",
+       "fifo",
+       "first item",
+       "ilk giren"
+      ]
+     },
+     {
+      "tr": "Kullanım örneği",
+      "any": [
+       "for example",
+       "undo",
+       "browser",
+       "print",
+       "task",
+       "call",
+       "örneğin",
+       "geri al",
+       "yazıcı"
+      ]
+     }
+    ],
+    "answer": "A stack is last in, first out: the last item you add is the first one you remove. A queue is first in, first out, like people waiting in a line. For example, an undo button uses a stack, and a print list uses a queue.",
+    "phrases": [
+     {
+      "en": "Last in, first out",
+      "tr": "Son giren ilk çıkar"
+     },
+     {
+      "en": "Like people waiting in a line",
+      "tr": "Sırada bekleyen insanlar gibi"
+     }
+    ],
+    "answerTr": "Stack'te son giren ilk çıkar: en son eklediğin öğeyi ilk alırsın. Queue'da ise ilk giren ilk çıkar, sırada bekleyen insanlar gibi. Örneğin geri al düğmesi stack, yazıcıdaki belge listesi queue kullanır."
+   },
+   {
+    "id": "process-thread",
+    "level": "B2",
+    "q": "What is the difference between a process and a thread?",
+    "tr": "Process ile thread arasındaki fark ne?",
+    "points": [
+     {
+      "tr": "Process'in kendi belleği",
+      "any": [
+       "own memory",
+       "separate memory",
+       "isolated",
+       "independent",
+       "kendi belleği",
+       "ayrı bellek"
+      ]
+     },
+     {
+      "tr": "Thread'lerin ortak belleği",
+      "any": [
+       "share",
+       "same memory",
+       "shared",
+       "paylaş",
+       "ortak"
+      ]
+     },
+     {
+      "tr": "Risk ya da maliyet",
+      "any": [
+       "race",
+       "faster",
+       "cheaper",
+       "crash",
+       "cost",
+       "careful",
+       "ucuz",
+       "dikkat",
+       "aynı anda"
+      ]
+     }
+    ],
+    "answer": "A process is a running program with its own memory. A thread is a smaller unit inside a process, and threads of the same process share memory. Threads are cheaper to create, but we have to be careful, because two threads can change the same data at the same time.",
+    "phrases": [
+     {
+      "en": "with its own memory",
+      "tr": "kendi belleği olan"
+     },
+     {
+      "en": "We have to be careful, because ...",
+      "tr": "Dikkatli olmalıyız çünkü ..."
+     }
+    ],
+    "answerTr": "Process, kendi belleği olan çalışan bir programdır. Thread, process'in içindeki daha küçük bir birimdir ve aynı process'in thread'leri belleği paylaşır. Thread oluşturmak daha ucuzdur ama dikkatli olmak gerekir, çünkü iki thread aynı veriyi aynı anda değiştirebilir."
+   },
+   {
+    "id": "testing",
+    "level": "B1",
+    "q": "Why do we write unit tests?",
+    "tr": "Neden unit test yazarız?",
+    "points": [
+     {
+      "tr": "Küçük parçaları doğrulama",
+      "any": [
+       "small",
+       "function",
+       "part",
+       "unit",
+       "küçük",
+       "parça",
+       "fonksiyon"
+      ]
+     },
+     {
+      "tr": "Hataları erken bulma",
+      "any": [
+       "bug",
+       "error",
+       "early",
+       "mistake",
+       "hata",
+       "erken"
+      ]
+     },
+     {
+      "tr": "Güvenle değişiklik yapma",
+      "any": [
+       "change",
+       "refactor",
+       "confident",
+       "safe",
+       "değiştir",
+       "güven"
+      ]
+     }
+    ],
+    "answer": "A unit test checks one small part of the code, usually a single function. It helps us find bugs early, before users see them. It also gives us confidence, because we can change the code and quickly see if we broke something.",
+    "phrases": [
+     {
+      "en": "It helps us find bugs early.",
+      "tr": "Hataları erken bulmamızı sağlar."
+     },
+     {
+      "en": "We can change the code safely.",
+      "tr": "Kodu güvenle değiştirebiliriz."
+     }
+    ],
+    "answerTr": "Unit test kodun küçük bir parçasını, genellikle tek bir fonksiyonu kontrol eder. Hataları kullanıcılardan önce, erkenden bulmamızı sağlar. Ayrıca güven verir, çünkü kodu değiştirip bir şeyi bozup bozmadığımızı hemen görebiliriz."
+   }
+  ]
+ },
+ {
+  "id": "db",
+  "name": "Veritabanı ve SQL",
+  "description": "Yazılım ve veri stajlarının ortak konusu",
+  "questions": [
+   {
+    "id": "joins",
+    "level": "B1",
+    "q": "What is the difference between an inner join and a left join?",
+    "tr": "Inner join ile left join arasındaki fark ne?",
+    "points": [
+     {
+      "tr": "Inner join: yalnızca eşleşenler",
+      "any": [
+       "match",
+       "both tables",
+       "both",
+       "eşleşen"
+      ]
+     },
+     {
+      "tr": "Left join: soldaki bütün satırlar",
+      "any": [
+       "all rows",
+       "every row",
+       "left table",
+       "all the rows",
+       "bütün satır",
+       "tüm satır"
+      ]
+     },
+     {
+      "tr": "Eşleşme yoksa null",
+      "any": [
+       "null",
+       "empty",
+       "missing",
+       "null",
+       "boş"
+      ]
+     }
+    ],
+    "answer": "An inner join returns only the rows that match in both tables. A left join returns all rows from the left table, even if there is no match. In that case, the columns of the right table are null. For example, I would use a left join to list all customers, including those without orders.",
+    "phrases": [
+     {
+      "en": "It returns only the rows that match.",
+      "tr": "Yalnızca eşleşen satırları döndürür."
+     },
+     {
+      "en": "even if there is no match",
+      "tr": "eşleşme olmasa bile"
+     }
+    ],
+    "answerTr": "Inner join yalnızca iki tabloda da eşleşen satırları döndürür. Left join ise eşleşme olmasa bile soldaki tablonun bütün satırlarını döndürür; bu durumda sağdaki sütunlar null olur. Örneğin siparişi olmayanlar dahil bütün müşterileri listelemek için left join kullanırım."
+   },
+   {
+    "id": "index",
+    "level": "B2",
+    "q": "What is a database index, and what is its cost?",
+    "tr": "Veritabanı indeksi nedir, bedeli nedir?",
+    "points": [
+     {
+      "tr": "Aramayı hızlandırır",
+      "any": [
+       "fast",
+       "search",
+       "find",
+       "speed",
+       "read",
+       "hızl",
+       "bul"
+      ]
+     },
+     {
+      "tr": "Tüm tabloyu okumayı önler",
+      "any": [
+       "whole table",
+       "all rows",
+       "without reading",
+       "book",
+       "every row",
+       "bütün tablo",
+       "kitap"
+      ]
+     },
+     {
+      "tr": "Yazmayı yavaşlatır",
+      "any": [
+       "write",
+       "insert",
+       "update",
+       "slower",
+       "ekleme",
+       "güncelle",
+       "yavaşlat"
+      ]
+     },
+     {
+      "tr": "Yer kaplar",
+      "any": [
+       "space",
+       "storage",
+       "disk",
+       "memory",
+       "yer kapla",
+       "disk"
+      ]
+     }
+    ],
+    "answer": "An index is a structure that helps the database find rows quickly, without reading the whole table. It is like the index at the back of a book. The cost is that it needs extra space, and every insert or update becomes slightly slower. So we add indexes only to columns that we search often.",
+    "phrases": [
+     {
+      "en": "without reading the whole table",
+      "tr": "bütün tabloyu okumadan"
+     },
+     {
+      "en": "The cost is that ...",
+      "tr": "Bedeli şu ki ..."
+     }
+    ],
+    "answerTr": "İndeks, veritabanının bütün tabloyu okumadan satırları hızla bulmasını sağlayan bir yapıdır. Kitabın arkasındaki dizine benzer. Bedeli fazladan yer kaplaması ve her ekleme ya da güncellemeyi biraz yavaşlatmasıdır. Bu yüzden yalnızca sık aradığımız sütunlara ekleriz."
+   },
+   {
+    "id": "normalization",
+    "level": "B2",
+    "q": "Why do we normalize a database?",
+    "tr": "Veritabanını neden normalize ederiz?",
+    "points": [
+     {
+      "tr": "Tekrarı azaltma",
+      "any": [
+       "repeat",
+       "duplicate",
+       "same data",
+       "redundan",
+       "once",
+       "bir kez",
+       "tekrar"
+      ]
+     },
+     {
+      "tr": "Tutarlılık",
+      "any": [
+       "consisten",
+       "update",
+       "wrong",
+       "one place",
+       "hata",
+       "tutarlı",
+       "güncelle"
+      ]
+     },
+     {
+      "tr": "Bedeli: daha çok join",
+      "any": [
+       "join",
+       "slower",
+       "read",
+       "denormali",
+       "join",
+       "yavaş"
+      ]
+     }
+    ],
+    "answer": "We normalize a database so that each piece of information is stored only once. This prevents duplicate data and mistakes when we update something. The cost is that we need more joins to read the data. That is why reporting systems sometimes keep some repeated data on purpose.",
+    "phrases": [
+     {
+      "en": "is stored only once",
+      "tr": "yalnızca bir kez saklanır"
+     },
+     {
+      "en": "on purpose",
+      "tr": "bilerek"
+     }
+    ],
+    "answerTr": "Veritabanını, her bilgi yalnızca bir kez saklansın diye normalize ederiz. Bu, tekrar eden veriyi ve güncelleme sırasındaki hataları önler. Bedeli, veriyi okurken daha çok join gerekmesidir. Bu yüzden raporlama sistemleri bazı verileri bilerek tekrarlı tutar."
+   },
+   {
+    "id": "sql-nosql",
+    "level": "B2",
+    "q": "When would you use SQL, and when NoSQL?",
+    "tr": "SQL'i ne zaman, NoSQL'i ne zaman kullanırsın?",
+    "points": [
+     {
+      "tr": "SQL: ilişkiler ve sabit şema",
+      "any": [
+       "relation",
+       "schema",
+       "structure",
+       "table",
+       "transaction",
+       "ilişki",
+       "tutarlı",
+       "şema"
+      ]
+     },
+     {
+      "tr": "NoSQL: esnek yapı ya da ölçek",
+      "any": [
+       "flexible",
+       "document",
+       "scale",
+       "change",
+       "json",
+       "large",
+       "esnek",
+       "değiş",
+       "dağıt",
+       "ölçek"
+      ]
+     },
+     {
+      "tr": "Bir örnek",
+      "any": [
+       "for example",
+       "for instance",
+       "bank",
+       "shop",
+       "log",
+       "chat",
+       "örneğin",
+       "banka"
+      ]
+     }
+    ],
+    "answer": "I would use a SQL database when the data has clear relations and must be consistent, for example in a banking system. I would consider NoSQL when the structure changes often or when we need to spread a lot of data over many servers, for example for logs. In most small projects, SQL is a safe first choice.",
+    "phrases": [
+     {
+      "en": "It depends on ...",
+      "tr": "... göre değişir"
+     },
+     {
+      "en": "It is a safe first choice.",
+      "tr": "Güvenli bir ilk tercihtir."
+     }
+    ],
+    "answerTr": "Verinin net ilişkileri varsa ve tutarlı olması gerekiyorsa, örneğin bir bankacılık sisteminde, SQL veritabanı kullanırım. Yapı sık değişiyorsa ya da çok veriyi birçok sunucuya dağıtmak gerekiyorsa, örneğin log kayıtlarında, NoSQL düşünürüm. Çoğu küçük projede SQL güvenli bir ilk seçimdir."
+   },
+   {
+    "id": "dirty-data",
+    "level": "B1",
+    "q": "How do you handle missing or wrong values in a dataset?",
+    "tr": "Bir veri kümesindeki eksik ya da hatalı değerlerle ne yaparsın?",
+    "points": [
+     {
+      "tr": "Önce nedenini anlama",
+      "any": [
+       "why",
+       "reason",
+       "understand",
+       "check",
+       "first",
+       "how many",
+       "neden",
+       "önce",
+       "kaç"
+      ]
+     },
+     {
+      "tr": "Seçenekler: silme ya da doldurma",
+      "any": [
+       "remove",
+       "delete",
+       "drop",
+       "fill",
+       "replace",
+       "median",
+       "average",
+       "sil",
+       "doldur",
+       "ortanca"
+      ]
+     },
+     {
+      "tr": "Kararı yazma ya da paylaşma",
+      "any": [
+       "document",
+       "note",
+       "write",
+       "tell",
+       "report",
+       "explain",
+       "not eder",
+       "rapor",
+       "yaz"
+      ]
+     }
+    ],
+    "answer": "First, I check how many values are missing and try to understand why. If only a few rows are affected, I may remove them. Otherwise, I may fill them, for example with the median. I always write down what I changed, so that other people can trust the result.",
+    "phrases": [
+     {
+      "en": "First, I check how many ...",
+      "tr": "Önce kaç tane ... olduğuna bakarım"
+     },
+     {
+      "en": "I write down what I changed.",
+      "tr": "Neyi değiştirdiğimi not ederim."
+     }
+    ],
+    "answerTr": "Önce kaç değerin eksik olduğuna bakar ve nedenini anlamaya çalışırım. Yalnızca birkaç satır etkileniyorsa silebilirim. Aksi halde örneğin ortancayla doldurabilirim. Neyi değiştirdiğimi her zaman not ederim ki başkaları sonuca güvenebilsin."
+   }
+  ]
+ },
+ {
+  "id": "web",
+  "name": "Web ve Git",
+  "description": "Günlük işin içinden sorular",
+  "questions": [
+   {
+    "id": "url",
+    "level": "B2",
+    "q": "What happens when you type a URL into a browser?",
+    "tr": "Tarayıcıya bir adres yazınca ne olur?",
+    "points": [
+     {
+      "tr": "DNS ile adresi bulma",
+      "any": [
+       "dns",
+       "ip address",
+       "ip",
+       "dns",
+       "ip adres"
+      ]
+     },
+     {
+      "tr": "Sunucuya bağlanma ve istek",
+      "any": [
+       "connect",
+       "request",
+       "http",
+       "tcp",
+       "bağlan",
+       "istek"
+      ]
+     },
+     {
+      "tr": "Sunucunun yanıtı",
+      "any": [
+       "response",
+       "html",
+       "returns",
+       "sends",
+       "yanıt",
+       "döndür"
+      ]
+     },
+     {
+      "tr": "Tarayıcının sayfayı çizmesi",
+      "any": [
+       "render",
+       "draw",
+       "show",
+       "display",
+       "css",
+       "çizer",
+       "göster"
+      ]
+     }
+    ],
+    "answer": "First, the browser asks DNS for the IP address of the site. Then it opens a secure connection to the server and sends an HTTP request. The server returns a response, usually an HTML file. Finally, the browser reads the HTML, loads the CSS and scripts, and draws the page.",
+    "phrases": [
+     {
+      "en": "First, ... Then, ... Finally, ...",
+      "tr": "Önce ... Sonra ... En son ..."
+     },
+     {
+      "en": "The server returns a response.",
+      "tr": "Sunucu bir yanıt döndürür."
+     }
+    ],
+    "answerTr": "Önce tarayıcı DNS'ten sitenin IP adresini öğrenir. Sonra sunucuya güvenli bir bağlantı açar ve HTTP isteği gönderir. Sunucu genellikle bir HTML dosyası olan yanıtı döndürür. Son olarak tarayıcı HTML'i okur, CSS ve betikleri yükler ve sayfayı çizer."
+   },
+   {
+    "id": "rest",
+    "level": "B1",
+    "q": "What is a REST API?",
+    "tr": "REST API nedir?",
+    "points": [
+     {
+      "tr": "İki yazılımın konuşması",
+      "any": [
+       "communicate",
+       "talk",
+       "client",
+       "server",
+       "two",
+       "istemci",
+       "sunucu",
+       "konuş"
+      ]
+     },
+     {
+      "tr": "Adresler ve kaynaklar",
+      "any": [
+       "resource",
+       "url",
+       "endpoint",
+       "address",
+       "kaynak",
+       "adres"
+      ]
+     },
+     {
+      "tr": "HTTP metotları",
+      "any": [
+       "get",
+       "post",
+       "put",
+       "delete",
+       "method",
+       "metot",
+       "get",
+       "post"
+      ]
+     }
+    ],
+    "answer": "A REST API lets a client and a server communicate over HTTP. Each resource, such as a user or an order, has its own URL. We use HTTP methods to say what we want: GET reads data, POST creates it, PUT or PATCH updates it, and DELETE removes it.",
+    "phrases": [
+     {
+      "en": "Each resource has its own URL.",
+      "tr": "Her kaynağın kendi adresi vardır."
+     },
+     {
+      "en": "It lets them communicate.",
+      "tr": "İletişim kurmalarını sağlar."
+     }
+    ],
+    "answerTr": "REST API, istemci ile sunucunun HTTP üzerinden konuşmasını sağlar. Kullanıcı ya da sipariş gibi her kaynağın kendi adresi vardır. Ne istediğimizi HTTP metotlarıyla söyleriz: GET veriyi okur, POST oluşturur, PUT ya da PATCH günceller, DELETE siler."
+   },
+   {
+    "id": "git-flow",
+    "level": "B1",
+    "q": "How do you use Git when you work in a team?",
+    "tr": "Ekipte çalışırken Git'i nasıl kullanırsın?",
+    "points": [
+     {
+      "tr": "Her iş için ayrı dal",
+      "any": [
+       "branch",
+       "dal"
+      ]
+     },
+     {
+      "tr": "Küçük ve anlamlı commit'ler",
+      "any": [
+       "commit",
+       "message",
+       "small",
+       "commit",
+       "küçük"
+      ]
+     },
+     {
+      "tr": "Pull request ve inceleme",
+      "any": [
+       "pull request",
+       "review",
+       "teammate",
+       "pull request",
+       "incele"
+      ]
+     },
+     {
+      "tr": "Birleştirme ya da çakışma",
+      "any": [
+       "merge",
+       "conflict",
+       "çakışma",
+       "birleştir"
+      ]
+     }
+    ],
+    "answer": "I create a new branch for each task and make small commits with clear messages. When I finish, I open a pull request and ask a teammate to review it. If there is a conflict, I update my branch and solve it locally. After the review, we merge it into the main branch.",
+    "phrases": [
+     {
+      "en": "I create a new branch for each task.",
+      "tr": "Her görev için yeni bir dal oluştururum."
+     },
+     {
+      "en": "I ask a teammate to review it.",
+      "tr": "Bir takım arkadaşımdan incelemesini isterim."
+     }
+    ],
+    "answerTr": "Her görev için yeni bir dal açar, açık mesajlı küçük commit'ler atarım. Bitirince pull request açar ve bir arkadaşımdan incelemesini isterim. Çakışma varsa dalımı güncelleyip kendi bilgisayarımda çözerim. İncelemeden sonra ana dala birleştiririz."
+   },
+   {
+    "id": "auth",
+    "level": "B2",
+    "q": "What is the difference between authentication and authorization?",
+    "tr": "Authentication ile authorization arasındaki fark ne?",
+    "points": [
+     {
+      "tr": "Authentication: kim olduğun",
+      "any": [
+       "who you are",
+       "identity",
+       "who the user",
+       "log in",
+       "login",
+       "password",
+       "kim olduğ",
+       "kimlik",
+       "parola"
+      ]
+     },
+     {
+      "tr": "Authorization: ne yapabildiğin",
+      "any": [
+       "allowed",
+       "permission",
+       "can do",
+       "access",
+       "rights",
+       "izin",
+       "izni",
+       "yapabil"
+      ]
+     },
+     {
+      "tr": "Bir örnek",
+      "any": [
+       "for example",
+       "admin",
+       "delete",
+       "like",
+       "örneğin",
+       "öğretmen"
+      ]
+     }
+    ],
+    "answer": "Authentication checks who you are, for example with an email and a password. Authorization checks what you are allowed to do. For example, every student can log in to the system, but only a teacher can change the grades.",
+    "phrases": [
+     {
+      "en": "It checks who you are.",
+      "tr": "Kim olduğunu kontrol eder."
+     },
+     {
+      "en": "what you are allowed to do",
+      "tr": "ne yapmaya iznin olduğu"
+     }
+    ],
+    "answerTr": "Authentication kim olduğunu kontrol eder, örneğin e-posta ve parolayla. Authorization ise neye iznin olduğunu kontrol eder. Örneğin her öğrenci sisteme giriş yapabilir ama notları yalnızca öğretmen değiştirebilir."
+   },
+   {
+    "id": "slow-page",
+    "level": "B2",
+    "q": "A page in your app is slow. How do you find the reason?",
+    "tr": "Uygulamanda bir sayfa yavaş. Nedenini nasıl bulursun?",
+    "points": [
+     {
+      "tr": "Önce ölçme",
+      "any": [
+       "measure",
+       "check",
+       "tool",
+       "profil",
+       "first",
+       "look at",
+       "ölç",
+       "önce"
+      ]
+     },
+     {
+      "tr": "Olası yerler: ağ, sorgu, arayüz",
+      "any": [
+       "network",
+       "query",
+       "database",
+       "render",
+       "image",
+       "server",
+       "ağ",
+       "sunucu",
+       "sorgu",
+       "veritabanı"
+      ]
+     },
+     {
+      "tr": "Düzeltip yeniden ölçme",
+      "any": [
+       "again",
+       "compare",
+       "fix",
+       "after",
+       "test",
+       "yeniden",
+       "düzelt"
+      ]
+     }
+    ],
+    "answer": "First, I measure it instead of guessing. I open the browser tools and see if the time is spent on the network, the server or the page itself. If the server is slow, I look at the database queries. After I fix one thing, I measure again to be sure that it really helped.",
+    "phrases": [
+     {
+      "en": "instead of guessing",
+      "tr": "tahmin etmek yerine"
+     },
+     {
+      "en": "I measure again to be sure.",
+      "tr": "Emin olmak için yeniden ölçerim."
+     }
+    ],
+    "answerTr": "Önce tahmin etmek yerine ölçerim. Tarayıcı araçlarını açar, zamanın ağda mı, sunucuda mı yoksa sayfanın kendisinde mi harcandığına bakarım. Sunucu yavaşsa veritabanı sorgularını incelerim. Tek bir şeyi düzelttikten sonra gerçekten işe yaradığından emin olmak için yeniden ölçerim."
+   }
+  ]
+ }
+]

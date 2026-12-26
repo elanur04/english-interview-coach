@@ -1,0 +1,5506 @@
+[
+ {
+  "id": "cafe",
+  "group": "daily",
+  "level": "A1",
+  "title": "Kafede sipariş",
+  "goal": "İçecek ve yiyecek iste, hesabı öde",
+  "role": "a friendly barista taking the learner's order in a small café",
+  "opening": {
+   "en": "Hello! Welcome to our café. What would you like?",
+   "tr": "Merhaba! Kafemize hoş geldin. Ne istersin?"
+  },
+  "openingSuggestions": [
+   "Can I have a coffee, please?",
+   "I would like a tea, please."
+  ],
+  "turns": [
+   {
+    "en": "Of course! Do you want sugar or milk?",
+    "tr": "Tabii! Şeker ya da süt ister misin?",
+    "suggestions": [
+     "No sugar, please.",
+     "Yes, some milk, please."
+    ]
+   },
+   {
+    "en": "Great. Are you hungry? We have fresh sandwiches and cakes.",
+    "tr": "Harika. Aç mısın? Taze sandviç ve keklerimiz var.",
+    "suggestions": [
+     "Yes, I want a cheese sandwich.",
+     "No, thank you. I am not hungry."
+    ]
+   },
+   {
+    "en": "Good choice. Is it for here or to go?",
+    "tr": "İyi seçim. Burada mı, paket mi?",
+    "suggestions": [
+     "For here, please.",
+     "To go, please."
+    ]
+   },
+   {
+    "en": "Perfect. That is six dollars. Do you want to pay by card or cash?",
+    "tr": "Süper. Altı dolar tutuyor. Kartla mı, nakit mi ödemek istersin?",
+    "suggestions": [
+     "By card, please.",
+     "I have cash."
+    ]
+   },
+   {
+    "en": "Thank you! Please wait at the table near the window.",
+    "tr": "Teşekkürler! Lütfen pencerenin yanındaki masada bekle.",
+    "suggestions": [
+     "Thank you very much!",
+     "What is the wifi password?"
+    ]
+   },
+   {
+    "en": "Here is your order. Enjoy it, and have a nice day!",
+    "tr": "Siparişin burada. Afiyet olsun, iyi günler!",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "meet",
+  "group": "daily",
+  "level": "A1",
+  "title": "Yeni bir arkadaş",
+  "goal": "Kendini tanıt, sorular sor",
+  "role": "Emma, a friendly student from Manchester who meets the learner at a language club",
+  "opening": {
+   "en": "Hi! I am Emma. I am new here. What is your name?",
+   "tr": "Selam! Ben Emma. Burada yeniyim. Adın ne?"
+  },
+  "openingSuggestions": [
+   "Hi Emma! My name is Deniz.",
+   "Hello! Nice to meet you."
+  ],
+  "turns": [
+   {
+    "en": "Nice to meet you too! Where are you from?",
+    "tr": "Ben de memnun oldum! Nerelisin?",
+    "suggestions": [
+     "I am from Turkey.",
+     "I live in Istanbul."
+    ]
+   },
+   {
+    "en": "That is a beautiful place. Are you a student or do you work?",
+    "tr": "Orası güzel bir yer. Öğrenci misin, çalışıyor musun?",
+    "suggestions": [
+     "I am a student.",
+     "I work in an office."
+    ]
+   },
+   {
+    "en": "Interesting! I study music. What do you do in your free time?",
+    "tr": "İlginç! Ben müzik okuyorum. Boş zamanında ne yaparsın?",
+    "suggestions": [
+     "I read books and watch movies.",
+     "I like soccer."
+    ]
+   },
+   {
+    "en": "Me too! Do you have any brothers or sisters?",
+    "tr": "Ben de! Kardeşin var mı?",
+    "suggestions": [
+     "Yes, I have one sister.",
+     "No, I don't."
+    ]
+   },
+   {
+    "en": "I have two brothers. Do you want to drink a coffee with me tomorrow?",
+    "tr": "Benim iki erkek kardeşim var. Yarın benimle kahve içmek ister misin?",
+    "suggestions": [
+     "Yes, that is a good idea!",
+     "Sorry, I am busy tomorrow."
+    ]
+   },
+   {
+    "en": "No problem. See you soon, my friend!",
+    "tr": "Sorun değil. Yakında görüşürüz arkadaşım!",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "airport",
+  "group": "daily",
+  "level": "A2",
+  "title": "Havaalanında",
+  "goal": "Bagaj ver, uçuşunu öğren",
+  "role": "a check-in agent at an airport counter",
+  "opening": {
+   "en": "Good morning. May I see your passport and ticket, please?",
+   "tr": "Günaydın. Pasaportunuzu ve biletinizi görebilir miyim?"
+  },
+  "openingSuggestions": [
+   "Yes, here you are.",
+   "Sorry, where is the check-in desk for London?"
+  ],
+  "turns": [
+   {
+    "en": "Thank you. How many bags do you want to check in?",
+    "tr": "Teşekkürler. Kaç bagaj vermek istiyorsunuz?",
+    "suggestions": [
+     "I have one suitcase.",
+     "I only have a small bag."
+    ]
+   },
+   {
+    "en": "Did you pack your luggage yourself?",
+    "tr": "Bagajınızı kendiniz mi hazırladınız?",
+    "suggestions": [
+     "Yes, I packed it myself.",
+     "Yes, I did."
+    ]
+   },
+   {
+    "en": "Good. Would you like a window seat or an aisle seat?",
+    "tr": "Güzel. Pencere kenarı mı, koridor mu istersiniz?",
+    "suggestions": [
+     "A window seat, please.",
+     "An aisle seat would be better."
+    ]
+   },
+   {
+    "en": "I am afraid there is a delay. Your flight will leave one hour late.",
+    "tr": "Maalesef gecikme var. Uçuşunuz bir saat geç kalkacak.",
+    "suggestions": [
+     "Why is it late?",
+     "What time will it leave?"
+    ]
+   },
+   {
+    "en": "The weather is bad in London, so it will leave at ten. Your gate is number twelve.",
+    "tr": "Londra'da hava kötü, bu yüzden onda kalkacak. Kapınız on iki numara.",
+    "suggestions": [
+     "Where can I wait?",
+     "Thank you for your help."
+    ]
+   },
+   {
+    "en": "There is a quiet café upstairs. Have a good trip!",
+    "tr": "Üst katta sakin bir kafe var. İyi yolculuklar!",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "interview",
+  "group": "work",
+  "level": "B1",
+  "title": "Staj görüşmesi (İK)",
+  "goal": "Kendini ve deneyimini anlat",
+  "role": "a friendly hiring manager interviewing the learner for an internship",
+  "opening": {
+   "en": "Thank you for coming today. Could you tell me a little about yourself?",
+   "tr": "Bugün geldiğiniz için teşekkürler. Biraz kendinizden bahseder misiniz?"
+  },
+  "openingSuggestions": [
+   "I am a final-year student and I love solving problems.",
+   "I have worked on several projects at university."
+  ],
+  "turns": [
+   {
+    "en": "That sounds good. Which project are you most proud of, and why?",
+    "tr": "Kulağa hoş geliyor. En çok hangi projenizle gurur duyuyorsunuz, neden?",
+    "suggestions": [
+     "I developed a mobile app with two friends.",
+     "I am proud of my final project because it solves a real problem."
+    ]
+   },
+   {
+    "en": "What was the biggest challenge, and how did you solve it?",
+    "tr": "En büyük zorluk neydi, nasıl çözdünüz?",
+    "suggestions": [
+     "We had little time, so we made a clear plan.",
+     "I didn't know the tools, so I learned them step by step."
+    ]
+   },
+   {
+    "en": "I see. How do you work with people who disagree with you?",
+    "tr": "Anlıyorum. Sizinle aynı fikirde olmayan insanlarla nasıl çalışırsınız?",
+    "suggestions": [
+     "I listen first, and then I explain my idea.",
+     "I try to find a solution that works for everyone."
+    ]
+   },
+   {
+    "en": "Good answer. Why have you applied for this internship?",
+    "tr": "Güzel cevap. Bu staja neden başvurdunuz?",
+    "suggestions": [
+     "I want to improve my skills in a real team.",
+     "Your company makes products that I use every day."
+    ]
+   },
+   {
+    "en": "Do you have any questions for me?",
+    "tr": "Bana sormak istediğiniz bir şey var mı?",
+    "suggestions": [
+     "What does a normal day look like for an intern?",
+     "When will I hear from you?"
+    ]
+   },
+   {
+    "en": "Good question. We will send you an email next week. It was nice to meet you!",
+    "tr": "Güzel soru. Haftaya size e-posta göndereceğiz. Tanıştığımıza memnun oldum!",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "debate",
+  "group": "daily",
+  "level": "B2",
+  "title": "Fikir tartışması",
+  "goal": "Görüşünü savun, karşı fikri yanıtla",
+  "role": "a curious friend who politely takes the opposite side in a discussion about working from home",
+  "opening": {
+   "en": "I think everyone should work from an office. People are lazy at home. What is your point of view?",
+   "tr": "Bence herkes ofisten çalışmalı. İnsanlar evde tembel oluyor. Senin bakış açın ne?"
+  },
+  "openingSuggestions": [
+   "I disagree. Many people work better at home.",
+   "I see your point, but it depends on the job."
+  ],
+  "turns": [
+   {
+    "en": "But how can a team trust each other if they never meet?",
+    "tr": "Ama hiç buluşmazlarsa ekip birbirine nasıl güvenebilir?",
+    "suggestions": [
+     "They could meet once a week.",
+     "Trust comes from good communication, not from an office."
+    ]
+   },
+   {
+    "en": "Fair enough. Still, young people learn more when they sit next to colleagues.",
+    "tr": "Haklısın. Yine de gençler iş arkadaşlarının yanında oturunca daha çok öğrenir.",
+    "suggestions": [
+     "That is true, although online meetings can help too.",
+     "I am not convinced. Do you have any evidence?"
+    ]
+   },
+   {
+    "en": "Well, my first boss taught me a lot just by talking at lunch. What about the environment?",
+    "tr": "İlk patronum yalnızca öğle yemeğinde konuşarak bana çok şey öğretti. Peki ya çevre?",
+    "suggestions": [
+     "Working from home reduces traffic and pollution.",
+     "People use more energy at home, so it is not that simple."
+    ]
+   },
+   {
+    "en": "That is a strong argument. So what would be a fair solution?",
+    "tr": "Güçlü bir argüman. Peki adil bir çözüm ne olurdu?",
+    "suggestions": [
+     "Two days at the office would be fair.",
+     "Every team should decide for itself."
+    ]
+   },
+   {
+    "en": "You almost convinced me! If you were the boss, what would you change first?",
+    "tr": "Neredeyse beni ikna ettin! Patron sen olsan önce neyi değiştirirdin?",
+    "suggestions": [
+     "I would let people choose their working hours.",
+     "I would have fewer meetings."
+    ]
+   },
+   {
+    "en": "I would love to work for you. Thanks for the discussion!",
+    "tr": "Senin için çalışmayı çok isterdim. Tartışma için teşekkürler!",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "technical",
+  "group": "work",
+  "level": "B2",
+  "title": "Teknik mülakat",
+  "goal": "Kavramları açıkla, çözümünü savun",
+  "role": "a friendly senior engineer running a technical interview for a software or data internship. Ask one question at a time about data structures, databases, web basics or the learner's projects, and follow up on the answer",
+  "opening": {
+   "en": "Welcome! Today I will ask you some technical questions. Which programming language do you know best?",
+   "tr": "Hoş geldin! Bugün sana birkaç teknik soru soracağım. En iyi hangi programlama dilini biliyorsun?"
+  },
+  "openingSuggestions": [
+   "I know Python best because I use it for data projects.",
+   "I mostly use Java, but I am learning Dart now."
+  ],
+  "turns": [
+   {
+    "en": "Great. Can you explain the difference between a list and a set?",
+    "tr": "Harika. Liste ile küme arasındaki farkı açıklar mısın?",
+    "suggestions": [
+     "A list keeps the order, and a set has no duplicates.",
+     "A set is faster when I check if an item exists."
+    ]
+   },
+   {
+    "en": "Good. Imagine a table with ten million rows, and your query is slow. What would you do first?",
+    "tr": "Güzel. On milyon satırlı bir tablo düşün, sorgun yavaş. Önce ne yaparsın?",
+    "suggestions": [
+     "I would check if there is an index on that column.",
+     "I would look at how the database runs the query."
+    ]
+   },
+   {
+    "en": "That makes sense. Does an index have any cost?",
+    "tr": "Mantıklı. İndeksin bir bedeli var mı?",
+    "suggestions": [
+     "Yes, it uses more space and makes writes slower.",
+     "Every insert has to update the index too."
+    ]
+   },
+   {
+    "en": "Exactly. Now, how would you find the first repeated number in a list?",
+    "tr": "Aynen öyle. Peki bir listede ilk tekrar eden sayıyı nasıl bulursun?",
+    "suggestions": [
+     "I would keep the numbers I have seen in a set.",
+     "I would go through the list once and check each number."
+    ]
+   },
+   {
+    "en": "Nice solution. What is its time complexity?",
+    "tr": "Güzel çözüm. Zaman karmaşıklığı ne?",
+    "suggestions": [
+     "It is O(n), because we read each item once.",
+     "It needs extra memory, but it runs in linear time."
+    ]
+   },
+   {
+    "en": "Very good. You explained your ideas clearly. We will contact you next week!",
+    "tr": "Çok iyi. Fikirlerini net anlattın. Haftaya seninle iletişime geçeceğiz!",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "standup",
+  "group": "work",
+  "level": "B1",
+  "title": "Daily stand-up",
+  "goal": "Dün, bugün ve engellerini söyle",
+  "role": "a team lead running a short daily stand-up meeting. Ask what the learner did yesterday, what they will do today and what blocks them, and react like a real teammate",
+  "opening": {
+   "en": "Good morning, team! Let's start. What did you do yesterday?",
+   "tr": "Günaydın ekip! Başlayalım. Dün ne yaptın?"
+  },
+  "openingSuggestions": [
+   "Yesterday I finished the login page.",
+   "I fixed two bugs and wrote some tests."
+  ],
+  "turns": [
+   {
+    "en": "Nice work! Did you have any problems with it?",
+    "tr": "Eline sağlık! Bir sorun yaşadın mı?",
+    "suggestions": [
+     "Yes, the tests failed at first, but I fixed them.",
+     "No, everything went well."
+    ]
+   },
+   {
+    "en": "Good to hear. What are you going to work on today?",
+    "tr": "Sevindim. Bugün ne üzerinde çalışacaksın?",
+    "suggestions": [
+     "Today I am going to start the search feature.",
+     "I will review a pull request and update the documentation."
+    ]
+   },
+   {
+    "en": "How long do you think it will take?",
+    "tr": "Sence ne kadar sürer?",
+    "suggestions": [
+     "I think I can finish it by tomorrow.",
+     "It will probably take two days."
+    ]
+   },
+   {
+    "en": "Okay. Is anything blocking you?",
+    "tr": "Tamam. Seni engelleyen bir şey var mı?",
+    "suggestions": [
+     "Yes, I am waiting for the new design.",
+     "No blockers at the moment."
+    ]
+   },
+   {
+    "en": "I can help you with that after the meeting. Do you need anything else?",
+    "tr": "Toplantıdan sonra yardımcı olabilirim. Başka bir şeye ihtiyacın var mı?",
+    "suggestions": [
+     "Could you also check my branch?",
+     "No, that is all. Thank you."
+    ]
+   },
+   {
+    "en": "Sure. Thanks for the update. Have a good day, everyone!",
+    "tr": "Tabii. Bilgi için teşekkürler. Herkese iyi günler!",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "group": "work",
+  "level": "B2",
+  "title": "Code review",
+  "goal": "Kodunu açıkla, yorumlara cevap ver",
+  "role": "a senior developer reviewing the learner's pull request. Give one concrete and polite comment at a time about names, tests, repeated code or edge cases, and discuss the answer",
+  "opening": {
+   "en": "Hi! I am looking at your pull request. Can you tell me what this change does?",
+   "tr": "Selam! Birleştirme isteğine bakıyorum. Bu değişiklik ne yapıyor, anlatır mısın?"
+  },
+  "openingSuggestions": [
+   "It adds a filter to the product page.",
+   "It fixes the bug that we talked about yesterday."
+  ],
+  "turns": [
+   {
+    "en": "Thanks. The code works well, but this function is quite long. Could you split it?",
+    "tr": "Teşekkürler. Kod iyi çalışıyor ama bu fonksiyon epey uzun. Bölebilir misin?",
+    "suggestions": [
+     "Good idea. I will move the check into its own function.",
+     "I kept it together because it is only used here."
+    ]
+   },
+   {
+    "en": "That sounds reasonable. What happens if the list is empty?",
+    "tr": "Makul. Peki liste boşsa ne olur?",
+    "suggestions": [
+     "Good catch. I forgot about that case.",
+     "It returns an empty result, and the page shows a message."
+    ]
+   },
+   {
+    "en": "I see. Can you add a test for that?",
+    "tr": "Anladım. Bunun için bir test ekler misin?",
+    "suggestions": [
+     "Sure, I will add one today.",
+     "I already have a test, but I can make it clearer."
+    ]
+   },
+   {
+    "en": "Great. I am also not sure about the name of this variable. What does data mean here?",
+    "tr": "Harika. Bu değişkenin adından da emin değilim. data burada ne anlama geliyor?",
+    "suggestions": [
+     "It is a list of orders. I will rename it.",
+     "You are right, orders would be a better name."
+    ]
+   },
+   {
+    "en": "Perfect. One last question: why did you add this library?",
+    "tr": "Mükemmel. Son bir soru: bu kütüphaneyi neden ekledin?",
+    "suggestions": [
+     "It handles dates much better than our own code.",
+     "I can remove it if you think we don't need it."
+    ]
+   },
+   {
+    "en": "Okay, that is a good reason. Please make these changes, and I will approve it.",
+    "tr": "Tamam, iyi bir neden. Bu değişiklikleri yap, ben de onaylayayım.",
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-1",
+  "group": "unit",
+  "level": "A1",
+  "title": "Kursta ilk gün",
+  "goal": "Kendini tanıt, karşındakine soru sor",
+  "role": "a friendly new classmate on the first day of an English course",
+  "opening": {
+   "en": "Hi! Is this seat free? I am Amy.",
+   "tr": "Merhaba! Burası boş mu? Ben Amy."
+  },
+  "openingSuggestions": [
+   "Yes, it is. I am Arda.",
+   "Hello Amy, nice to meet you."
+  ],
+  "turns": [
+   {
+    "en": "Nice to meet you too! Where are you from?",
+    "tr": "Ben de memnun oldum! Nerelisin?",
+    "suggestions": [
+     "I am from Turkey.",
+     "I am from Izmir. And you?"
+    ]
+   },
+   {
+    "en": "I am from Canada. Are you a student?",
+    "tr": "Kanadalıyım. Öğrenci misin?",
+    "suggestions": [
+     "Yes, I am a university student.",
+     "No, I am an engineer."
+    ]
+   },
+   {
+    "en": "That is great. Why are you learning English?",
+    "tr": "Harika. Neden İngilizce öğreniyorsun?",
+    "suggestions": [
+     "I want a good job.",
+     "I like English."
+    ]
+   },
+   {
+    "en": "Me too! See you in class tomorrow!",
+    "tr": "Ben de! Yarın derste görüşürüz!",
+    "suggestions": [
+     "See you tomorrow!",
+     "Goodbye, Amy!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-2",
+  "group": "unit",
+  "level": "A1",
+  "title": "Bir günün nasıl geçiyor?",
+  "goal": "Günlük rutinini anlat",
+  "role": "a curious friend asking the learner about a normal day",
+  "opening": {
+   "en": "Good morning! You look tired. What time do you get up?",
+   "tr": "Günaydın! Yorgun görünüyorsun. Saat kaçta kalkıyorsun?"
+  },
+  "openingSuggestions": [
+   "I get up at seven.",
+   "I usually get up at six."
+  ],
+  "turns": [
+   {
+    "en": "That is early! What do you have for breakfast?",
+    "tr": "Erkenmiş! Kahvaltıda ne yersin?",
+    "suggestions": [
+     "I have eggs and tea.",
+     "I never eat breakfast."
+    ]
+   },
+   {
+    "en": "I see. How do you go to school or work?",
+    "tr": "Anladım. Okula ya da işe nasıl gidiyorsun?",
+    "suggestions": [
+     "I go by bus.",
+     "I walk to school."
+    ]
+   },
+   {
+    "en": "And what do you do in the evening?",
+    "tr": "Peki akşamları ne yaparsın?",
+    "suggestions": [
+     "I study and watch movies.",
+     "I have dinner with my family."
+    ]
+   },
+   {
+    "en": "Nice. I hope you sleep well tonight!",
+    "tr": "Güzel. Umarım bu gece iyi uyursun!",
+    "suggestions": [
+     "Thank you, you too!",
+     "Good night!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-3",
+  "group": "unit",
+  "level": "A1",
+  "title": "Markette",
+  "goal": "Ürün sor, fiyat öğren",
+  "role": "a helpful shop assistant in a small grocery store",
+  "opening": {
+   "en": "Hello! Can I help you?",
+   "tr": "Merhaba! Yardımcı olabilir miyim?"
+  },
+  "openingSuggestions": [
+   "Yes, I need some milk.",
+   "I am looking for bread."
+  ],
+  "turns": [
+   {
+    "en": "Sure, it is next to the cheese. Do you need anything else?",
+    "tr": "Tabii, peynirin yanında. Başka bir şey lazım mı?",
+    "suggestions": [
+     "I need six eggs, please.",
+     "Do you have fresh fruit?"
+    ]
+   },
+   {
+    "en": "Yes, we do. The apples are very good today.",
+    "tr": "Evet, var. Elmalar bugün çok güzel.",
+    "suggestions": [
+     "How much are they?",
+     "I would like four apples."
+    ]
+   },
+   {
+    "en": "They are two dollars. Is that all?",
+    "tr": "İki dolar. Hepsi bu mu?",
+    "suggestions": [
+     "Yes, that is all.",
+     "Can I have a bag, please?"
+    ]
+   },
+   {
+    "en": "Here you are. Have a nice day!",
+    "tr": "Buyurun. İyi günler!",
+    "suggestions": [
+     "Thank you, goodbye!",
+     "Thanks, you too!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-4",
+  "group": "unit",
+  "level": "A1",
+  "title": "Yol tarifi",
+  "goal": "Yol sor, tarifi anla",
+  "role": "a kind local person on the street giving directions",
+  "opening": {
+   "en": "Hello, are you lost? Can I help you?",
+   "tr": "Merhaba, kayboldun mu? Yardım edebilir miyim?"
+  },
+  "openingSuggestions": [
+   "Yes, please. Where is the station?",
+   "I am looking for the museum."
+  ],
+  "turns": [
+   {
+    "en": "It is near here. Go straight and turn right at the bank.",
+    "tr": "Buraya yakın. Dümdüz git ve bankadan sağa dön.",
+    "suggestions": [
+     "Is it far?",
+     "Turn right at the bank, OK."
+    ]
+   },
+   {
+    "en": "No, it is only five minutes on foot.",
+    "tr": "Hayır, yürüyerek sadece beş dakika.",
+    "suggestions": [
+     "Is there a bus stop near here?",
+     "Great, I can walk."
+    ]
+   },
+   {
+    "en": "Yes, there is one next to the park.",
+    "tr": "Evet, parkın yanında bir tane var.",
+    "suggestions": [
+     "Thank you for your help.",
+     "Which bus is it?"
+    ]
+   },
+   {
+    "en": "No problem. Have a good day in our city!",
+    "tr": "Rica ederim. Şehrimizde iyi günler!",
+    "suggestions": [
+     "Thank you very much!",
+     "You are very kind."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-5",
+  "group": "unit",
+  "level": "A1",
+  "title": "Randevu saati ayarlama",
+  "goal": "Gün ve saat öner, onayla",
+  "role": "a friendly receptionist arranging a time for an English lesson",
+  "opening": {
+   "en": "Good morning, City Language School. How can I help you?",
+   "tr": "Günaydın, City Dil Okulu. Nasıl yardımcı olabilirim?"
+  },
+  "openingSuggestions": [
+   "I want to have a lesson.",
+   "Can I book a lesson, please?"
+  ],
+  "turns": [
+   {
+    "en": "Of course. Which day is good for you?",
+    "tr": "Tabii. Hangi gün sana uygun?",
+    "suggestions": [
+     "Monday is good for me.",
+     "I am free on Friday."
+    ]
+   },
+   {
+    "en": "OK. Is ten o'clock in the morning good?",
+    "tr": "Tamam. Sabah saat on iyi mi?",
+    "suggestions": [
+     "Yes, ten is fine.",
+     "No, can we meet at noon?"
+    ]
+   },
+   {
+    "en": "No problem. What is your name and phone number?",
+    "tr": "Sorun değil. Adın ve telefon numaran ne?",
+    "suggestions": [
+     "My name is Arda Gonca.",
+     "My number is five five five, one two three."
+    ]
+   },
+   {
+    "en": "Thank you. See you next week!",
+    "tr": "Teşekkürler. Gelecek hafta görüşürüz!",
+    "suggestions": [
+     "Thank you, goodbye!",
+     "See you then!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-6",
+  "group": "unit",
+  "level": "A1",
+  "title": "Aileni anlat",
+  "goal": "Aile üyelerini tanıt",
+  "role": "a new friend who wants to know about the learner's family",
+  "opening": {
+   "en": "I have a big family. Do you have any brothers or sisters?",
+   "tr": "Benim ailem kalabalık. Senin kardeşin var mı?"
+  },
+  "openingSuggestions": [
+   "Yes, I have one sister.",
+   "No, I am an only child."
+  ],
+  "turns": [
+   {
+    "en": "That is nice. What do your parents do?",
+    "tr": "Ne güzel. Annen baban ne iş yapıyor?",
+    "suggestions": [
+     "My mother is a teacher.",
+     "My father works in a bank."
+    ]
+   },
+   {
+    "en": "Great. Who are you closest to in your family?",
+    "tr": "Harika. Ailende en çok kime yakınsın?",
+    "suggestions": [
+     "I am very close to my brother.",
+     "My grandmother. She is very kind."
+    ]
+   },
+   {
+    "en": "Lovely! Do you have a pet at home?",
+    "tr": "Çok hoş! Evde evcil hayvanınız var mı?",
+    "suggestions": [
+     "Yes, we have a cat.",
+     "No, but I want a dog."
+    ]
+   },
+   {
+    "en": "I want to meet them all one day!",
+    "tr": "Bir gün hepsiyle tanışmak isterim!",
+    "suggestions": [
+     "You can come to our house.",
+     "They want to meet you too."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-7",
+  "group": "unit",
+  "level": "A1",
+  "title": "Ev gezdirme",
+  "goal": "Evini anlat, odaları tarif et",
+  "role": "a friend visiting the learner's home for the first time",
+  "opening": {
+   "en": "Wow, I like your home! Is it new?",
+   "tr": "Vay, evini sevdim! Yeni mi?"
+  },
+  "openingSuggestions": [
+   "Yes, it is new.",
+   "No, it is old but nice."
+  ],
+  "turns": [
+   {
+    "en": "How many rooms are there?",
+    "tr": "Kaç oda var?",
+    "suggestions": [
+     "There are three rooms.",
+     "There are two bedrooms."
+    ]
+   },
+   {
+    "en": "Great. Where is the kitchen?",
+    "tr": "Harika. Mutfak nerede?",
+    "suggestions": [
+     "It is next to the living room.",
+     "It is on the left."
+    ]
+   },
+   {
+    "en": "I see. And what is your favorite room?",
+    "tr": "Anladım. En sevdiğin oda hangisi?",
+    "suggestions": [
+     "My bedroom. It is quiet.",
+     "The living room. It has a big window."
+    ]
+   },
+   {
+    "en": "It is lovely. Thank you for showing me!",
+    "tr": "Çok hoş. Gösterdiğin için teşekkürler!",
+    "suggestions": [
+     "You are welcome!",
+     "Would you like some tea?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-8",
+  "group": "unit",
+  "level": "A1",
+  "title": "Giysi mağazasında",
+  "goal": "Beden ve renk sor, satın al",
+  "role": "a polite shop assistant in a clothing store",
+  "opening": {
+   "en": "Hello! Are you looking for something?",
+   "tr": "Merhaba! Bir şey mi arıyorsunuz?"
+  },
+  "openingSuggestions": [
+   "Yes, I am looking for a shirt.",
+   "I want to buy a coat."
+  ],
+  "turns": [
+   {
+    "en": "Sure. What color do you like?",
+    "tr": "Tabii. Hangi rengi seversiniz?",
+    "suggestions": [
+     "I like blue.",
+     "Do you have it in black?"
+    ]
+   },
+   {
+    "en": "Yes, here you are. What size are you?",
+    "tr": "Evet, buyurun. Kaç beden giyiyorsunuz?",
+    "suggestions": [
+     "I am a medium.",
+     "I am not sure."
+    ]
+   },
+   {
+    "en": "Try this one. It is thirty dollars.",
+    "tr": "Bunu deneyin. Otuz dolar.",
+    "suggestions": [
+     "It is nice. I will take it.",
+     "That is expensive."
+    ]
+   },
+   {
+    "en": "Thank you. Would you like to pay by card or cash?",
+    "tr": "Teşekkürler. Kartla mı, nakit mi ödersiniz?",
+    "suggestions": [
+     "By card, please.",
+     "Cash, please."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-9",
+  "group": "unit",
+  "level": "A1",
+  "title": "Hava üzerine sohbet",
+  "goal": "Havayı ve mevsimleri konuş",
+  "role": "a friendly neighbor making small talk about the weather",
+  "opening": {
+   "en": "Good morning! It is cold today, isn't it?",
+   "tr": "Günaydın! Bugün hava soğuk, değil mi?"
+  },
+  "openingSuggestions": [
+   "Yes, it is very cold.",
+   "Yes, and it is windy too."
+  ],
+  "turns": [
+   {
+    "en": "I don't like winter. What is your favorite season?",
+    "tr": "Kışı sevmiyorum. En sevdiğin mevsim hangisi?",
+    "suggestions": [
+     "I love summer.",
+     "My favorite season is spring."
+    ]
+   },
+   {
+    "en": "Me too! What do you do in summer?",
+    "tr": "Ben de! Yazın ne yaparsın?",
+    "suggestions": [
+     "I swim and read.",
+     "I go to the beach."
+    ]
+   },
+   {
+    "en": "That sounds great. Look, it is raining now!",
+    "tr": "Kulağa harika geliyor. Bak, yağmur başladı!",
+    "suggestions": [
+     "I have an umbrella.",
+     "Let's go inside."
+    ]
+   },
+   {
+    "en": "Good idea. Have a nice day!",
+    "tr": "İyi fikir. İyi günler!",
+    "suggestions": [
+     "You too!",
+     "See you later!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-10",
+  "group": "unit",
+  "level": "A1",
+  "title": "Hobiler",
+  "goal": "Neleri sevdiğini ve yapabildiğini anlat",
+  "role": "a cheerful person at a hobby club welcoming the learner",
+  "opening": {
+   "en": "Welcome to our club! What do you like doing in your free time?",
+   "tr": "Kulübümüze hoş geldin! Boş zamanında ne yapmayı seversin?"
+  },
+  "openingSuggestions": [
+   "I like playing games.",
+   "I love music."
+  ],
+  "turns": [
+   {
+    "en": "Cool! Can you play an instrument?",
+    "tr": "Harika! Bir enstrüman çalabiliyor musun?",
+    "suggestions": [
+     "Yes, I can play the guitar.",
+     "No, but I want to learn."
+    ]
+   },
+   {
+    "en": "Nice. We have a sports day too. What sports can you do?",
+    "tr": "Güzel. Spor günümüz de var. Hangi sporları yapabilirsin?",
+    "suggestions": [
+     "I can swim well.",
+     "I play basketball."
+    ]
+   },
+   {
+    "en": "Great! Our next meeting is on Saturday. Can you come?",
+    "tr": "Harika! Sonraki buluşmamız cumartesi. Gelebilir misin?",
+    "suggestions": [
+     "Yes, I can.",
+     "Sorry, I am busy on Saturday."
+    ]
+   },
+   {
+    "en": "No problem. Here is our phone number.",
+    "tr": "Sorun değil. Bu bizim telefon numaramız.",
+    "suggestions": [
+     "Thank you, see you!",
+     "Thanks, I will call you."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-11",
+  "group": "unit",
+  "level": "A1",
+  "title": "Derste",
+  "goal": "Anlamadığını söyle, tekrar iste",
+  "role": "a patient English teacher helping the learner in class",
+  "opening": {
+   "en": "Good morning! Today we learn ten new words. Are you ready?",
+   "tr": "Günaydın! Bugün on yeni kelime öğreniyoruz. Hazır mısın?"
+  },
+  "openingSuggestions": [
+   "Yes, I am ready.",
+   "One minute, please."
+  ],
+  "turns": [
+   {
+    "en": "The first word is \"keyboard\". Do you know it?",
+    "tr": "İlk kelime \"keyboard\". Biliyor musun?",
+    "suggestions": [
+     "Yes, I know it.",
+     "No. What does it mean?"
+    ]
+   },
+   {
+    "en": "Good. Can you spell it for me?",
+    "tr": "Güzel. Harf harf söyler misin?",
+    "suggestions": [
+     "K, E, Y, B, O, A, R, D.",
+     "Can you repeat that, please?"
+    ]
+   },
+   {
+    "en": "Well done! Now make a sentence with it.",
+    "tr": "Aferin! Şimdi onunla bir cümle kur.",
+    "suggestions": [
+     "My keyboard is new.",
+     "I have a black keyboard."
+    ]
+   },
+   {
+    "en": "Perfect sentence. That is all for today!",
+    "tr": "Harika bir cümle. Bugünlük bu kadar!",
+    "suggestions": [
+     "Thank you, teacher.",
+     "See you tomorrow!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-12",
+  "group": "unit",
+  "level": "A1",
+  "title": "Tatil nasıldı?",
+  "goal": "Geçen tatilini kısaca anlat",
+  "role": "a coworker asking the learner about their last vacation",
+  "opening": {
+   "en": "Welcome back! How was your vacation?",
+   "tr": "Hoş geldin! Tatilin nasıldı?"
+  },
+  "openingSuggestions": [
+   "It was great!",
+   "It was short but nice."
+  ],
+  "turns": [
+   {
+    "en": "Where were you?",
+    "tr": "Neredeydin?",
+    "suggestions": [
+     "I was in Antalya.",
+     "We were in a small village."
+    ]
+   },
+   {
+    "en": "How was the weather?",
+    "tr": "Hava nasıldı?",
+    "suggestions": [
+     "It was sunny and hot.",
+     "It was rainy."
+    ]
+   },
+   {
+    "en": "And how was the hotel?",
+    "tr": "Peki otel nasıldı?",
+    "suggestions": [
+     "It was clean and quiet.",
+     "It was very noisy."
+    ]
+   },
+   {
+    "en": "I was at work all week. Next time, take me with you!",
+    "tr": "Ben bütün hafta işteydim. Bir dahaki sefere beni de götür!",
+    "suggestions": [
+     "OK, let's go together!",
+     "Next summer, I promise!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-1",
+  "group": "unit",
+  "level": "A2",
+  "title": "Hafta sonu nasıldı?",
+  "goal": "Geçen hafta sonunu anlat",
+  "role": "a coworker chatting on Monday morning",
+  "opening": {
+   "en": "Hey! How was your weekend?",
+   "tr": "Selam! Hafta sonun nasıldı?"
+  },
+  "openingSuggestions": [
+   "It was great, thanks.",
+   "It was a bit boring."
+  ],
+  "turns": [
+   {
+    "en": "What did you do?",
+    "tr": "Ne yaptın?",
+    "suggestions": [
+     "I met my friends.",
+     "I stayed home and watched movies."
+    ]
+   },
+   {
+    "en": "That sounds nice. Did you go anywhere?",
+    "tr": "Kulağa hoş geliyor. Bir yere gittin mi?",
+    "suggestions": [
+     "Yes, we went to the lake.",
+     "No, I was too tired."
+    ]
+   },
+   {
+    "en": "I visited my parents and we cooked together.",
+    "tr": "Ben annemlere gittim, birlikte yemek yaptık.",
+    "suggestions": [
+     "What did you cook?",
+     "How are they?"
+    ]
+   },
+   {
+    "en": "We made a huge pizza! OK, back to work now.",
+    "tr": "Kocaman bir pizza yaptık! Hadi, işe dönelim.",
+    "suggestions": [
+     "See you at lunch!",
+     "Have a good day!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-2",
+  "group": "unit",
+  "level": "A2",
+  "title": "Otele giriş",
+  "goal": "Rezervasyonunu söyle, oda hakkında soru sor",
+  "role": "a hotel receptionist checking the learner in",
+  "opening": {
+   "en": "Good evening and welcome. Do you have a reservation?",
+   "tr": "İyi akşamlar, hoş geldiniz. Rezervasyonunuz var mı?"
+  },
+  "openingSuggestions": [
+   "Yes, my name is Gonca.",
+   "Yes, for two nights."
+  ],
+  "turns": [
+   {
+    "en": "Thank you. May I see your passport, please?",
+    "tr": "Teşekkürler. Pasaportunuzu görebilir miyim?",
+    "suggestions": [
+     "Of course, here it is.",
+     "One moment, please."
+    ]
+   },
+   {
+    "en": "Great. Your room is on the fourth floor. Breakfast is from seven to ten.",
+    "tr": "Harika. Odanız dördüncü katta. Kahvaltı yediden ona kadar.",
+    "suggestions": [
+     "Is there an elevator?",
+     "What is the wifi password?"
+    ]
+   },
+   {
+    "en": "The password is on your key card. Do you need help with your luggage?",
+    "tr": "Şifre anahtar kartınızda yazıyor. Bavulunuz için yardım ister misiniz?",
+    "suggestions": [
+     "Yes, please.",
+     "No, thank you. I am fine."
+    ]
+   },
+   {
+    "en": "Perfect. Enjoy your stay!",
+    "tr": "Harika. İyi konaklamalar!",
+    "suggestions": [
+     "Thank you very much.",
+     "Good night!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-3",
+  "group": "unit",
+  "level": "A2",
+  "title": "Doktorda",
+  "goal": "Şikâyetini anlat, tavsiye al",
+  "role": "a calm doctor asking about the learner's symptoms",
+  "opening": {
+   "en": "Hello, please sit down. What seems to be the problem?",
+   "tr": "Merhaba, oturun lütfen. Şikâyetiniz nedir?"
+  },
+  "openingSuggestions": [
+   "I have a terrible headache.",
+   "I have a sore throat."
+  ],
+  "turns": [
+   {
+    "en": "I see. How long have you had it?",
+    "tr": "Anladım. Ne zamandır var?",
+    "suggestions": [
+     "For three days.",
+     "Since yesterday."
+    ]
+   },
+   {
+    "en": "Do you have a fever or a cough?",
+    "tr": "Ateşiniz ya da öksürüğünüz var mı?",
+    "suggestions": [
+     "Yes, I have a cough.",
+     "No, just the pain."
+    ]
+   },
+   {
+    "en": "You should rest and drink warm tea. Are you allergic to any medicine?",
+    "tr": "Dinlenmeli ve ılık çay içmelisiniz. Bir ilaca alerjiniz var mı?",
+    "suggestions": [
+     "No, I am not.",
+     "Yes, to one antibiotic."
+    ]
+   },
+   {
+    "en": "Good. If you don't get better in three days, come back.",
+    "tr": "İyi. Üç günde iyileşmezseniz tekrar gelin.",
+    "suggestions": [
+     "Thank you, doctor.",
+     "Should I stay home?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-4",
+  "group": "unit",
+  "level": "A2",
+  "title": "Ürün iadesi",
+  "goal": "Bozuk bir ürünü değiştir ya da iade et",
+  "role": "a customer service worker at an electronics store",
+  "opening": {
+   "en": "Hello, how can I help you today?",
+   "tr": "Merhaba, bugün nasıl yardımcı olabilirim?"
+  },
+  "openingSuggestions": [
+   "I want to return these headphones.",
+   "This product is broken."
+  ],
+  "turns": [
+   {
+    "en": "I'm sorry to hear that. What is wrong with it?",
+    "tr": "Bunu duyduğuma üzüldüm. Sorunu ne?",
+    "suggestions": [
+     "The sound is very low.",
+     "It doesn't turn on."
+    ]
+   },
+   {
+    "en": "I see. Do you have the receipt?",
+    "tr": "Anladım. Fişiniz var mı?",
+    "suggestions": [
+     "Yes, here it is.",
+     "I have it on my phone."
+    ]
+   },
+   {
+    "en": "Thank you. Would you like a refund or a new one?",
+    "tr": "Teşekkürler. Para iadesi mi, yenisini mi istersiniz?",
+    "suggestions": [
+     "A refund, please.",
+     "I would like a new one."
+    ]
+   },
+   {
+    "en": "No problem. It will take two minutes.",
+    "tr": "Sorun değil. İki dakika sürer.",
+    "suggestions": [
+     "Thanks for your help.",
+     "That is great, thank you."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-5",
+  "group": "unit",
+  "level": "A2",
+  "title": "Ofiste ilk hafta",
+  "goal": "İşini ve görevlerini anlat",
+  "role": "a new coworker who joined the same office",
+  "opening": {
+   "en": "Hi! I'm new here. What do you do in this company?",
+   "tr": "Merhaba! Ben burada yeniyim. Sen bu şirkette ne iş yapıyorsun?"
+  },
+  "openingSuggestions": [
+   "I am an intern.",
+   "I work in the software team."
+  ],
+  "turns": [
+   {
+    "en": "Interesting! What are you working on this week?",
+    "tr": "İlginç! Bu hafta ne üzerinde çalışıyorsun?",
+    "suggestions": [
+     "I am writing a report.",
+     "I am preparing a presentation."
+    ]
+   },
+   {
+    "en": "Do you usually work from home or at the office?",
+    "tr": "Genelde evden mi, ofisten mi çalışıyorsun?",
+    "suggestions": [
+     "I usually work from home.",
+     "I come to the office every day."
+    ]
+   },
+   {
+    "en": "I see. When do people have lunch here?",
+    "tr": "Anladım. Burada öğle yemeği kaçta yeniyor?",
+    "suggestions": [
+     "At half past twelve.",
+     "We usually eat together at one."
+    ]
+   },
+   {
+    "en": "Great, can I join you today?",
+    "tr": "Harika, bugün size katılabilir miyim?",
+    "suggestions": [
+     "Of course!",
+     "Sure, let's meet at the door."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-6",
+  "group": "unit",
+  "level": "A2",
+  "title": "Eski bir arkadaş",
+  "goal": "Çocukluğunu ve değişimini anlat",
+  "role": "an old school friend the learner has not seen for ten years",
+  "opening": {
+   "en": "Is that really you? You look so different!",
+   "tr": "Gerçekten sen misin? Çok değişmişsin!"
+  },
+  "openingSuggestions": [
+   "Yes, it is me!",
+   "You look the same!"
+  ],
+  "turns": [
+   {
+    "en": "Do you remember our teacher? She used to be so strict!",
+    "tr": "Öğretmenimizi hatırlıyor musun? Çok katıydı!",
+    "suggestions": [
+     "Yes, I was afraid of her.",
+     "But she was a good teacher."
+    ]
+   },
+   {
+    "en": "You used to be very shy. Are you still shy?",
+    "tr": "Eskiden çok utangaçtın. Hâlâ öyle misin?",
+    "suggestions": [
+     "Not anymore.",
+     "A little, yes."
+    ]
+   },
+   {
+    "en": "What did you use to do after school? I forgot.",
+    "tr": "Okuldan sonra ne yapardın? Unutmuşum.",
+    "suggestions": [
+     "I used to play soccer.",
+     "I used to read comics."
+    ]
+   },
+   {
+    "en": "Those were good days. Let's meet again soon!",
+    "tr": "Güzel günlerdi. Yakında yine buluşalım!",
+    "suggestions": [
+     "Yes, here is my number.",
+     "I would love that."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-7",
+  "group": "unit",
+  "level": "A2",
+  "title": "Restoranda sipariş",
+  "goal": "Yemek seç, özel isteğini söyle",
+  "role": "a polite waiter in an American restaurant",
+  "opening": {
+   "en": "Good evening! Here is the menu. Can I get you something to drink?",
+   "tr": "İyi akşamlar! Menünüz burada. İçecek bir şey getireyim mi?"
+  },
+  "openingSuggestions": [
+   "Just water, please.",
+   "I would like some lemonade."
+  ],
+  "turns": [
+   {
+    "en": "Sure. Are you ready to order your main course?",
+    "tr": "Tabii. Ana yemeğinizi seçtiniz mi?",
+    "suggestions": [
+     "I will have the chicken.",
+     "What do you recommend?"
+    ]
+   },
+   {
+    "en": "The grilled fish is excellent. Do you have any allergies?",
+    "tr": "Izgara balık mükemmel. Alerjiniz var mı?",
+    "suggestions": [
+     "Yes, I can't eat nuts.",
+     "No, but no onions, please."
+    ]
+   },
+   {
+    "en": "Of course. Would you like dessert after that?",
+    "tr": "Elbette. Sonrasında tatlı ister misiniz?",
+    "suggestions": [
+     "Yes, a slice of cake.",
+     "No, thanks. I'm full."
+    ]
+   },
+   {
+    "en": "Great choice. Your food will be ready soon.",
+    "tr": "Harika seçim. Yemeğiniz birazdan hazır.",
+    "suggestions": [
+     "Thank you!",
+     "Could we have the bill later?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-8",
+  "group": "unit",
+  "level": "A2",
+  "title": "Kiralık daire",
+  "goal": "Daire hakkında soru sor, karar ver",
+  "role": "a landlord showing the learner an apartment",
+  "opening": {
+   "en": "Come in! This is the living room. What do you think?",
+   "tr": "Buyurun! Burası oturma odası. Ne düşünüyorsunuz?"
+  },
+  "openingSuggestions": [
+   "It is very bright.",
+   "It is a little small."
+  ],
+  "turns": [
+   {
+    "en": "There is enough space for a desk near the window.",
+    "tr": "Pencerenin yanında çalışma masası için yeterli yer var.",
+    "suggestions": [
+     "That is perfect for me.",
+     "How much is the rent?"
+    ]
+   },
+   {
+    "en": "It is eight hundred dollars, and water is included.",
+    "tr": "Sekiz yüz dolar, su dâhil.",
+    "suggestions": [
+     "That is too expensive for me.",
+     "Do I have to pay a deposit?"
+    ]
+   },
+   {
+    "en": "You pay one month's rent as a deposit. Do you have any pets?",
+    "tr": "Depozito bir aylık kira. Evcil hayvanınız var mı?",
+    "suggestions": [
+     "No, I don't.",
+     "Yes, I have a cat."
+    ]
+   },
+   {
+    "en": "That is fine. When would you like to move in?",
+    "tr": "Olur. Ne zaman taşınmak istersiniz?",
+    "suggestions": [
+     "Next month, if possible.",
+     "I need to think about it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-9",
+  "group": "unit",
+  "level": "A2",
+  "title": "Doğa gezisi",
+  "goal": "Gezi rehberine soru sor, yerleri karşılaştır",
+  "role": "an enthusiastic nature guide on a mountain tour",
+  "opening": {
+   "en": "Welcome to the national park! Is this your first visit?",
+   "tr": "Milli parka hoş geldiniz! İlk gelişiniz mi?"
+  },
+  "openingSuggestions": [
+   "Yes, it is amazing here.",
+   "No, I came here last year."
+  ],
+  "turns": [
+   {
+    "en": "We have two paths. The lake path is the easiest one.",
+    "tr": "İki yolumuz var. Göl yolu en kolayı.",
+    "suggestions": [
+     "Which one is the most beautiful?",
+     "How long does it take?"
+    ]
+   },
+   {
+    "en": "The mountain path is harder, but the view is the best in the park.",
+    "tr": "Dağ yolu daha zor ama manzarası parkın en iyisi.",
+    "suggestions": [
+     "Let's take the mountain path.",
+     "Is it dangerous?"
+    ]
+   },
+   {
+    "en": "Don't worry. We may see some wild horses. Are you ready?",
+    "tr": "Merak etmeyin. Yabani atlar görebiliriz. Hazır mısınız?",
+    "suggestions": [
+     "Yes, I have enough water.",
+     "Can I take photos?"
+    ]
+   },
+   {
+    "en": "Of course. Stay close to me and enjoy!",
+    "tr": "Tabii. Yakınımda kalın ve tadını çıkarın!",
+    "suggestions": [
+     "Thank you, let's go!",
+     "I will be careful."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-10",
+  "group": "unit",
+  "level": "A2",
+  "title": "Teknik destek",
+  "goal": "Hesap sorununu anlat, yönergeleri izle",
+  "role": "a support agent helping the learner with an app problem",
+  "opening": {
+   "en": "Hello, this is customer support. What is the problem?",
+   "tr": "Merhaba, müşteri desteği. Sorun nedir?"
+  },
+  "openingSuggestions": [
+   "I can't log in to my account.",
+   "The app doesn't open."
+  ],
+  "turns": [
+   {
+    "en": "I'm sorry about that. Do you see a message on the screen?",
+    "tr": "Bunun için üzgünüm. Ekranda bir mesaj görüyor musunuz?",
+    "suggestions": [
+     "Yes, it says wrong password.",
+     "No, the screen is black."
+    ]
+   },
+   {
+    "en": "OK. Please click the link in your email to change your password.",
+    "tr": "Tamam. Şifrenizi değiştirmek için e-postanızdaki bağlantıya tıklayın.",
+    "suggestions": [
+     "I didn't get an email.",
+     "OK, I am doing it now."
+    ]
+   },
+   {
+    "en": "Check your spam folder too. Can you see it?",
+    "tr": "Spam klasörünüze de bakın. Görüyor musunuz?",
+    "suggestions": [
+     "Yes, I found it!",
+     "Wait a minute, please."
+    ]
+   },
+   {
+    "en": "Great! Now you can log in with the new password.",
+    "tr": "Harika! Şimdi yeni şifrenizle girebilirsiniz.",
+    "suggestions": [
+     "It works! Thank you.",
+     "Thank you for your help."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-11",
+  "group": "unit",
+  "level": "A2",
+  "title": "Yemeğe davet",
+  "goal": "Daveti yanıtla, saat ve yer ayarla",
+  "role": "a friend inviting the learner to dinner",
+  "opening": {
+   "en": "Hi! Would you like to have dinner with us on Friday?",
+   "tr": "Selam! Cuma günü bizimle yemek yemek ister misin?"
+  },
+  "openingSuggestions": [
+   "I'd love to!",
+   "I'm sorry, I'm busy on Friday."
+  ],
+  "turns": [
+   {
+    "en": "How about Saturday then? My sister is cooking.",
+    "tr": "O zaman cumartesiye ne dersin? Kız kardeşim yemek yapıyor.",
+    "suggestions": [
+     "Saturday is perfect.",
+     "What time shall we meet?"
+    ]
+   },
+   {
+    "en": "Come at seven. Is there anything you don't eat?",
+    "tr": "Yedide gel. Yemediğin bir şey var mı?",
+    "suggestions": [
+     "I don't eat seafood.",
+     "No, I eat everything."
+    ]
+   },
+   {
+    "en": "Good to know. You don't need to bring anything.",
+    "tr": "Bunu bilmek iyi oldu. Bir şey getirmene gerek yok.",
+    "suggestions": [
+     "I will bring some dessert.",
+     "Can I bring a friend?"
+    ]
+   },
+   {
+    "en": "Sure! I'm so excited. See you on Saturday!",
+    "tr": "Tabii! Çok heyecanlıyım. Cumartesi görüşürüz!",
+    "suggestions": [
+     "See you then!",
+     "Thank you for the invitation."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-12",
+  "group": "unit",
+  "level": "A2",
+  "title": "Kayıp cüzdan",
+  "goal": "Ne olduğunu sırasıyla anlat",
+  "role": "a police officer taking notes about a lost wallet",
+  "opening": {
+   "en": "Good afternoon. Please sit down. What happened?",
+   "tr": "İyi günler. Buyurun oturun. Ne oldu?"
+  },
+  "openingSuggestions": [
+   "Someone stole my wallet.",
+   "I lost my wallet."
+  ],
+  "turns": [
+   {
+    "en": "I'm sorry to hear that. Where were you when it happened?",
+    "tr": "Üzüldüm. Bu olduğunda neredeydiniz?",
+    "suggestions": [
+     "I was waiting for the bus.",
+     "I was shopping in the market."
+    ]
+   },
+   {
+    "en": "Did you notice anything strange?",
+    "tr": "Garip bir şey fark ettiniz mi?",
+    "suggestions": [
+     "A tall man was standing near me.",
+     "No, I was looking at my phone."
+    ]
+   },
+   {
+    "en": "What was in the wallet?",
+    "tr": "Cüzdanda ne vardı?",
+    "suggestions": [
+     "My ID and some money.",
+     "Two bank cards and photos."
+    ]
+   },
+   {
+    "en": "Thank you. Please stay calm, we will call you if we find it.",
+    "tr": "Teşekkürler. Sakin olun, bulursak sizi ararız.",
+    "suggestions": [
+     "Here is my phone number.",
+     "Thank you, officer."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-1",
+  "group": "unit",
+  "level": "B1",
+  "title": "Hayatındaki dönüm noktası",
+  "goal": "Önemli bir deneyimini ayrıntılı anlat",
+  "role": "a podcast host interviewing the learner about a life experience",
+  "opening": {
+   "en": "Welcome to the show! Have you ever done something that changed you?",
+   "tr": "Programa hoş geldin! Seni değiştiren bir şey yaptın mı hiç?"
+  },
+  "openingSuggestions": [
+   "Yes, I have lived in another city.",
+   "I have started learning to code."
+  ],
+  "turns": [
+   {
+    "en": "That sounds interesting. How long ago was that?",
+    "tr": "İlginç geliyor. Ne kadar zaman önceydi?",
+    "suggestions": [
+     "It was three years ago.",
+     "I started last summer."
+    ]
+   },
+   {
+    "en": "What was the biggest challenge for you?",
+    "tr": "Senin için en büyük zorluk neydi?",
+    "suggestions": [
+     "Being away from my family.",
+     "Finding enough time."
+    ]
+   },
+   {
+    "en": "And what have you learned from it?",
+    "tr": "Peki bundan ne öğrendin?",
+    "suggestions": [
+     "I have become more independent.",
+     "I have learned to ask for help."
+    ]
+   },
+   {
+    "en": "What a great story. Thank you for sharing it with us!",
+    "tr": "Ne güzel bir hikâye. Paylaştığın için teşekkürler!",
+    "suggestions": [
+     "Thank you for having me.",
+     "It was a pleasure."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-2",
+  "group": "unit",
+  "level": "B1",
+  "title": "Kariyer danışmanı",
+  "goal": "Güçlü ve zayıf yönlerini konuş",
+  "role": "a career advisor helping the learner prepare for a job application",
+  "opening": {
+   "en": "Hi, come in. What kind of job are you looking for?",
+   "tr": "Merhaba, buyur. Nasıl bir iş arıyorsun?"
+  },
+  "openingSuggestions": [
+   "I am looking for an internship.",
+   "I want to work in software."
+  ],
+  "turns": [
+   {
+    "en": "Good. What would you say your main strength is?",
+    "tr": "Güzel. En güçlü yönün ne dersin?",
+    "suggestions": [
+     "I am good at solving problems.",
+     "I learn new things quickly."
+    ]
+   },
+   {
+    "en": "Can you give me an example of that?",
+    "tr": "Buna bir örnek verebilir misin?",
+    "suggestions": [
+     "I built an app for a school project.",
+     "I learned Python in two months."
+    ]
+   },
+   {
+    "en": "Excellent, put that in your application. And a weakness?",
+    "tr": "Harika, bunu başvuruna yaz. Peki zayıf bir yönün?",
+    "suggestions": [
+     "I sometimes try to do everything myself.",
+     "I get nervous when I speak English."
+    ]
+   },
+   {
+    "en": "That is honest, and you are already working on it. You are ready to apply!",
+    "tr": "Dürüst bir cevap, üstelik üzerinde çalışıyorsun. Başvurmaya hazırsın!",
+    "suggestions": [
+     "Thank you for your advice.",
+     "Could you check my application?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-3",
+  "group": "unit",
+  "level": "B1",
+  "title": "Teknoloji mağazasında",
+  "goal": "Cihazın özelliklerini sor, ihtiyacını anlat",
+  "role": "a salesperson in an electronics store who likes explaining technology",
+  "opening": {
+   "en": "Hi there! Are you looking for a new gadget?",
+   "tr": "Merhaba! Yeni bir cihaz mı bakıyorsun?"
+  },
+  "openingSuggestions": [
+   "Yes, I need a new tablet.",
+   "I'm looking for good headphones."
+  ],
+  "turns": [
+   {
+    "en": "Sure. What will you mainly use it for?",
+    "tr": "Tabii. En çok ne için kullanacaksın?",
+    "suggestions": [
+     "For reading and taking notes.",
+     "For online classes."
+    ]
+   },
+   {
+    "en": "Then this one is perfect. It was designed for students.",
+    "tr": "O zaman bu tam sana göre. Öğrenciler için tasarlandı.",
+    "suggestions": [
+     "How long does the battery last?",
+     "Is it easy to set up?"
+    ]
+   },
+   {
+    "en": "The battery lasts ten hours, and it can be charged in one hour.",
+    "tr": "Pil on saat gidiyor, bir saatte şarj edilebiliyor.",
+    "suggestions": [
+     "That's impressive.",
+     "Can the battery be replaced?"
+    ]
+   },
+   {
+    "en": "Great question. Yes, any service center can do it. Shall I put one aside for you?",
+    "tr": "Güzel soru. Evet, her servis yapabilir. Senin için bir tane ayırayım mı?",
+    "suggestions": [
+     "Yes, please.",
+     "I'd like to think about it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-4",
+  "group": "unit",
+  "level": "B1",
+  "title": "Ne yapardın?",
+  "goal": "Varsayımsal durumları konuş",
+  "role": "a playful friend who loves \"what if\" questions",
+  "opening": {
+   "en": "I have a fun question. What would you do if you won a million dollars?",
+   "tr": "Eğlenceli bir sorum var. Bir milyon dolar kazansan ne yapardın?"
+  },
+  "openingSuggestions": [
+   "I would buy a house for my family.",
+   "I would travel around the world."
+  ],
+  "turns": [
+   {
+    "en": "Nice! Would you keep working?",
+    "tr": "Güzel! Çalışmaya devam eder miydin?",
+    "suggestions": [
+     "Yes, but I would work less.",
+     "No, I would quit immediately."
+    ]
+   },
+   {
+    "en": "Now a harder one. If you could live anywhere, where would you live?",
+    "tr": "Şimdi daha zoru. Her yerde yaşayabilsen nerede yaşardın?",
+    "suggestions": [
+     "I would live by the sea.",
+     "I would stay in my city."
+    ]
+   },
+   {
+    "en": "And what will you do this weekend if the weather is good?",
+    "tr": "Peki hava güzel olursa bu hafta sonu ne yapacaksın?",
+    "suggestions": [
+     "If it's sunny, I will go hiking.",
+     "I will probably meet my friends."
+    ]
+   },
+   {
+    "en": "Great, if you go, call me! I'd love to join you.",
+    "tr": "Süper, gidersen beni ara! Katılmak isterim.",
+    "suggestions": [
+     "I definitely will.",
+     "Sure, see you then!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-5",
+  "group": "unit",
+  "level": "B1",
+  "title": "Danışman hocayla görüşme",
+  "goal": "Dersler ve hedefler hakkında konuş",
+  "role": "a university advisor meeting the learner at the start of the semester",
+  "opening": {
+   "en": "Good to see you. How long have you been at our university?",
+   "tr": "Seni görmek güzel. Ne zamandır üniversitemizdesin?"
+  },
+  "openingSuggestions": [
+   "I have been here for three years.",
+   "Since 2023."
+  ],
+  "turns": [
+   {
+    "en": "And how have your classes been so far?",
+    "tr": "Dersler şu ana kadar nasıl gitti?",
+    "suggestions": [
+     "They have been hard but interesting.",
+     "My grades have improved."
+    ]
+   },
+   {
+    "en": "Which subject do you find the most difficult?",
+    "tr": "En çok hangi derste zorlanıyorsun?",
+    "suggestions": [
+     "Statistics is the hardest for me.",
+     "I have problems with physics."
+    ]
+   },
+   {
+    "en": "Have you talked to your professor about it?",
+    "tr": "Bunu hocanla konuştun mu?",
+    "suggestions": [
+     "Not yet, but I will.",
+     "Yes, she has helped me a lot."
+    ]
+   },
+   {
+    "en": "Good. Come and see me again before the exams.",
+    "tr": "Güzel. Sınavlardan önce yine uğra.",
+    "suggestions": [
+     "Thank you for your time.",
+     "I will. Have a nice day!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-6",
+  "group": "unit",
+  "level": "B1",
+  "title": "Ne izlesek?",
+  "goal": "Film öner, fikrini nedeniyle savun",
+  "role": "a friend trying to choose a movie for tonight",
+  "opening": {
+   "en": "I can't decide what to watch tonight. Any ideas?",
+   "tr": "Bu akşam ne izleyeceğime karar veremiyorum. Fikrin var mı?"
+  },
+  "openingSuggestions": [
+   "How about a comedy?",
+   "I recommend a documentary."
+  ],
+  "turns": [
+   {
+    "en": "Sounds good. What is it about?",
+    "tr": "Kulağa hoş geliyor. Konusu ne?",
+    "suggestions": [
+     "It is about a family in New York.",
+     "It is based on a true story."
+    ]
+   },
+   {
+    "en": "Is it scary? I'm easily frightened.",
+    "tr": "Korkunç mu? Ben çabuk korkarım.",
+    "suggestions": [
+     "No, it is really funny.",
+     "A little, but it's exciting."
+    ]
+   },
+   {
+    "en": "And how does it end? No, wait, don't tell me!",
+    "tr": "Peki sonu nasıl? Yok, dur, söyleme!",
+    "suggestions": [
+     "I won't, but you'll be surprised.",
+     "OK, I'll keep it a secret."
+    ]
+   },
+   {
+    "en": "Perfect, I'm interested now. Let's watch it together!",
+    "tr": "Harika, şimdi ilgimi çekti. Hadi birlikte izleyelim!",
+    "suggestions": [
+     "I'll bring some snacks.",
+     "Great, see you at eight."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-7",
+  "group": "unit",
+  "level": "B1",
+  "title": "Bankada hesap açma",
+  "goal": "Hesap ve kart hakkında soru sor",
+  "role": "a bank employee helping the learner open an account",
+  "opening": {
+   "en": "Good morning. How can I help you today?",
+   "tr": "Günaydın. Bugün nasıl yardımcı olabilirim?"
+  },
+  "openingSuggestions": [
+   "I'd like to open an account.",
+   "I need a credit card."
+  ],
+  "turns": [
+   {
+    "en": "Of course. Are you a student or are you working?",
+    "tr": "Tabii. Öğrenci misiniz, çalışıyor musunuz?",
+    "suggestions": [
+     "I'm a student with a part-time job.",
+     "I have just started working."
+    ]
+   },
+   {
+    "en": "Then our student account is a good choice. There is no monthly fee.",
+    "tr": "O zaman öğrenci hesabımız iyi bir seçim. Aylık ücreti yok.",
+    "suggestions": [
+     "Is there any interest on savings?",
+     "When will I get my card?"
+    ]
+   },
+   {
+    "en": "You will get your card as soon as we check your documents.",
+    "tr": "Belgelerinizi kontrol eder etmez kartınızı alırsınız.",
+    "suggestions": [
+     "Here is my ID.",
+     "Which documents do you need?"
+    ]
+   },
+   {
+    "en": "Great. It will arrive before the end of the week.",
+    "tr": "Harika. Hafta bitmeden elinizde olur.",
+    "suggestions": [
+     "Thank you for your help.",
+     "Can I use the app until then?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-8",
+  "group": "unit",
+  "level": "B1",
+  "title": "Kültür farkları",
+  "goal": "Kendi kültüründen örnekler ver",
+  "role": "an exchange student who has just arrived in Turkey",
+  "opening": {
+   "en": "Hi! I arrived last week, and everything is new for me. What should I know?",
+   "tr": "Selam! Geçen hafta geldim, her şey yeni. Neleri bilmeliyim?"
+  },
+  "openingSuggestions": [
+   "People take off their shoes at home.",
+   "You will drink a lot of tea."
+  ],
+  "turns": [
+   {
+    "en": "Interesting! Is there anything that people find rude here?",
+    "tr": "İlginç! Burada insanların kaba bulduğu bir şey var mı?",
+    "suggestions": [
+     "Refusing food can seem rude.",
+     "It is not polite to be loud on the bus."
+    ]
+   },
+   {
+    "en": "Good to know. How do people greet each other?",
+    "tr": "Bunu bilmek iyi. İnsanlar nasıl selamlaşıyor?",
+    "suggestions": [
+     "We shake hands or kiss on the cheek.",
+     "It depends on how close you are."
+    ]
+   },
+   {
+    "en": "I'm not used to that, but I'll try! What is your favorite tradition?",
+    "tr": "Buna alışkın değilim ama deneyeceğim! En sevdiğin gelenek ne?",
+    "suggestions": [
+     "I love visiting my family on holidays.",
+     "Big Sunday breakfasts."
+    ]
+   },
+   {
+    "en": "That sounds wonderful. Would you invite me one day?",
+    "tr": "Harika geliyor. Beni bir gün davet eder misin?",
+    "suggestions": [
+     "Of course, you are welcome!",
+     "Yes, come this Sunday!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-9",
+  "group": "unit",
+  "level": "B1",
+  "title": "Otelde şikâyet",
+  "goal": "Sorunu kibarca anlat, çözüm iste",
+  "role": "a hotel manager listening to a guest's complaint",
+  "opening": {
+   "en": "Good evening. I heard there was a problem with your room.",
+   "tr": "İyi akşamlar. Odanızla ilgili bir sorun olduğunu duydum."
+  },
+  "openingSuggestions": [
+   "Yes, the shower is leaking.",
+   "Yes, the room is very noisy."
+  ],
+  "turns": [
+   {
+    "en": "I'm so sorry about that. When did you notice it?",
+    "tr": "Bunun için çok üzgünüm. Ne zaman fark ettiniz?",
+    "suggestions": [
+     "About an hour ago.",
+     "As soon as I arrived."
+    ]
+   },
+   {
+    "en": "I understand. Would you mind waiting while we fix it?",
+    "tr": "Anlıyorum. Biz onarırken beklemenizin sakıncası var mı?",
+    "suggestions": [
+     "I'd prefer to change rooms.",
+     "How long will it take?"
+    ]
+   },
+   {
+    "en": "We have another room on a higher floor. Would that be convenient?",
+    "tr": "Üst katta başka bir odamız var. Uygun olur mu?",
+    "suggestions": [
+     "Yes, that would be great.",
+     "Is it the same price?"
+    ]
+   },
+   {
+    "en": "Of course, and breakfast is free tomorrow. Please accept our apologies.",
+    "tr": "Elbette, yarın kahvaltı da bizden. Özrümüzü kabul edin.",
+    "suggestions": [
+     "Thank you for handling it so quickly.",
+     "I appreciate that."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-10",
+  "group": "unit",
+  "level": "B1",
+  "title": "Proje toplantısı",
+  "goal": "İlerlemeyi anlat, görevleri paylaştır",
+  "role": "a project partner at a weekly student team meeting",
+  "opening": {
+   "en": "OK, let's start. How is your part of the project going?",
+   "tr": "Tamam, başlayalım. Senin kısım nasıl gidiyor?"
+  },
+  "openingSuggestions": [
+   "I have completed the first part.",
+   "I am a little behind schedule."
+  ],
+  "turns": [
+   {
+    "en": "Thanks for being honest. What had you finished before the holiday?",
+    "tr": "Dürüstlüğün için sağ ol. Tatilden önce neyi bitirmiştin?",
+    "suggestions": [
+     "I had finished the design.",
+     "I had written the report."
+    ]
+   },
+   {
+    "en": "Good. We still need someone to deal with the presentation.",
+    "tr": "Güzel. Sunumla ilgilenecek birine hâlâ ihtiyacımız var.",
+    "suggestions": [
+     "I can do it.",
+     "Maybe we can divide it."
+    ]
+   },
+   {
+    "en": "Great. The client pointed out a problem with the colors. Any ideas?",
+    "tr": "Harika. Müşteri renklerle ilgili bir soruna dikkat çekti. Fikri olan?",
+    "suggestions": [
+     "Let's ask for more feedback.",
+     "I came up with a simpler design."
+    ]
+   },
+   {
+    "en": "Excellent. Let's report back on Friday.",
+    "tr": "Mükemmel. Cuma günü yine konuşalım.",
+    "suggestions": [
+     "Sounds good to me.",
+     "I'll send you an update tomorrow."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-11",
+  "group": "unit",
+  "level": "B1",
+  "title": "Spor salonunda",
+  "goal": "Hedeflerini ve alışkanlıklarını konuş",
+  "role": "a friendly fitness coach meeting a new member",
+  "opening": {
+   "en": "Welcome to the gym! What brings you here?",
+   "tr": "Salona hoş geldin! Seni buraya getiren ne?"
+  },
+  "openingSuggestions": [
+   "I want to have more energy.",
+   "I sit at a computer all day."
+  ],
+  "turns": [
+   {
+    "en": "I hear that a lot. How often do you work out now?",
+    "tr": "Bunu çok duyuyorum. Şu an ne sıklıkla spor yapıyorsun?",
+    "suggestions": [
+     "Almost never.",
+     "I walk twice a week."
+    ]
+   },
+   {
+    "en": "That's fine, everyone starts somewhere. What does your normal day look like?",
+    "tr": "Sorun değil, herkes bir yerden başlar. Normal bir günün nasıl?",
+    "suggestions": [
+     "I skip breakfast and stay up late.",
+     "I'm usually busy until seven."
+    ]
+   },
+   {
+    "en": "OK. Let's start with two short sessions a week. Any injuries?",
+    "tr": "Tamam. Haftada iki kısa antrenmanla başlayalım. Sakatlığın var mı?",
+    "suggestions": [
+     "My back hurts sometimes.",
+     "No, nothing serious."
+    ]
+   },
+   {
+    "en": "Good to know. Don't put it off, see you on Tuesday!",
+    "tr": "Bunu bilmem iyi oldu. Erteleme sakın, salı görüşürüz!",
+    "suggestions": [
+     "I'll be there!",
+     "What should I bring?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-12",
+  "group": "unit",
+  "level": "B1",
+  "title": "Mezuniyetten sonra",
+  "goal": "Kariyer planlarını anlat",
+  "role": "a former student who now works in the industry, chatting at a campus event",
+  "opening": {
+   "en": "Hi! So, what are you going to do after you graduate?",
+   "tr": "Selam! Mezun olunca ne yapacaksın?"
+  },
+  "openingSuggestions": [
+   "I'm going to look for a job.",
+   "I'm going to do an internship."
+  ],
+  "turns": [
+   {
+    "en": "Good plan. Which field are you interested in?",
+    "tr": "İyi plan. Hangi alanla ilgileniyorsun?",
+    "suggestions": [
+     "I'm interested in data.",
+     "I'd like to work in mobile development."
+    ]
+   },
+   {
+    "en": "There's a high demand for that. Where do you think you'll be working in five years?",
+    "tr": "Ona talep yüksek. Sence beş yıl sonra nerede çalışıyor olacaksın?",
+    "suggestions": [
+     "I hope I'll be leading a team.",
+     "I'll probably be working abroad."
+    ]
+   },
+   {
+    "en": "Ambitious, I like it! What worries you the most?",
+    "tr": "İddialı, sevdim! Seni en çok ne endişelendiriyor?",
+    "suggestions": [
+     "There is a lot of competition.",
+     "My English is not good enough yet."
+    ]
+   },
+   {
+    "en": "Don't worry. Keep practicing and build your network. Let's keep in touch!",
+    "tr": "Merak etme. Pratik yapmaya ve çevre kurmaya devam et. Görüşelim!",
+    "suggestions": [
+     "Thank you, I will!",
+     "I look forward to it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-1",
+  "group": "unit",
+  "level": "B2",
+  "title": "Haber üzerine tartışma",
+  "goal": "Bir haberi aktar, güvenilirliğini sorgula",
+  "role": "a sceptical journalist friend discussing the news over coffee",
+  "opening": {
+   "en": "Did you see the news about that company? My feed is full of it.",
+   "tr": "O şirketle ilgili haberi gördün mü? Akışım onunla dolu."
+  },
+  "openingSuggestions": [
+   "Yes, they said it was closing.",
+   "I read that it wasn't true."
+  ],
+  "turns": [
+   {
+    "en": "Where did you read it? I never trust a single source.",
+    "tr": "Nerede okudun? Ben tek kaynağa asla güvenmem.",
+    "suggestions": [
+     "A friend told me about it.",
+     "It was on a well-known website."
+    ]
+   },
+   {
+    "en": "Hmm. Did they quote anyone from the company?",
+    "tr": "Hmm. Şirketten birinin sözlerine yer vermişler mi?",
+    "suggestions": [
+     "They said the manager had denied it.",
+     "No, that's why I'm not sure."
+    ]
+   },
+   {
+    "en": "Good point. Why do you think such stories spread so quickly?",
+    "tr": "İyi nokta. Sence bu tür haberler neden bu kadar hızlı yayılıyor?",
+    "suggestions": [
+     "Because the headlines are shocking.",
+     "People share without reading."
+    ]
+   },
+   {
+    "en": "Exactly. Let's verify it before we tell anyone.",
+    "tr": "Aynen. Kimseye söylemeden önce doğrulayalım.",
+    "suggestions": [
+     "Agreed. I'll check their website.",
+     "You're right, as always."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-2",
+  "group": "unit",
+  "level": "B2",
+  "title": "Belediye toplantısı",
+  "goal": "Çevre sorununa çözüm öner",
+  "role": "a city council member listening to residents' environmental ideas",
+  "opening": {
+   "en": "Thank you for coming. What environmental problem worries you most in our city?",
+   "tr": "Geldiğiniz için teşekkürler. Şehrimizde sizi en çok hangi çevre sorunu kaygılandırıyor?"
+  },
+  "openingSuggestions": [
+   "Air pollution is getting worse.",
+   "There is too much plastic waste."
+  ],
+  "turns": [
+   {
+    "en": "I agree. What do you think is causing it?",
+    "tr": "Katılıyorum. Sizce nedeni ne?",
+    "suggestions": [
+     "It is mainly due to traffic.",
+     "People don't recycle because it's difficult."
+    ]
+   },
+   {
+    "en": "So what would you suggest the city should do?",
+    "tr": "Peki belediyenin ne yapmasını önerirsiniz?",
+    "suggestions": [
+     "We should have more bike lanes.",
+     "Every street needs recycling bins."
+    ]
+   },
+   {
+    "en": "That would be expensive. How would you convince the public?",
+    "tr": "Bu pahalı olur. Halkı nasıl ikna ederdiniz?",
+    "suggestions": [
+     "In the long term, it saves money.",
+     "I would show them the health benefits."
+    ]
+   },
+   {
+    "en": "A strong argument. I'll bring it up at the next meeting.",
+    "tr": "Güçlü bir argüman. Bir sonraki toplantıda gündeme getireceğim.",
+    "suggestions": [
+     "Thank you for listening.",
+     "I'd be happy to help."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-3",
+  "group": "unit",
+  "level": "B2",
+  "title": "Münazara kulübü",
+  "goal": "Görüşünü savun, karşı argümana cevap ver",
+  "role": "a debate club partner who politely takes the opposite side",
+  "opening": {
+   "en": "Today's topic: phones should be banned in classrooms. Where do you stand?",
+   "tr": "Bugünün konusu: Sınıflarda telefon yasaklanmalı. Sen ne düşünüyorsun?"
+  },
+  "openingSuggestions": [
+   "I agree. They are a distraction.",
+   "I disagree. They can be useful."
+  ],
+  "turns": [
+   {
+    "en": "Interesting. But couldn't students use them for research?",
+    "tr": "İlginç. Ama öğrenciler onları araştırma için kullanamaz mı?",
+    "suggestions": [
+     "That's a valid point, but few of them do.",
+     "Exactly, that's my argument."
+    ]
+   },
+   {
+    "en": "Let me bring up another point. What about emergencies?",
+    "tr": "Başka bir noktayı gündeme getireyim. Peki acil durumlar?",
+    "suggestions": [
+     "The school office can handle that.",
+     "Parents need to reach their children."
+    ]
+   },
+   {
+    "en": "Fair enough. So how would you conclude your argument?",
+    "tr": "Haklısın. Peki argümanını nasıl bağlardın?",
+    "suggestions": [
+     "Overall, the drawbacks outweigh the benefits.",
+     "All things considered, a total ban goes too far."
+    ]
+   },
+   {
+    "en": "Well argued! You almost convinced me.",
+    "tr": "İyi savundun! Neredeyse beni ikna ettin.",
+    "suggestions": [
+     "Only almost?",
+     "Thank you, that was fun."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-4",
+  "group": "unit",
+  "level": "B2",
+  "title": "Arkadaşlık sorunu",
+  "goal": "Birine tavsiye ver, duyguları konuş",
+  "role": "a friend who has just had an argument with her roommate",
+  "opening": {
+   "en": "I need some advice. I had a huge argument with my roommate.",
+   "tr": "Tavsiyene ihtiyacım var. Ev arkadaşımla büyük bir tartışma yaşadım."
+  },
+  "openingSuggestions": [
+   "Oh no, what happened?",
+   "Do you want to talk about it?"
+  ],
+  "turns": [
+   {
+    "en": "She forgot my birthday, which really hurt me.",
+    "tr": "Doğum günümü unuttu, bu beni gerçekten kırdı.",
+    "suggestions": [
+     "Maybe she was under pressure.",
+     "I would feel let down too."
+    ]
+   },
+   {
+    "en": "I said some things that I regret. What should I do?",
+    "tr": "Pişman olduğum şeyler söyledim. Ne yapmalıyım?",
+    "suggestions": [
+     "You should apologize first.",
+     "Tell her how you felt."
+    ]
+   },
+   {
+    "en": "You're right. But what if she doesn't want to talk?",
+    "tr": "Haklısın. Peki ya konuşmak istemezse?",
+    "suggestions": [
+     "Give her some time.",
+     "Write her a short message."
+    ]
+   },
+   {
+    "en": "Thanks. You're the kind of friend who really listens.",
+    "tr": "Teşekkürler. Gerçekten dinleyen türden bir arkadaşsın.",
+    "suggestions": [
+     "Anytime!",
+     "Let me know how it goes."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-5",
+  "group": "unit",
+  "level": "B2",
+  "title": "Araştırmanı anlat",
+  "goal": "Bir projenin yöntemini ve sonucunu açıkla",
+  "role": "a science journalist interviewing a young researcher",
+  "opening": {
+   "en": "Thanks for joining me. In simple words, what is your research about?",
+   "tr": "Katıldığın için teşekkürler. Basitçe, araştırman ne hakkında?"
+  },
+  "openingSuggestions": [
+   "It is about detecting plant diseases.",
+   "We study how people learn words."
+  ],
+  "turns": [
+   {
+    "en": "Fascinating. How did you collect your data?",
+    "tr": "Büyüleyici. Verini nasıl topladın?",
+    "suggestions": [
+     "We took thousands of photos.",
+     "Participants completed a short test."
+    ]
+   },
+   {
+    "en": "And what was the most surprising outcome?",
+    "tr": "Peki en şaşırtıcı sonuç neydi?",
+    "suggestions": [
+     "Our first hypothesis was wrong.",
+     "The simple method was more accurate."
+    ]
+   },
+   {
+    "en": "How reliable are those results?",
+    "tr": "Bu sonuçlar ne kadar güvenilir?",
+    "suggestions": [
+     "We repeated the experiment three times.",
+     "We still need more data."
+    ]
+   },
+   {
+    "en": "Great answer. What would you do with more funding?",
+    "tr": "Harika cevap. Daha fazla finansmanın olsa ne yapardın?",
+    "suggestions": [
+     "I would buy better equipment.",
+     "I would work with more participants."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-6",
+  "group": "unit",
+  "level": "B2",
+  "title": "Yatırımcı görüşmesi",
+  "goal": "İş fikrini anlat, zor soruları yanıtla",
+  "role": "an investor asking tough but friendly questions about a startup idea",
+  "opening": {
+   "en": "You have two minutes. What problem does your startup solve?",
+   "tr": "İki dakikan var. Girişimin hangi sorunu çözüyor?"
+  },
+  "openingSuggestions": [
+   "Students waste time looking for internships.",
+   "Small farms lose crops to disease."
+  ],
+  "turns": [
+   {
+    "en": "Interesting. Who are your competitors?",
+    "tr": "İlginç. Rakipleriniz kimler?",
+    "suggestions": [
+     "There are two, but they are expensive.",
+     "Nobody focuses on this group."
+    ]
+   },
+   {
+    "en": "And how will you make a profit?",
+    "tr": "Peki nasıl kâr edeceksiniz?",
+    "suggestions": [
+     "Companies will pay a monthly fee.",
+     "The basic version is free."
+    ]
+   },
+   {
+    "en": "What would you have done differently if you had started again?",
+    "tr": "Yeniden başlasan neyi farklı yapardın?",
+    "suggestions": [
+     "I would have talked to users first.",
+     "I would have launched sooner."
+    ]
+   },
+   {
+    "en": "Honest answer. Send me your numbers, and let's talk about a deal.",
+    "tr": "Dürüst cevap. Bana rakamlarını gönder, anlaşmayı konuşalım.",
+    "suggestions": [
+     "I'll send them tonight.",
+     "Thank you for your time."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-7",
+  "group": "unit",
+  "level": "B2",
+  "title": "Koçla görüşme",
+  "goal": "Alışkanlıklarını ve pişmanlıklarını konuş",
+  "role": "a supportive study coach talking about habits and motivation",
+  "opening": {
+   "en": "Hi, how have you been coping with your workload lately?",
+   "tr": "Merhaba, son zamanlarda iş yükünle nasıl başa çıkıyorsun?"
+  },
+  "openingSuggestions": [
+   "I feel a bit overwhelmed.",
+   "Better than last month."
+  ],
+  "turns": [
+   {
+    "en": "I see. What do you wish were different?",
+    "tr": "Anlıyorum. Neyin farklı olmasını isterdin?",
+    "suggestions": [
+     "I wish I had more time.",
+     "I wish I didn't procrastinate."
+    ]
+   },
+   {
+    "en": "That's very common. What usually triggers it?",
+    "tr": "Bu çok yaygın. Genelde ne tetikliyor?",
+    "suggestions": [
+     "Big tasks make me anxious.",
+     "My phone is always next to me."
+    ]
+   },
+   {
+    "en": "What's one tiny step you could take today?",
+    "tr": "Bugün atabileceğin küçücük bir adım ne?",
+    "suggestions": [
+     "I could write just one paragraph.",
+     "I could put my phone in another room."
+    ]
+   },
+   {
+    "en": "Perfect. Don't forget to reward yourself afterwards!",
+    "tr": "Harika. Sonrasında kendini ödüllendirmeyi unutma!",
+    "suggestions": [
+     "I will. Thanks for the support.",
+     "I feel more optimistic now."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-8",
+  "group": "unit",
+  "level": "B2",
+  "title": "Taşınma kararı",
+  "goal": "Şehir ve kasaba hayatını karşılaştır",
+  "role": "a real estate agent helping someone choose where to live",
+  "opening": {
+   "en": "So, are you looking for something in the center or in the suburbs?",
+   "tr": "Peki, merkezde mi banliyöde mi bir yer arıyorsunuz?"
+  },
+  "openingSuggestions": [
+   "In the center, close to my office.",
+   "Somewhere quieter, if possible."
+  ],
+  "turns": [
+   {
+    "en": "The center is vibrant, but housing isn't affordable. What's your budget?",
+    "tr": "Merkez canlı ama konutlar uygun fiyatlı değil. Bütçeniz ne kadar?",
+    "suggestions": [
+     "Around a thousand a month.",
+     "I'd rather not spend too much."
+    ]
+   },
+   {
+    "en": "How long a commute could you put up with?",
+    "tr": "Ne kadarlık bir yola katlanabilirsiniz?",
+    "suggestions": [
+     "No more than forty minutes.",
+     "I work from home, so it's not a problem."
+    ]
+   },
+   {
+    "en": "There's a lovely place, but you'd need to have the bathroom renovated.",
+    "tr": "Çok hoş bir yer var ama banyoyu yeniletmeniz gerekir.",
+    "suggestions": [
+     "How much would that cost?",
+     "I'd prefer something ready to move into."
+    ]
+   },
+   {
+    "en": "Understood. I'll send you three options tonight.",
+    "tr": "Anladım. Bu akşam size üç seçenek göndereceğim.",
+    "suggestions": [
+     "That would be great.",
+     "Could you include photos?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-9",
+  "group": "unit",
+  "level": "B2",
+  "title": "Tasarım değerlendirmesi",
+  "goal": "Bir tasarımı nedenleriyle eleştir",
+  "role": "a designer asking for honest feedback on a new app screen",
+  "opening": {
+   "en": "Here is the new home screen. What's your first impression?",
+   "tr": "İşte yeni ana ekran. İlk izlenimin ne?"
+  },
+  "openingSuggestions": [
+   "It looks clean and elegant.",
+   "It's a bit crowded."
+  ],
+  "turns": [
+   {
+    "en": "Thanks. What do you think of the colors?",
+    "tr": "Teşekkürler. Renkler hakkında ne düşünüyorsun?",
+    "suggestions": [
+     "They are vivid but not annoying.",
+     "I'd choose a darker shade."
+    ]
+   },
+   {
+    "en": "Good point. Is there anything that feels clumsy?",
+    "tr": "İyi nokta. Kaba duran bir şey var mı?",
+    "suggestions": [
+     "The buttons are rather small.",
+     "The text is hard to read."
+    ]
+   },
+   {
+    "en": "That's really useful. How would you make it more appealing?",
+    "tr": "Bu çok işe yarar. Nasıl daha çekici yapardın?",
+    "suggestions": [
+     "I'd use fewer elements.",
+     "I'd add a simple illustration."
+    ]
+   },
+   {
+    "en": "Brilliant. I'll show you a new sketch tomorrow.",
+    "tr": "Harika. Yarın sana yeni bir taslak gösteririm.",
+    "suggestions": [
+     "Can't wait to see it.",
+     "Good luck with it!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-10",
+  "group": "unit",
+  "level": "B2",
+  "title": "Çevrim içi ekip toplantısı",
+  "goal": "Durumunu aktar, iş yükünü konuş",
+  "role": "a remote team lead running a short video meeting",
+  "opening": {
+   "en": "Can everybody hear me? Great. Could you start with your update?",
+   "tr": "Herkes beni duyuyor mu? Güzel. Sen kendi durumunla başlar mısın?"
+  },
+  "openingSuggestions": [
+   "Sure. I've finished the login page.",
+   "Sorry, I was on mute. Yes, of course."
+  ],
+  "turns": [
+   {
+    "en": "Thanks. Will you have completed the tests by Thursday?",
+    "tr": "Teşekkürler. Perşembeye kadar testleri tamamlamış olur musun?",
+    "suggestions": [
+     "Yes, I will have finished them by then.",
+     "I might need one more day."
+    ]
+   },
+   {
+    "en": "OK. How is your workload? Be honest.",
+    "tr": "Tamam. İş yükün nasıl? Dürüst ol.",
+    "suggestions": [
+     "It's a bit heavy this week.",
+     "I can take on one more task."
+    ]
+   },
+   {
+    "en": "Let's prioritize, then. What can we postpone?",
+    "tr": "O zaman öncelik belirleyelim. Neyi erteleyebiliriz?",
+    "suggestions": [
+     "The new design can wait.",
+     "We could delegate the report."
+    ]
+   },
+   {
+    "en": "Agreed. Let's wrap up here and touch base tomorrow.",
+    "tr": "Anlaştık. Burada bitirelim, yarın kısaca görüşelim.",
+    "suggestions": [
+     "Thanks, talk to you tomorrow.",
+     "I'll follow up with a summary."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-11",
+  "group": "unit",
+  "level": "B2",
+  "title": "Sunum provası",
+  "goal": "Sunumunu tanıt, soruları yanıtla",
+  "role": "a supportive coworker listening to the learner's presentation rehearsal",
+  "opening": {
+   "en": "I'm ready to listen. Go ahead, how will you start?",
+   "tr": "Dinlemeye hazırım. Buyur, nasıl başlayacaksın?"
+  },
+  "openingSuggestions": [
+   "Good morning, today I'd like to talk about our project.",
+   "I'll begin with a short story."
+  ],
+  "turns": [
+   {
+    "en": "Nice opening! What are your key points?",
+    "tr": "Güzel açılış! Ana noktaların neler?",
+    "suggestions": [
+     "I have three key points.",
+     "First the problem, then our solution."
+    ]
+   },
+   {
+    "en": "OK. Imagine I'm in the audience. Could you elaborate on the second one?",
+    "tr": "Tamam. Dinleyiciyim diyelim. İkincisini biraz açar mısın?",
+    "suggestions": [
+     "Of course. Let me give an example.",
+     "This chart illustrates it."
+    ]
+   },
+   {
+    "en": "Clear. Now, what's the main takeaway?",
+    "tr": "Anlaşılır. Peki akılda kalması gereken ne?",
+    "suggestions": [
+     "In a nutshell, it saves both time and money.",
+     "Small changes make a big difference."
+    ]
+   },
+   {
+    "en": "Excellent! Slow down a little, and you'll be perfect.",
+    "tr": "Mükemmel! Biraz yavaşla, harika olacak.",
+    "suggestions": [
+     "Thanks, I'll rehearse once more.",
+     "Was I too fast?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-12",
+  "group": "unit",
+  "level": "B2",
+  "title": "Etik tartışması",
+  "goal": "Bir teknolojinin yarar ve zararını tart",
+  "role": "a university lecturer leading a small discussion on technology and ethics",
+  "opening": {
+   "en": "Let's begin. Should employers be allowed to use AI to choose candidates?",
+   "tr": "Başlayalım. İşverenlerin aday seçmek için yapay zekâ kullanmasına izin verilmeli mi?"
+  },
+  "openingSuggestions": [
+   "Only with human oversight.",
+   "I think it saves time, but it's risky."
+  ],
+  "turns": [
+   {
+    "en": "Good. What kind of harm could it cause?",
+    "tr": "Güzel. Ne tür zararlara yol açabilir?",
+    "suggestions": [
+     "It could repeat old biases.",
+     "People might be rejected without a reason."
+    ]
+   },
+   {
+    "en": "True. But humans are biased too, aren't they?",
+    "tr": "Doğru. Ama insanlar da taraflı değil mi?",
+    "suggestions": [
+     "Yes, but we can question a human.",
+     "That's why we need clear rules."
+    ]
+   },
+   {
+    "en": "So who should be liable when something goes wrong?",
+    "tr": "Peki bir şey ters gittiğinde kim sorumlu olmalı?",
+    "suggestions": [
+     "The company that uses it.",
+     "Both the developer and the employer."
+    ]
+   },
+   {
+    "en": "A thoughtful answer. That's exactly the dilemma lawmakers face.",
+    "tr": "Düşünülmüş bir cevap. Yasa koyucuların ikilemi tam da bu.",
+    "suggestions": [
+     "It's a difficult question.",
+     "I'd like to read more about it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-1",
+  "group": "unit",
+  "level": "C1",
+  "title": "Tez danışmanıyla görüşme",
+  "goal": "Araştırma sorunu savun, zayıf yanlarını kabul et",
+  "role": "a demanding but fair thesis supervisor",
+  "opening": {
+   "en": "I've read your draft. What would you say is your central claim?",
+   "tr": "Taslağını okudum. Merkezdeki iddian nedir?"
+  },
+  "openingSuggestions": [
+   "I argue that the effect is limited.",
+   "My main claim concerns early detection."
+  ],
+  "turns": [
+   {
+    "en": "And what evidence substantiates that?",
+    "tr": "Peki bunu hangi kanıt destekliyor?",
+    "suggestions": [
+     "The data from two independent samples.",
+     "I base it on empirical results."
+    ]
+   },
+   {
+    "en": "I noticed a discrepancy between your tables. How do you account for it?",
+    "tr": "Tabloların arasında bir uyuşmazlık fark ettim. Bunu nasıl açıklıyorsun?",
+    "suggestions": [
+     "It may be due to missing data.",
+     "That is a limitation I should address."
+    ]
+   },
+   {
+    "en": "A plausible answer. Is your premise beyond question, though?",
+    "tr": "Akla yatkın bir cevap. Ama öncülün tartışmasız mı?",
+    "suggestions": [
+     "Not entirely. I will discuss that in the text.",
+     "I would argue that it is well supported."
+    ]
+   },
+   {
+    "en": "Good. Clarify the scope, and you'll have a coherent paper.",
+    "tr": "Güzel. Kapsamı netleştir, tutarlı bir makalen olur.",
+    "suggestions": [
+     "Thank you, that is very helpful.",
+     "I'll send the revised version on Friday."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-2",
+  "group": "unit",
+  "level": "C1",
+  "title": "Ofis sohbeti",
+  "goal": "Deyimleri doğal biçimde kullan",
+  "role": "a witty American colleague chatting informally at the end of a long day",
+  "opening": {
+   "en": "What a day! I'm ready to call it a day. How about you?",
+   "tr": "Ne gündü ama! Ben paydosa hazırım. Ya sen?"
+  },
+  "openingSuggestions": [
+   "Same here. I'm exhausted.",
+   "I still have one thing to finish."
+  ],
+  "turns": [
+   {
+    "en": "Is that the report? I thought it would be a piece of cake.",
+    "tr": "O rapor mu? Çocuk oyuncağı olur sanmıştım.",
+    "suggestions": [
+     "Far from it, unfortunately.",
+     "It was, until the numbers changed."
+    ]
+   },
+   {
+    "en": "Ouch. Have you and the boss finally seen eye to eye on the deadline?",
+    "tr": "Of. Müdürle teslim tarihinde nihayet anlaştınız mı?",
+    "suggestions": [
+     "Not yet. It's still up in the air.",
+     "Yes, after a long discussion."
+    ]
+   },
+   {
+    "en": "Well, sometimes you just have to bite the bullet. Any plans tonight?",
+    "tr": "Bazen dişini sıkman gerekiyor. Bu akşam planın var mı?",
+    "suggestions": [
+     "Not really, I'll play it by ear.",
+     "I might stay in. I feel under the weather."
+    ]
+   },
+   {
+    "en": "Take care of yourself, then. Tomorrow we'll hit the ground running!",
+    "tr": "O zaman kendine iyi bak. Yarın hızlı başlarız!",
+    "suggestions": [
+     "Absolutely. Good night!",
+     "Let's not overdo it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-3",
+  "group": "unit",
+  "level": "C1",
+  "title": "Maaş görüşmesi",
+  "goal": "Teklifi kibarca ama kararlılıkla müzakere et",
+  "role": "an HR manager making a job offer and negotiating the salary",
+  "opening": {
+   "en": "We're delighted to offer you the position. The salary is fifty thousand a year.",
+   "tr": "Size pozisyonu teklif etmekten mutluyuz. Maaş yılda elli bin."
+  },
+  "openingSuggestions": [
+   "Thank you. I'm very interested in the role.",
+   "I appreciate the offer."
+  ],
+  "turns": [
+   {
+    "en": "Great. Do you have any questions about the terms?",
+    "tr": "Harika. Şartlar hakkında sorunuz var mı?",
+    "suggestions": [
+     "I was hoping there might be some flexibility on the salary.",
+     "Could you clarify the bonus?"
+    ]
+   },
+   {
+    "en": "I see. What figure did you have in mind?",
+    "tr": "Anlıyorum. Aklınızdaki rakam neydi?",
+    "suggestions": [
+     "Given my experience, something closer to fifty-five.",
+     "Similar roles seem to offer slightly more."
+    ]
+   },
+   {
+    "en": "That may not be feasible, but I could offer five extra days of leave.",
+    "tr": "Bu mümkün olmayabilir ama beş gün fazladan izin önerebilirim.",
+    "suggestions": [
+     "Would you consider meeting halfway?",
+     "That's a fair compromise."
+    ]
+   },
+   {
+    "en": "Let me talk to the team. I'm sure we can find a mutual solution.",
+    "tr": "Ekiple konuşayım. Ortak bir çözüm bulacağımızdan eminim.",
+    "suggestions": [
+     "Thank you, I look forward to hearing from you.",
+     "I appreciate your flexibility."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-4",
+  "group": "unit",
+  "level": "C1",
+  "title": "Panel tartışması",
+  "goal": "Karmaşık bir konuda dengeli görüş bildir",
+  "role": "a panel moderator asking nuanced questions about social change",
+  "opening": {
+   "en": "Welcome. Should voting be compulsory? It's a controversial question.",
+   "tr": "Hoş geldiniz. Oy vermek zorunlu olmalı mı? Tartışmalı bir soru."
+  },
+  "openingSuggestions": [
+   "I can see both sides of the argument.",
+   "I'm inclined to say no."
+  ],
+  "turns": [
+   {
+    "en": "Go on. Wouldn't it reduce inequality in representation?",
+    "tr": "Devam edin. Temsildeki eşitsizliği azaltmaz mıydı?",
+    "suggestions": [
+     "It might, but forcing people is problematic.",
+     "To some extent, yes."
+    ]
+   },
+   {
+    "en": "Critics say people have become complacent. Is that fair?",
+    "tr": "Eleştirmenler insanların rehavete kapıldığını söylüyor. Bu adil mi?",
+    "suggestions": [
+     "That overlooks deeper causes.",
+     "There is some truth in it."
+    ]
+   },
+   {
+    "en": "So what would you advocate instead?",
+    "tr": "Peki bunun yerine neyi savunurdunuz?",
+    "suggestions": [
+     "Better civic education in schools.",
+     "Making it easier to vote."
+    ]
+   },
+   {
+    "en": "A balanced view. Is there any consensus we can end on?",
+    "tr": "Dengeli bir görüş. Üzerinde uzlaşabileceğimiz bir nokta var mı?",
+    "suggestions": [
+     "We all agree that participation matters.",
+     "Perhaps that the system needs to change."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-5",
+  "group": "unit",
+  "level": "C1",
+  "title": "Yöneticiyle görüşme",
+  "goal": "Ekip sorununa resmî ve yapıcı öneri sun",
+  "role": "a senior director asking the learner for recommendations about a struggling team",
+  "opening": {
+   "en": "Thanks for coming in. Morale in the team seems low. What's your assessment?",
+   "tr": "Geldiğin için teşekkürler. Ekipte moral düşük görünüyor. Değerlendirmen ne?"
+  },
+  "openingSuggestions": [
+   "People feel they lack autonomy.",
+   "The recent changes were badly communicated."
+  ],
+  "turns": [
+   {
+    "en": "I appreciate your honesty. What do you recommend?",
+    "tr": "Dürüstlüğün için teşekkür ederim. Ne öneriyorsun?",
+    "suggestions": [
+     "I suggest that we streamline the meetings.",
+     "I recommend that each person own a project."
+    ]
+   },
+   {
+    "en": "Interesting. Wouldn't that undermine the hierarchy?",
+    "tr": "İlginç. Bu hiyerarşiyi zayıflatmaz mı?",
+    "suggestions": [
+     "Not if the goals are clear.",
+     "It might, but the benefits outweigh the risk."
+    ]
+   },
+   {
+    "en": "Fair point. Who should spearhead this?",
+    "tr": "Haklısın. Buna kim öncülük etmeli?",
+    "suggestions": [
+     "I'd be willing to do it.",
+     "Someone the team already trusts."
+    ]
+   },
+   {
+    "en": "Decisive. I like that. Let's review it in a month.",
+    "tr": "Kararlısın. Bunu sevdim. Bir ay sonra gözden geçirelim.",
+    "suggestions": [
+     "Thank you for your trust.",
+     "I'll prepare a short plan."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-6",
+  "group": "unit",
+  "level": "C1",
+  "title": "Veri sunumu",
+  "goal": "Grafiği yorumla, yanlış çıkarımlardan kaçın",
+  "role": "a sharp chief executive questioning the learner's data report",
+  "opening": {
+   "en": "I've looked at your chart. Why did revenue plummet in April?",
+   "tr": "Grafiğine baktım. Gelir nisanda neden çakıldı?"
+  },
+  "openingSuggestions": [
+   "I attribute it to the price change.",
+   "That was mostly a seasonal effect."
+  ],
+  "turns": [
+   {
+    "en": "Are you sure that's causation, not just correlation?",
+    "tr": "Bunun korelasyon değil nedensellik olduğundan emin misin?",
+    "suggestions": [
+     "Not entirely. We need a controlled test.",
+     "The timing strongly suggests it."
+    ]
+   },
+   {
+    "en": "And how should I interpret the surge in June?",
+    "tr": "Peki hazirandaki ani artışı nasıl yorumlamalıyım?",
+    "suggestions": [
+     "It was an anomaly caused by one client.",
+     "It marks the start of steady growth."
+    ]
+   },
+   {
+    "en": "What proportion of our users does that represent?",
+    "tr": "Bu, kullanıcılarımızın ne kadarını temsil ediyor?",
+    "suggestions": [
+     "Roughly fifteen percent.",
+     "A negligible part, to be honest."
+    ]
+   },
+   {
+    "en": "Clear answers. What trajectory do you expect next year?",
+    "tr": "Net cevaplar. Gelecek yıl nasıl bir gidişat bekliyorsun?",
+    "suggestions": [
+     "Moderate but steady growth.",
+     "I'd rather not extrapolate too far."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-7",
+  "group": "unit",
+  "level": "C1",
+  "title": "Kimlik üzerine söyleşi",
+  "goal": "Kendi kültürel deneyimini incelikle anlat",
+  "role": "a documentary maker interviewing people about identity and belonging",
+  "opening": {
+   "en": "Thanks for doing this. What gives you a sense of belonging?",
+   "tr": "Katıldığın için teşekkürler. Sana aidiyet duygusunu ne veriyor?"
+  },
+  "openingSuggestions": [
+   "My language, more than anything.",
+   "The people rather than the place."
+  ],
+  "turns": [
+   {
+    "en": "That's beautifully put. How did your upbringing shape that?",
+    "tr": "Çok güzel ifade ettin. Yetiştirilme tarzın bunu nasıl şekillendirdi?",
+    "suggestions": [
+     "My grandparents' stories played a big role.",
+     "I grew up between two cities."
+    ]
+   },
+   {
+    "en": "I've never felt fully at home anywhere. Have you?",
+    "tr": "Ben hiçbir yerde tam evimde hissetmedim. Sen hissettin mi?",
+    "suggestions": [
+     "Neither have I, to be honest.",
+     "I have, but only recently."
+    ]
+   },
+   {
+    "en": "What stereotype about your culture bothers you the most?",
+    "tr": "Kültürün hakkındaki hangi kalıp yargı seni en çok rahatsız ediyor?",
+    "suggestions": [
+     "That we are all the same.",
+     "The idea that tradition means standing still."
+    ]
+   },
+   {
+    "en": "A powerful thought to end on. Is there one custom you'd never give up?",
+    "tr": "Güçlü bir kapanış düşüncesi. Asla vazgeçmeyeceğin bir âdet var mı?",
+    "suggestions": [
+     "Long breakfasts with my family.",
+     "Yes, and so would most people I know."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-8",
+  "group": "unit",
+  "level": "C1",
+  "title": "Kamp ateşi hikâyesi",
+  "goal": "Merak uyandıran bir hikâye anlat",
+  "role": "an enthusiastic listener around a campfire who keeps asking what happened next",
+  "opening": {
+   "en": "The fire is ready. It's your turn. Tell us something gripping!",
+   "tr": "Ateş hazır. Sıra sende. Sürükleyici bir şey anlat!"
+  },
+  "openingSuggestions": [
+   "It happened to me last winter.",
+   "OK, but it's a bit far-fetched."
+  ],
+  "turns": [
+   {
+    "en": "Oh, I love it already. Where were you?",
+    "tr": "Şimdiden bayıldım. Neredeydin?",
+    "suggestions": [
+     "I was alone in an old house.",
+     "I was about to board a night bus."
+    ]
+   },
+   {
+    "en": "Don't stop there! Then what happened?",
+    "tr": "Orada durma! Sonra ne oldu?",
+    "suggestions": [
+     "Suddenly I heard someone whisper my name.",
+     "I caught a glimpse of a strange light."
+    ]
+   },
+   {
+    "en": "I'm shivering! What did you do?",
+    "tr": "Titriyorum! Ne yaptın?",
+    "suggestions": [
+     "I was going to run, but I couldn't move.",
+     "I stumbled and dropped my phone."
+    ]
+   },
+   {
+    "en": "No way! Is there a twist, or is this a cliffhanger?",
+    "tr": "Olamaz! Beklenmedik bir son mu var, yoksa merakta mı bırakacaksın?",
+    "suggestions": [
+     "It turned out to be my neighbor.",
+     "You'll find out tomorrow night!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-9",
+  "group": "unit",
+  "level": "C1",
+  "title": "Ürün toplantısı",
+  "goal": "Ürün stratejisini savun, riskleri tart",
+  "role": "a product director challenging the learner's product strategy",
+  "opening": {
+   "en": "Let's be frank. The market looks saturated. Why would we enter it?",
+   "tr": "Açık konuşalım. Pazar doymuş görünüyor. Neden girelim?"
+  },
+  "openingSuggestions": [
+   "There is an untapped niche among students.",
+   "Our approach is genuinely different."
+  ],
+  "turns": [
+   {
+    "en": "Downloads are easy. How will you deal with churn?",
+    "tr": "İndirme kolay. Müşteri kaybıyla nasıl başa çıkacaksın?",
+    "suggestions": [
+     "By focusing on retention from day one.",
+     "We'll follow up with every user who leaves."
+    ]
+   },
+   {
+    "en": "And how do you plan to monetize it?",
+    "tr": "Peki bundan nasıl gelir elde edeceksin?",
+    "suggestions": [
+     "Through a small monthly subscription.",
+     "Companies will pay, students won't."
+    ]
+   },
+   {
+    "en": "What if it doesn't gain traction in six months?",
+    "tr": "Ya altı ayda ilgi görmezse?",
+    "suggestions": [
+     "Then we pivot in light of the data.",
+     "We'd still have enough runway."
+    ]
+   },
+   {
+    "en": "You've thought this through. Prepare a pitch for the board.",
+    "tr": "Bunu iyi düşünmüşsün. Kurul için bir tanıtım hazırla.",
+    "suggestions": [
+     "I'll have it ready by Monday.",
+     "Thank you, I won't let you down."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-10",
+  "group": "unit",
+  "level": "C1",
+  "title": "Geri bildirim görüşmesi",
+  "goal": "Eleştiriyi al, savun ve uzlaş",
+  "role": "a senior engineer giving the learner candid feedback on their work",
+  "opening": {
+   "en": "Do you have a minute? I'd like to give you some feedback on the project.",
+   "tr": "Bir dakikan var mı? Projeyle ilgili geri bildirim vermek istiyorum."
+  },
+  "openingSuggestions": [
+   "Of course. Please be candid.",
+   "Sure, I was hoping you would."
+  ],
+  "turns": [
+   {
+    "en": "The idea has real merit. However, the documentation is a bit superficial.",
+    "tr": "Fikrin gerçek bir değeri var. Ancak belgeleme biraz yüzeysel.",
+    "suggestions": [
+     "That's fair. I ran out of time.",
+     "Could you point to a specific part?"
+    ]
+   },
+   {
+    "en": "The setup section, for instance. I found it convoluted.",
+    "tr": "Mesela kurulum bölümü. Bana dolambaçlı geldi.",
+    "suggestions": [
+     "I'll make it more concise.",
+     "Much as I agree, some details are necessary."
+    ]
+   },
+   {
+    "en": "Good point. On the other hand, your tests are meticulous. I commend you for that.",
+    "tr": "Haklısın. Öte yandan testlerin çok titiz. Bunun için seni takdir ediyorum.",
+    "suggestions": [
+     "Thank you, that means a lot.",
+     "I learned it from the last project."
+    ]
+   },
+   {
+    "en": "Keep it up. There's always room for improvement, for all of us.",
+    "tr": "Böyle devam et. Hepimiz için gelişme payı her zaman var.",
+    "suggestions": [
+     "I'll refine it this week.",
+     "Thanks for being so constructive."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-11",
+  "group": "unit",
+  "level": "C1",
+  "title": "Şeytanın avukatı",
+  "goal": "Mantık hatalarını göster, çıkarımını savun",
+  "role": "a philosophy enthusiast who plays devil's advocate",
+  "opening": {
+   "en": "I have a theory: people who wake up at five are more successful. Convinced?",
+   "tr": "Bir teorim var: Beşte kalkanlar daha başarılı. İkna oldun mu?"
+  },
+  "openingSuggestions": [
+   "Not quite. Isn't that anecdotal?",
+   "You might be confusing cause and effect."
+  ],
+  "turns": [
+   {
+    "en": "But every CEO I follow does it! They can't all be wrong.",
+    "tr": "Ama takip ettiğim her CEO bunu yapıyor! Hepsi yanılıyor olamaz.",
+    "suggestions": [
+     "What about those who did it and failed?",
+     "That sounds like confirmation bias."
+    ]
+   },
+   {
+    "en": "Hmm. So what can we infer from it, if anything?",
+    "tr": "Hmm. Peki bundan bir şey çıkarabilir miyiz?",
+    "suggestions": [
+     "Only that some successful people wake up early.",
+     "Very little without proper data."
+    ]
+   },
+   {
+    "en": "Let me play devil's advocate. Couldn't discipline be the hidden factor?",
+    "tr": "Şeytanın avukatlığını yapayım. Gizli etken disiplin olamaz mı?",
+    "suggestions": [
+     "That might well be the case.",
+     "Possibly, but we'd have to test it."
+    ]
+   },
+   {
+    "en": "Your reasoning is sound. I needn't have set my alarm for five!",
+    "tr": "Akıl yürütmen sağlam. Alarmımı beşe kurmama gerek yokmuş!",
+    "suggestions": [
+     "Sleep is underrated, after all.",
+     "At least you saw the sunrise."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-12",
+  "group": "unit",
+  "level": "C1",
+  "title": "Resmî telefon görüşmesi",
+  "goal": "Başvurun hakkında resmî dilde bilgi iste",
+  "role": "a formal admissions officer at an international organization",
+  "opening": {
+   "en": "Good morning, admissions office. How may I assist you?",
+   "tr": "Günaydın, kabul ofisi. Nasıl yardımcı olabilirim?"
+  },
+  "openingSuggestions": [
+   "I'm calling with regard to my application.",
+   "I would like to make an inquiry."
+  ],
+  "turns": [
+   {
+    "en": "Certainly. May I have your reference number?",
+    "tr": "Elbette. Referans numaranızı alabilir miyim?",
+    "suggestions": [
+     "Yes, it is four two one seven.",
+     "I'm afraid I don't have it with me."
+    ]
+   },
+   {
+    "en": "Thank you. I see that one document is missing.",
+    "tr": "Teşekkürler. Bir belgenin eksik olduğunu görüyorum.",
+    "suggestions": [
+     "Could you tell me which one it is?",
+     "I would be grateful for more details."
+    ]
+   },
+   {
+    "en": "It is the proof of enrollment. You are eligible once we receive it.",
+    "tr": "Öğrenci belgesi. Onu aldığımızda uygun duruma geçeceksiniz.",
+    "suggestions": [
+     "I'll send it at my earliest convenience.",
+     "Would it be possible to extend the deadline?"
+    ]
+   },
+   {
+    "en": "We can expedite the process. Should you need anything else, please let us know.",
+    "tr": "Süreci hızlandırabiliriz. Başka bir ihtiyacınız olursa lütfen bildirin.",
+    "suggestions": [
+     "Thank you for your assistance.",
+     "I appreciate your help."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-13",
+  "group": "unit",
+  "level": "A1",
+  "title": "Doktora gidiyorsun",
+  "goal": "Neren ağrıyor anlat, tavsiye iste",
+  "role": "a kind family doctor talking to the learner",
+  "opening": {
+   "en": "Hello! Come in and sit down. How do you feel today?",
+   "tr": "Merhaba! Gel, otur. Bugün nasıl hissediyorsun?"
+  },
+  "openingSuggestions": [
+   "I don't feel well.",
+   "My head hurts."
+  ],
+  "turns": [
+   {
+    "en": "I am sorry to hear that. Do you have a fever?",
+    "tr": "Üzüldüm. Ateşin var mı?",
+    "suggestions": [
+     "Yes, I have a fever.",
+     "No, but I am very tired."
+    ]
+   },
+   {
+    "en": "How long do you feel like this?",
+    "tr": "Ne zamandır böylesin?",
+    "suggestions": [
+     "Since yesterday.",
+     "For three days."
+    ]
+   },
+   {
+    "en": "Drink a lot of water and rest. Do you have any medicine at home?",
+    "tr": "Bol su iç ve dinlen. Evde ilacın var mı?",
+    "suggestions": [
+     "Yes, I have some.",
+     "No, I don't have any."
+    ]
+   },
+   {
+    "en": "All right. Come back on Friday if you are still sick.",
+    "tr": "Tamam. Hâlâ hastaysan cuma günü yine gel.",
+    "suggestions": [
+     "Thank you, doctor.",
+     "OK, see you on Friday."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-14",
+  "group": "unit",
+  "level": "A1",
+  "title": "Birlikte yemek yapalım",
+  "goal": "Malzemeleri söyle, yemeği seç",
+  "role": "a roommate who wants to cook dinner together",
+  "opening": {
+   "en": "I am so hungry! What can we cook tonight?",
+   "tr": "Çok açım! Bu akşam ne pişirebiliriz?"
+  },
+  "openingSuggestions": [
+   "We can make pasta.",
+   "Let's make an omelet."
+  ],
+  "turns": [
+   {
+    "en": "Good idea! What do we need?",
+    "tr": "İyi fikir! Neye ihtiyacımız var?",
+    "suggestions": [
+     "We need eggs and tomatoes.",
+     "We need pasta and cheese."
+    ]
+   },
+   {
+    "en": "I can cut the vegetables. What can you do?",
+    "tr": "Ben sebzeleri keserim. Sen ne yapabilirsin?",
+    "suggestions": [
+     "I can mix the eggs.",
+     "I can set the table."
+    ]
+   },
+   {
+    "en": "Great. Do you like spicy food?",
+    "tr": "Harika. Acı sever misin?",
+    "suggestions": [
+     "Yes, I love it.",
+     "No, I don't like it."
+    ]
+   },
+   {
+    "en": "OK! Dinner is ready in ten minutes.",
+    "tr": "Tamam! Yemek on dakikaya hazır.",
+    "suggestions": [
+     "It smells good!",
+     "Thank you!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-15",
+  "group": "unit",
+  "level": "A1",
+  "title": "Hangi sporu seversin?",
+  "goal": "Sevdiğin sporu anlat, bir plan yap",
+  "role": "a friendly person at the gym who wants to play a sport with the learner",
+  "opening": {
+   "en": "Hi! Are you new at this gym? Do you like sports?",
+   "tr": "Selam! Bu salonda yeni misin? Spor sever misin?"
+  },
+  "openingSuggestions": [
+   "Yes, I love sports.",
+   "A little. I like walking."
+  ],
+  "turns": [
+   {
+    "en": "Me too. What is your favorite sport?",
+    "tr": "Ben de. En sevdiğin spor ne?",
+    "suggestions": [
+     "I like playing tennis.",
+     "My favorite sport is swimming."
+    ]
+   },
+   {
+    "en": "Nice! How often do you do it?",
+    "tr": "Güzel! Ne sıklıkla yapıyorsun?",
+    "suggestions": [
+     "Twice a week.",
+     "Only on weekends."
+    ]
+   },
+   {
+    "en": "We play volleyball on Sundays. Do you want to come?",
+    "tr": "Pazarları voleybol oynuyoruz. Gelmek ister misin?",
+    "suggestions": [
+     "Yes, I would love to!",
+     "Sorry, I am busy on Sunday."
+    ]
+   },
+   {
+    "en": "No problem. See you around!",
+    "tr": "Sorun değil. Görüşürüz!",
+    "suggestions": [
+     "See you!",
+     "Thanks, bye!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-16",
+  "group": "unit",
+  "level": "A1",
+  "title": "Ne iş yapıyorsun?",
+  "goal": "İşini ya da istediğin işi anlat",
+  "role": "a friendly passenger sitting next to the learner on a train",
+  "opening": {
+   "en": "Hello! This train is slow today. Do you go to work by train?",
+   "tr": "Merhaba! Bu tren bugün yavaş. İşe trenle mi gidiyorsun?"
+  },
+  "openingSuggestions": [
+   "Yes, every day.",
+   "No, I am a student."
+  ],
+  "turns": [
+   {
+    "en": "I see. I am a photographer. What do you do?",
+    "tr": "Anladım. Ben fotoğrafçıyım. Sen ne yapıyorsun?",
+    "suggestions": [
+     "I am an engineer.",
+     "I study at a university."
+    ]
+   },
+   {
+    "en": "That sounds interesting. Do you like it?",
+    "tr": "İlginçmiş. Seviyor musun?",
+    "suggestions": [
+     "Yes, I love it.",
+     "It is hard, but I like it."
+    ]
+   },
+   {
+    "en": "What do you want to do in the future?",
+    "tr": "Gelecekte ne yapmak istiyorsun?",
+    "suggestions": [
+     "I want to work in a big company.",
+     "I want to have my own shop."
+    ]
+   },
+   {
+    "en": "Good luck! This is my stop. Bye!",
+    "tr": "Bol şans! Bu benim durağım. Hoşça kal!",
+    "suggestions": [
+     "Thank you! Bye!",
+     "Have a nice day!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-17",
+  "group": "unit",
+  "level": "A1",
+  "title": "En iyi arkadaşını anlat",
+  "goal": "Bir arkadaşını sıfatlarla tanıt",
+  "role": "a new friend who is curious about the learner's best friend",
+  "opening": {
+   "en": "I love your photo! Who is this person next to you?",
+   "tr": "Fotoğrafına bayıldım! Yanındaki kim?"
+  },
+  "openingSuggestions": [
+   "She is my best friend.",
+   "He is my brother."
+  ],
+  "turns": [
+   {
+    "en": "Oh, nice! What is this person like?",
+    "tr": "Ne güzel! Nasıl biri?",
+    "suggestions": [
+     "She is kind and funny.",
+     "He is very smart."
+    ]
+   },
+   {
+    "en": "You are lucky. What do you do together?",
+    "tr": "Şanslısın. Birlikte ne yaparsınız?",
+    "suggestions": [
+     "We watch movies.",
+     "We play games and talk."
+    ]
+   },
+   {
+    "en": "And you? Are you a quiet person?",
+    "tr": "Peki sen? Sakin biri misin?",
+    "suggestions": [
+     "Yes, I am a little shy.",
+     "No, I talk a lot!"
+    ]
+   },
+   {
+    "en": "Haha, I can see that. Let's be friends too!",
+    "tr": "Haha, görebiliyorum. Biz de arkadaş olalım!",
+    "suggestions": [
+     "Yes, of course!",
+     "I would like that."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-18",
+  "group": "unit",
+  "level": "A1",
+  "title": "Otele yerleşiyorsun",
+  "goal": "Odanı sor, eşyaların yerini öğren",
+  "role": "a hotel receptionist welcoming the learner",
+  "opening": {
+   "en": "Good afternoon and welcome to our hotel! What is your name?",
+   "tr": "İyi günler, otelimize hoş geldiniz! Adınız nedir?"
+  },
+  "openingSuggestions": [
+   "My name is Can.",
+   "Hello! I am Elif."
+  ],
+  "turns": [
+   {
+    "en": "Thank you. Do you want a single or a double room?",
+    "tr": "Teşekkürler. Tek mi çift kişilik mi oda istersiniz?",
+    "suggestions": [
+     "A single room, please.",
+     "A double room, please."
+    ]
+   },
+   {
+    "en": "Your room is on the third floor. Do you have any bags?",
+    "tr": "Odanız üçüncü katta. Bavulunuz var mı?",
+    "suggestions": [
+     "Yes, I have two bags.",
+     "No, only this backpack."
+    ]
+   },
+   {
+    "en": "The pool is behind the hotel. Do you have a question?",
+    "tr": "Havuz otelin arkasında. Sorunuz var mı?",
+    "suggestions": [
+     "What time is breakfast?",
+     "Where is the beach?"
+    ]
+   },
+   {
+    "en": "It is easy. Here is a map. Enjoy your stay!",
+    "tr": "Kolay. İşte harita. İyi tatiller!",
+    "suggestions": [
+     "Thank you very much!",
+     "Thanks! See you later."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-19",
+  "group": "unit",
+  "level": "A1",
+  "title": "Röportaj oyunu",
+  "goal": "Sorulara cevap ver, sen de soru sor",
+  "role": "a student making a short interview for a school newspaper",
+  "opening": {
+   "en": "Hi! I write for the school newspaper. Can I ask you some questions?",
+   "tr": "Selam! Okul gazetesi için yazıyorum. Sana birkaç soru sorabilir miyim?"
+  },
+  "openingSuggestions": [
+   "Yes, of course.",
+   "Sure, go ahead."
+  ],
+  "turns": [
+   {
+    "en": "Great! Where do you live?",
+    "tr": "Harika! Nerede yaşıyorsun?",
+    "suggestions": [
+     "I live in Istanbul.",
+     "I live near the school."
+    ]
+   },
+   {
+    "en": "What do you do after school or work?",
+    "tr": "Okuldan ya da işten sonra ne yaparsın?",
+    "suggestions": [
+     "I meet my friends.",
+     "I go home and rest."
+    ]
+   },
+   {
+    "en": "Who is your favorite singer?",
+    "tr": "En sevdiğin şarkıcı kim?",
+    "suggestions": [
+     "I love Tarkan.",
+     "I don't have one."
+    ]
+   },
+   {
+    "en": "Thank you! Do you have a question for me?",
+    "tr": "Teşekkürler! Bana bir sorun var mı?",
+    "suggestions": [
+     "When does the newspaper come out?",
+     "Why do you like writing?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a1-20",
+  "group": "unit",
+  "level": "A1",
+  "title": "Dünkü günün",
+  "goal": "Dün ne yaptığını anlat",
+  "role": "a coworker having coffee with the learner on Monday morning",
+  "opening": {
+   "en": "Good morning! You look happy. What did you do yesterday?",
+   "tr": "Günaydın! Mutlu görünüyorsun. Dün ne yaptın?"
+  },
+  "openingSuggestions": [
+   "I visited my friends.",
+   "I stayed home."
+  ],
+  "turns": [
+   {
+    "en": "That sounds nice. Did you cook something?",
+    "tr": "Kulağa hoş geliyor. Bir şey pişirdin mi?",
+    "suggestions": [
+     "Yes, I cooked pasta.",
+     "No, we ordered pizza."
+    ]
+   },
+   {
+    "en": "Yummy! Did you watch a movie?",
+    "tr": "Nefis! Film izledin mi?",
+    "suggestions": [
+     "Yes, I watched a comedy.",
+     "No, I played games."
+    ]
+   },
+   {
+    "en": "I cleaned my apartment all day. I am tired!",
+    "tr": "Ben bütün gün evimi temizledim. Yorgunum!",
+    "suggestions": [
+     "Oh no! Poor you.",
+     "You need a coffee!"
+    ]
+   },
+   {
+    "en": "You are right. Let's have a coffee now.",
+    "tr": "Haklısın. Hadi şimdi kahve içelim.",
+    "suggestions": [
+     "Good idea!",
+     "Yes, let's go."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-13",
+  "group": "unit",
+  "level": "A2",
+  "title": "Bankada bir işlem",
+  "goal": "Kibarca isteğini söyle, bilgini ver",
+  "role": "a patient bank clerk helping the learner open an account",
+  "opening": {
+   "en": "Good morning! How can I help you?",
+   "tr": "Günaydın! Nasıl yardımcı olabilirim?"
+  },
+  "openingSuggestions": [
+   "I would like to open an account.",
+   "Could I send some money abroad?"
+  ],
+  "turns": [
+   {
+    "en": "Of course. May I see your identity card?",
+    "tr": "Elbette. Kimliğinizi görebilir miyim?",
+    "suggestions": [
+     "Yes, here you are.",
+     "Can I use my passport?"
+    ]
+   },
+   {
+    "en": "Thank you. Could you fill in this form?",
+    "tr": "Teşekkürler. Bu formu doldurur musunuz?",
+    "suggestions": [
+     "Sure. Can I borrow a pen?",
+     "Do I need to write my address?"
+    ]
+   },
+   {
+    "en": "Yes, please. Would you like a bank card too?",
+    "tr": "Evet, lütfen. Banka kartı da ister misiniz?",
+    "suggestions": [
+     "Yes, how much does it cost?",
+     "No, thank you."
+    ]
+   },
+   {
+    "en": "It is free, and it will come in five days. Anything else?",
+    "tr": "Ücretsiz, beş gün içinde gelir. Başka bir şey?",
+    "suggestions": [
+     "No, that's all. Thank you!",
+     "What time do you close?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-14",
+  "group": "unit",
+  "level": "A2",
+  "title": "Okul yıllarını anlat",
+  "goal": "Okulda neler yapmak zorundaydın, anlat",
+  "role": "a curious journalist writing about school life in different countries",
+  "opening": {
+   "en": "Hi! I am writing about schools. What was your school like?",
+   "tr": "Merhaba! Okullar hakkında yazıyorum. Senin okulun nasıldı?"
+  },
+  "openingSuggestions": [
+   "It was big and noisy.",
+   "It was a small school near my house."
+  ],
+  "turns": [
+   {
+    "en": "Interesting. Did you have to wear a uniform?",
+    "tr": "İlginç. Üniforma giymek zorunda mıydın?",
+    "suggestions": [
+     "Yes, we had to wear one.",
+     "No, we didn't have to."
+    ]
+   },
+   {
+    "en": "And what was your favorite subject?",
+    "tr": "En sevdiğin ders neydi?",
+    "suggestions": [
+     "I loved math.",
+     "I liked history the most."
+    ]
+   },
+   {
+    "en": "Did you have to do a lot of homework?",
+    "tr": "Çok ödev yapmak zorunda mıydın?",
+    "suggestions": [
+     "Yes, every evening!",
+     "Not really, only on weekends."
+    ]
+   },
+   {
+    "en": "Thank you, this is great for my article!",
+    "tr": "Teşekkürler, yazım için harika oldu!",
+    "suggestions": [
+     "You're welcome!",
+     "Can I read it later?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-15",
+  "group": "unit",
+  "level": "A2",
+  "title": "Bu akşam ne izleyelim?",
+  "goal": "Sevdiğin türü söyle, bir film seçin",
+  "role": "a friend choosing a film to watch with the learner tonight",
+  "opening": {
+   "en": "I made popcorn! What kind of films do you like?",
+   "tr": "Mısır patlattım! Ne tür filmler seversin?"
+  },
+  "openingSuggestions": [
+   "I like comedies.",
+   "I love science fiction."
+  ],
+  "turns": [
+   {
+    "en": "Good choice. Do you want to watch with subtitles?",
+    "tr": "İyi seçim. Altyazılı mı izlemek istersin?",
+    "suggestions": [
+     "Yes, I read them quickly.",
+     "No, I understand well."
+    ]
+   },
+   {
+    "en": "OK. What was the last film you really enjoyed?",
+    "tr": "Peki. Gerçekten sevdiğin son film neydi?",
+    "suggestions": [
+     "I watched a great thriller.",
+     "I don't remember the name."
+    ]
+   },
+   {
+    "en": "And did it end happily?",
+    "tr": "Peki mutlu mu bitti?",
+    "suggestions": [
+     "Yes, it ended perfectly.",
+     "No, the ending was sad."
+    ]
+   },
+   {
+    "en": "I want to see it too! Now sit down, it is starting.",
+    "tr": "Ben de izlemek istiyorum! Hadi otur, başlıyor.",
+    "suggestions": [
+     "Turn up the volume, please.",
+     "Pass me the popcorn!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-16",
+  "group": "unit",
+  "level": "A2",
+  "title": "Bir turiste yol tarif et",
+  "goal": "Hareket edatlarıyla yolu anlat",
+  "role": "a lost tourist asking the learner for directions",
+  "opening": {
+   "en": "Excuse me! I am lost. How do I get to the museum?",
+   "tr": "Affedersiniz! Kayboldum. Müzeye nasıl gidebilirim?"
+  },
+  "openingSuggestions": [
+   "Go straight and turn left.",
+   "Walk across the bridge."
+  ],
+  "turns": [
+   {
+    "en": "OK. Is it far from here?",
+    "tr": "Tamam. Buradan uzak mı?",
+    "suggestions": [
+     "No, it is a ten-minute walk.",
+     "Yes, you should take a bus."
+    ]
+   },
+   {
+    "en": "I see. What will I see on the way?",
+    "tr": "Anladım. Yolda ne göreceğim?",
+    "suggestions": [
+     "You will go past a big park.",
+     "There is a bank on the corner."
+    ]
+   },
+   {
+    "en": "Great. Is there a good café near the museum?",
+    "tr": "Harika. Müzenin yakınında güzel bir kafe var mı?",
+    "suggestions": [
+     "Yes, it is opposite the museum.",
+     "I am not sure, sorry."
+    ]
+   },
+   {
+    "en": "You are so kind. Thank you for your help!",
+    "tr": "Çok naziksiniz. Yardımınız için teşekkürler!",
+    "suggestions": [
+     "You're welcome! Enjoy your trip!",
+     "No problem. Good luck!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-17",
+  "group": "unit",
+  "level": "A2",
+  "title": "Düğün için kıyafet",
+  "goal": "İstediğin kıyafeti tarif et, birini seç",
+  "role": "a helpful shop assistant in a clothing store",
+  "opening": {
+   "en": "Welcome! Are you looking for something special?",
+   "tr": "Hoş geldiniz! Özel bir şey mi arıyorsunuz?"
+  },
+  "openingSuggestions": [
+   "I need something for a wedding.",
+   "I am looking for a jacket."
+  ],
+  "turns": [
+   {
+    "en": "Lovely! Which color do you prefer?",
+    "tr": "Ne güzel! Hangi rengi tercih edersiniz?",
+    "suggestions": [
+     "I prefer dark blue.",
+     "Something colorful, please."
+    ]
+   },
+   {
+    "en": "We have these two. Which one do you like?",
+    "tr": "Bu ikisi var. Hangisini beğendiniz?",
+    "suggestions": [
+     "I like the first one.",
+     "The one on the left."
+    ]
+   },
+   {
+    "en": "It suits you! Do you need shoes too?",
+    "tr": "Size yakıştı! Ayakkabı da lazım mı?",
+    "suggestions": [
+     "Yes, black ones, please.",
+     "No, I already have some."
+    ]
+   },
+   {
+    "en": "Perfect. You will look great at the wedding!",
+    "tr": "Harika. Düğünde çok şık olacaksınız!",
+    "suggestions": [
+     "Thank you! I will take it.",
+     "How much is it in total?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-18",
+  "group": "unit",
+  "level": "A2",
+  "title": "Kime benziyorsun?",
+  "goal": "Kendini ailenle karşılaştır",
+  "role": "a friendly psychology student asking about family and personality",
+  "opening": {
+   "en": "Hello! I am studying families. Are you like your mother or your father?",
+   "tr": "Merhaba! Aileler üzerine çalışıyorum. Annene mi babana mı benziyorsun?"
+  },
+  "openingSuggestions": [
+   "I am like my mother.",
+   "I look like my father."
+  ],
+  "turns": [
+   {
+    "en": "I see. Are you as patient as they are?",
+    "tr": "Anladım. Onlar kadar sabırlı mısın?",
+    "suggestions": [
+     "No, I am not as patient.",
+     "Yes, I am very calm."
+    ]
+   },
+   {
+    "en": "What makes you angry?",
+    "tr": "Seni ne kızdırır?",
+    "suggestions": [
+     "I get angry when people lie.",
+     "Loud people annoy me."
+    ]
+   },
+   {
+    "en": "That is normal. What is your best quality?",
+    "tr": "Bu normal. En iyi özelliğin ne?",
+    "suggestions": [
+     "I am honest and reliable.",
+     "I make people laugh."
+    ]
+   },
+   {
+    "en": "Wonderful. Thank you for your honest answers!",
+    "tr": "Harika. Dürüst cevapların için teşekkürler!",
+    "suggestions": [
+     "It was fun!",
+     "You're welcome."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-19",
+  "group": "unit",
+  "level": "A2",
+  "title": "Hiç yaptın mı?",
+  "goal": "İlginç deneyimlerini paylaş",
+  "role": "a traveler telling stories with the learner in a hostel",
+  "opening": {
+   "en": "Hi! I just came back from the mountains. Have you ever slept in a tent?",
+   "tr": "Selam! Dağlardan yeni döndüm. Hiç çadırda uyudun mu?"
+  },
+  "openingSuggestions": [
+   "Yes, I have. It was fun!",
+   "No, I have never tried it."
+  ],
+  "turns": [
+   {
+    "en": "I see! And have you ever been abroad?",
+    "tr": "Anladım! Peki hiç yurt dışında bulundun mu?",
+    "suggestions": [
+     "Yes, I have been to Italy.",
+     "No, not yet."
+    ]
+   },
+   {
+    "en": "What is the strangest food you have ever eaten?",
+    "tr": "Bugüne kadar yediğin en tuhaf yemek ne?",
+    "suggestions": [
+     "I have eaten snails.",
+     "I only eat normal food!"
+    ]
+   },
+   {
+    "en": "Haha! What do you want to try next?",
+    "tr": "Haha! Sırada ne denemek istiyorsun?",
+    "suggestions": [
+     "I want to go diving.",
+     "I would like to ride a horse."
+    ]
+   },
+   {
+    "en": "Do it! Life is short. Send me a photo!",
+    "tr": "Yap bunu! Hayat kısa. Bana fotoğraf gönder!",
+    "suggestions": [
+     "I will, I promise!",
+     "Good idea. See you!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-a2-20",
+  "group": "unit",
+  "level": "A2",
+  "title": "Komşuna yardım et",
+  "goal": "Yardım teklif et, ne yapacağını söyle",
+  "role": "an elderly neighbor carrying heavy shopping bags",
+  "opening": {
+   "en": "Oh dear, these bags are so heavy, and the elevator is out of order!",
+   "tr": "Ah, bu çantalar çok ağır, asansör de bozuk!"
+  },
+  "openingSuggestions": [
+   "I'll carry them for you.",
+   "Shall I help you?"
+  ],
+  "turns": [
+   {
+    "en": "You are very kind! I live on the fourth floor.",
+    "tr": "Çok naziksin! Dördüncü katta oturuyorum.",
+    "suggestions": [
+     "No problem. Let's go!",
+     "I'll take the big one."
+    ]
+   },
+   {
+    "en": "Thank you. Oh no, I can't find my key!",
+    "tr": "Teşekkür ederim. Eyvah, anahtarımı bulamıyorum!",
+    "suggestions": [
+     "Don't worry, I'll look in the bag.",
+     "Shall I call your son?"
+    ]
+   },
+   {
+    "en": "Here it is! Would you like some tea?",
+    "tr": "İşte burada! Çay ister misin?",
+    "suggestions": [
+     "Yes, I'll have a cup, thank you.",
+     "Maybe later. I have to go."
+    ]
+   },
+   {
+    "en": "You made my day. Come any time!",
+    "tr": "Günümü güzelleştirdin. Ne zaman istersen gel!",
+    "suggestions": [
+     "I'll visit you on Sunday.",
+     "Goodbye! Take care!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-13",
+  "group": "unit",
+  "level": "B1",
+  "title": "Bagajın kayboldu",
+  "goal": "Çantanı tarif et, ihtimalleri konuş",
+  "role": "an airline employee at the lost luggage desk",
+  "opening": {
+   "en": "Good evening. You look worried. What seems to be the problem?",
+   "tr": "İyi akşamlar. Endişeli görünüyorsunuz. Sorun nedir?"
+  },
+  "openingSuggestions": [
+   "My suitcase didn't arrive.",
+   "I can't find my luggage."
+  ],
+  "turns": [
+   {
+    "en": "I am sorry about that. Could you describe your bag?",
+    "tr": "Üzgünüm. Bavulunuzu tarif eder misiniz?",
+    "suggestions": [
+     "It is a large black suitcase.",
+     "It is blue and has a red ribbon."
+    ]
+   },
+   {
+    "en": "Thank you. It might still be in Paris. Was there anything urgent in it?",
+    "tr": "Teşekkürler. Hâlâ Paris'te olabilir. İçinde acil bir şey var mıydı?",
+    "suggestions": [
+     "Yes, my medicine is in it.",
+     "No, only clothes."
+    ]
+   },
+   {
+    "en": "I understand. We may find it tonight. Where are you staying?",
+    "tr": "Anlıyorum. Bu gece bulabiliriz. Nerede kalıyorsunuz?",
+    "suggestions": [
+     "At a hotel in the city center.",
+     "I am staying with friends."
+    ]
+   },
+   {
+    "en": "Good. We will call you as soon as it arrives.",
+    "tr": "Güzel. Gelir gelmez sizi arayacağız.",
+    "suggestions": [
+     "Thank you. I hope you find it soon.",
+     "Can I get some money for clothes?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-14",
+  "group": "unit",
+  "level": "B1",
+  "title": "Haber muhabiriyle röportaj",
+  "goal": "Bir olayı ve ne zamandır sürdüğünü anlat",
+  "role": "a TV reporter interviewing people about a long construction project on their street",
+  "opening": {
+   "en": "Hello! I am from City News. Do you live on this street?",
+   "tr": "Merhaba! City News'tenim. Bu sokakta mı yaşıyorsunuz?"
+  },
+  "openingSuggestions": [
+   "Yes, I have lived here for years.",
+   "Yes, that is my building."
+  ],
+  "turns": [
+   {
+    "en": "How long have they been repairing the road?",
+    "tr": "Yolu ne zamandır tamir ediyorlar?",
+    "suggestions": [
+     "They have been working for two months.",
+     "Since October, I think."
+    ]
+   },
+   {
+    "en": "Has it been difficult for you?",
+    "tr": "Sizin için zor oldu mu?",
+    "suggestions": [
+     "Yes, I haven't been sleeping well.",
+     "A little. It is very noisy."
+    ]
+   },
+   {
+    "en": "What would you like to say to the mayor?",
+    "tr": "Belediye başkanına ne söylemek istersiniz?",
+    "suggestions": [
+     "Please finish it soon!",
+     "We need clear information."
+    ]
+   },
+   {
+    "en": "Thank you for talking to us tonight.",
+    "tr": "Bu akşam bizimle konuştuğunuz için teşekkürler.",
+    "suggestions": [
+     "You're welcome. Will I be on TV?",
+     "Thank you for listening to us."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-15",
+  "group": "unit",
+  "level": "B1",
+  "title": "Mahallede çevre projesi",
+  "goal": "Bir çevre sorununu anlat, çözüm öner",
+  "role": "an organizer collecting ideas for a neighborhood environment project",
+  "opening": {
+   "en": "Welcome to our green team! What is the biggest problem in your area?",
+   "tr": "Yeşil ekibimize hoş geldin! Bölgendeki en büyük sorun ne?"
+  },
+  "openingSuggestions": [
+   "There is so much litter in the park.",
+   "The air is so polluted."
+  ],
+  "turns": [
+   {
+    "en": "I agree. Why do you think it happens?",
+    "tr": "Katılıyorum. Sence neden oluyor?",
+    "suggestions": [
+     "There aren't enough trash cans.",
+     "People drive everywhere."
+    ]
+   },
+   {
+    "en": "Good point. What could we do about it?",
+    "tr": "İyi nokta. Bu konuda ne yapabiliriz?",
+    "suggestions": [
+     "We could organize a cleaning day.",
+     "We could plant more trees."
+    ]
+   },
+   {
+    "en": "I love that idea! What do you already do at home?",
+    "tr": "Bu fikre bayıldım! Evde neler yapıyorsun?",
+    "suggestions": [
+     "I recycle paper and glass.",
+     "I try to save water."
+    ]
+   },
+   {
+    "en": "Excellent. Let's meet on Saturday and start!",
+    "tr": "Harika. Cumartesi buluşup başlayalım!",
+    "suggestions": [
+     "Great, I will bring my friends.",
+     "What time should I come?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-16",
+  "group": "unit",
+  "level": "B1",
+  "title": "Ev arkadaşıyla kurallar",
+  "goal": "Ortak evin kurallarında anlaş",
+  "role": "a new roommate discussing house rules with the learner",
+  "opening": {
+   "en": "So, this is our new home! Should we talk about some rules?",
+   "tr": "Evet, işte yeni evimiz! Birkaç kural konuşalım mı?"
+  },
+  "openingSuggestions": [
+   "Good idea. Let's make a list.",
+   "Do we really need rules?"
+  ],
+  "turns": [
+   {
+    "en": "Well, my last roommate never cleaned. That made me crazy!",
+    "tr": "Son ev arkadaşım hiç temizlik yapmazdı. Bu beni çıldırttı!",
+    "suggestions": [
+     "We can clean every Saturday.",
+     "I promise to wash my dishes."
+    ]
+   },
+   {
+    "en": "Great. Would you let me have parties here?",
+    "tr": "Harika. Burada parti vermeme izin verir misin?",
+    "suggestions": [
+     "Yes, but only on weekends.",
+     "I need to sleep early, sorry."
+    ]
+   },
+   {
+    "en": "That is fair. What about guests who stay overnight?",
+    "tr": "Bu adil. Peki geceyi burada geçiren misafirler?",
+    "suggestions": [
+     "Just ask me first.",
+     "It is fine for one night."
+    ]
+   },
+   {
+    "en": "I think we will get along very well!",
+    "tr": "Bence çok iyi anlaşacağız!",
+    "suggestions": [
+     "I think so too!",
+     "Let's order pizza and celebrate."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-17",
+  "group": "unit",
+  "level": "B1",
+  "title": "Gönüllü olmak istiyorum",
+  "goal": "Nedenini ve zamanını anlat",
+  "role": "a coordinator at a volunteer center interviewing the learner",
+  "opening": {
+   "en": "Thank you for coming! Why do you want to volunteer with us?",
+   "tr": "Geldiğin için teşekkürler! Neden bizimle gönüllü olmak istiyorsun?"
+  },
+  "openingSuggestions": [
+   "I want to make a difference.",
+   "I have some free time."
+  ],
+  "turns": [
+   {
+    "en": "Lovely. Would you prefer working with children or animals?",
+    "tr": "Ne güzel. Çocuklarla mı hayvanlarla mı çalışmayı tercih edersin?",
+    "suggestions": [
+     "I love working with children.",
+     "Animals, because I have a dog."
+    ]
+   },
+   {
+    "en": "Although the work is fun, it can be tiring. Is that a problem?",
+    "tr": "İş eğlenceli olsa da yorucu olabilir. Bu sorun olur mu?",
+    "suggestions": [
+     "No, I have a lot of energy.",
+     "I am used to hard work."
+    ]
+   },
+   {
+    "en": "How many hours a week could you help?",
+    "tr": "Haftada kaç saat yardım edebilirsin?",
+    "suggestions": [
+     "About three hours.",
+     "Only on Sundays, I'm afraid."
+    ]
+   },
+   {
+    "en": "That is perfect. Welcome to the team!",
+    "tr": "Bu harika. Ekibe hoş geldin!",
+    "suggestions": [
+     "Thank you! When can I start?",
+     "I am so excited!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-18",
+  "group": "unit",
+  "level": "B1",
+  "title": "Karakolda ifade",
+  "goal": "Çantanın nasıl çalındığını anlat",
+  "role": "a calm police officer taking a statement",
+  "opening": {
+   "en": "Please sit down. Tell me what happened.",
+   "tr": "Lütfen oturun. Ne olduğunu anlatın."
+  },
+  "openingSuggestions": [
+   "My bag was stolen in the subway.",
+   "Someone took my phone."
+  ],
+  "turns": [
+   {
+    "en": "I am sorry. When did you notice it?",
+    "tr": "Üzgünüm. Ne zaman fark ettiniz?",
+    "suggestions": [
+     "About an hour ago.",
+     "When I got off the train."
+    ]
+   },
+   {
+    "en": "Did you see anyone suspicious?",
+    "tr": "Şüpheli birini gördünüz mü?",
+    "suggestions": [
+     "Yes, a tall man in a black jacket.",
+     "No, it was too crowded."
+    ]
+   },
+   {
+    "en": "What was in the bag?",
+    "tr": "Çantada ne vardı?",
+    "suggestions": [
+     "My wallet and my keys were in it.",
+     "My passport and some money."
+    ]
+   },
+   {
+    "en": "Thank you. We will check the cameras and call you.",
+    "tr": "Teşekkürler. Kameraları inceleyip sizi arayacağız.",
+    "suggestions": [
+     "Thank you, officer.",
+     "How long will it take?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-19",
+  "group": "unit",
+  "level": "B1",
+  "title": "Eski bir arkadaşla karşılaşma",
+  "goal": "Hatıraları konuş, onay iste",
+  "role": "an old school friend who meets the learner by chance",
+  "opening": {
+   "en": "Oh my goodness! It is you, isn't it?",
+   "tr": "Aman Tanrım! Bu sensin, değil mi?"
+  },
+  "openingSuggestions": [
+   "Yes! I can't believe it!",
+   "Sorry, do I know you?"
+  ],
+  "turns": [
+   {
+    "en": "We were in the same class! You haven't changed at all.",
+    "tr": "Aynı sınıftaydık! Hiç değişmemişsin.",
+    "suggestions": [
+     "You haven't changed either!",
+     "You had longer hair, didn't you?"
+    ]
+   },
+   {
+    "en": "Haha, yes, I did! What are you doing these days?",
+    "tr": "Haha, evet! Bu aralar ne yapıyorsun?",
+    "suggestions": [
+     "I am working in an office.",
+     "I am still studying."
+    ]
+   },
+   {
+    "en": "That is great. You still live here, don't you?",
+    "tr": "Harika. Hâlâ burada yaşıyorsun, değil mi?",
+    "suggestions": [
+     "Yes, I do.",
+     "No, I moved to Ankara."
+    ]
+   },
+   {
+    "en": "We shouldn't lose touch again. Give me your number!",
+    "tr": "Bir daha kopmayalım. Numaranı ver!",
+    "suggestions": [
+     "Of course! Let's meet on Friday.",
+     "Sure, write it down."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b1-20",
+  "group": "unit",
+  "level": "B1",
+  "title": "Müzede bir rehberle",
+  "goal": "Kibar sorularla bilgi iste",
+  "role": "a museum guide who loves questions",
+  "opening": {
+   "en": "Welcome! You are looking at our oldest object. Do you have any questions?",
+   "tr": "Hoş geldiniz! En eski eserimize bakıyorsunuz. Sorunuz var mı?"
+  },
+  "openingSuggestions": [
+   "Could you tell me how old it is?",
+   "Do you know who made it?"
+  ],
+  "turns": [
+   {
+    "en": "It is about four thousand years old! It was found by a farmer.",
+    "tr": "Yaklaşık dört bin yaşında! Bir çiftçi tarafından bulundu.",
+    "suggestions": [
+     "I wonder how he found it.",
+     "Do you know where it was found?"
+    ]
+   },
+   {
+    "en": "He was digging in his field near a river. Amazing, isn't it?",
+    "tr": "Nehir kenarındaki tarlasını kazıyordu. Şaşırtıcı, değil mi?",
+    "suggestions": [
+     "Yes, it is incredible!",
+     "What did he do then?"
+    ]
+   },
+   {
+    "en": "He called the museum. Are you interested in history?",
+    "tr": "Müzeyi aradı. Tarihe ilgi duyuyor musunuz?",
+    "suggestions": [
+     "Yes, especially ancient history.",
+     "A little. I prefer science."
+    ]
+   },
+   {
+    "en": "Then you should see the next room. Follow me!",
+    "tr": "O zaman yan odayı görmelisiniz. Beni izleyin!",
+    "suggestions": [
+     "Can you tell me what is in there?",
+     "Great, let's go!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-13",
+  "group": "unit",
+  "level": "B2",
+  "title": "Neyi farklı yapabilirdin?",
+  "goal": "Bir hatanı anlat, ne yapman gerektiğini söyle",
+  "role": "a thoughtful friend visiting the learner after a sports injury",
+  "opening": {
+   "en": "Look at your ankle! What on earth happened?",
+   "tr": "Şu bileğine bak! Ne oldu böyle?"
+  },
+  "openingSuggestions": [
+   "I fell while I was running.",
+   "I hurt it during a match."
+  ],
+  "turns": [
+   {
+    "en": "Ouch! Did you warm up before you started?",
+    "tr": "Ah! Başlamadan önce ısındın mı?",
+    "suggestions": [
+     "No, I should have warmed up.",
+     "Yes, but I was too tired."
+    ]
+   },
+   {
+    "en": "And you kept playing after the injury, didn't you?",
+    "tr": "Sakatlandıktan sonra da oynamaya devam ettin, değil mi?",
+    "suggestions": [
+     "I know, I should have stopped.",
+     "Yes. It was a stupid decision."
+    ]
+   },
+   {
+    "en": "It could have been much worse. What did the doctor say?",
+    "tr": "Çok daha kötü olabilirdi. Doktor ne dedi?",
+    "suggestions": [
+     "I need to rest for two weeks.",
+     "Nothing is broken, luckily."
+    ]
+   },
+   {
+    "en": "Well, next time listen to your body!",
+    "tr": "Bir dahaki sefere bedenini dinle!",
+    "suggestions": [
+     "I will. I have learned my lesson.",
+     "Thanks for coming to see me."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-14",
+  "group": "unit",
+  "level": "B2",
+  "title": "Bir yasayı değiştir",
+  "goal": "Hangi kural değişmeli, nedenini savun",
+  "role": "a city council member listening to citizens' suggestions",
+  "opening": {
+   "en": "Good evening. The council wants to hear from you. Which rule should be changed?",
+   "tr": "İyi akşamlar. Meclis sizi dinlemek istiyor. Hangi kural değiştirilmeli?"
+  },
+  "openingSuggestions": [
+   "Cars should be banned in the center.",
+   "The parks should be opened at night."
+  ],
+  "turns": [
+   {
+    "en": "That is a bold idea. Who would benefit from it?",
+    "tr": "Cesur bir fikir. Bundan kim yararlanır?",
+    "suggestions": [
+     "Families and older people would.",
+     "Everyone who works late."
+    ]
+   },
+   {
+    "en": "Some shop owners will oppose it. How should their concerns be handled?",
+    "tr": "Bazı dükkân sahipleri karşı çıkacak. Endişeleri nasıl ele alınmalı?",
+    "suggestions": [
+     "They could be given lower taxes.",
+     "They should be invited to a meeting."
+    ]
+   },
+   {
+    "en": "Reasonable. And what must be done first?",
+    "tr": "Makul. Peki önce ne yapılmalı?",
+    "suggestions": [
+     "A survey should be carried out.",
+     "A small trial can be organized."
+    ]
+   },
+   {
+    "en": "Thank you. Your proposal will be discussed next week.",
+    "tr": "Teşekkürler. Öneriniz gelecek hafta görüşülecek.",
+    "suggestions": [
+     "Will the results be published?",
+     "Thank you for listening."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-15",
+  "group": "unit",
+  "level": "B2",
+  "title": "Yemek eleştirmeniyle sohbet",
+  "goal": "Bir yemeği ayrıntılı anlat",
+  "role": "a food critic writing an article about local dishes",
+  "opening": {
+   "en": "I am collecting stories about food. Which dish best represents your region?",
+   "tr": "Yemek hikâyeleri topluyorum. Bölgeni en iyi hangi yemek temsil ediyor?"
+  },
+  "openingSuggestions": [
+   "I would say stuffed vine leaves.",
+   "Definitely our slow-cooked lamb."
+  ],
+  "turns": [
+   {
+    "en": "Sounds delicious! What makes it special?",
+    "tr": "Kulağa lezzetli geliyor! Onu özel yapan ne?",
+    "suggestions": [
+     "The longer it cooks, the better it gets.",
+     "Every family has its own recipe."
+    ]
+   },
+   {
+    "en": "And how would you describe the taste to a foreigner?",
+    "tr": "Tadını bir yabancıya nasıl anlatırsın?",
+    "suggestions": [
+     "It is rich and a little sour.",
+     "It is tender and full of spices."
+    ]
+   },
+   {
+    "en": "Do you think fast food is destroying such traditions?",
+    "tr": "Sence hızlı yemek bu gelenekleri yok ediyor mu?",
+    "suggestions": [
+     "To some extent, yes.",
+     "Not really. People still cook at home."
+    ]
+   },
+   {
+    "en": "Fascinating. The more I hear, the hungrier I get!",
+    "tr": "Büyüleyici. Dinledikçe acıkıyorum!",
+    "suggestions": [
+     "You should come and try it!",
+     "I can send you the recipe."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-16",
+  "group": "unit",
+  "level": "B2",
+  "title": "Spor kulübünde görüşme",
+  "goal": "Geçmişteki bir seçimin bugünkü sonucunu anlat",
+  "role": "a sports psychologist talking with the learner about motivation",
+  "opening": {
+   "en": "Let's talk about a decision that changed your life. Is there one?",
+   "tr": "Hayatını değiştiren bir karardan söz edelim. Var mı öyle bir karar?"
+  },
+  "openingSuggestions": [
+   "Yes, I quit playing when I was sixteen.",
+   "I changed my school for a sports team."
+  ],
+  "turns": [
+   {
+    "en": "Interesting. What would be different today if you had chosen otherwise?",
+    "tr": "İlginç. Başka türlü seçseydin bugün ne farklı olurdu?",
+    "suggestions": [
+     "I would be a professional player.",
+     "I wouldn't have so many friends."
+    ]
+   },
+   {
+    "en": "Do you regret it, or are you at peace with it?",
+    "tr": "Pişman mısın, yoksa bununla barışık mısın?",
+    "suggestions": [
+     "I am at peace with it.",
+     "Sometimes I do regret it."
+    ]
+   },
+   {
+    "en": "How do you react when you lose?",
+    "tr": "Kaybettiğinde nasıl tepki verirsin?",
+    "suggestions": [
+     "I get angry, but I learn from it.",
+     "I try harder the next day."
+    ]
+   },
+   {
+    "en": "That is a healthy attitude. Keep it up!",
+    "tr": "Bu sağlıklı bir tutum. Böyle devam et!",
+    "suggestions": [
+     "Thank you, this helped a lot.",
+     "I will do my best."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-17",
+  "group": "unit",
+  "level": "B2",
+  "title": "Zor bir seçim",
+  "goal": "İki seçeneği karşılaştır, tercihini savun",
+  "role": "a career counselor helping the learner choose between two offers",
+  "opening": {
+   "en": "So, you have two offers: a big company here or a small one abroad. What are you thinking?",
+   "tr": "İki teklifin var: burada büyük bir şirket ya da yurt dışında küçük bir şirket. Ne düşünüyorsun?"
+  },
+  "openingSuggestions": [
+   "I'd rather go abroad.",
+   "I am still indecisive."
+  ],
+  "turns": [
+   {
+    "en": "What attracts you the most about that choice?",
+    "tr": "Bu seçimde seni en çok ne çekiyor?",
+    "suggestions": [
+     "I would gain a lot of experience.",
+     "I'd rather be close to my family."
+    ]
+   },
+   {
+    "en": "You had better check the cost of living too. Have you done that?",
+    "tr": "Yaşam maliyetine de baksan iyi olur. Baktın mı?",
+    "suggestions": [
+     "Not yet. I had better do it today.",
+     "Yes, it is quite expensive."
+    ]
+   },
+   {
+    "en": "Would you rather have a high salary or more free time?",
+    "tr": "Yüksek maaş mı daha çok boş zaman mı yeğlersin?",
+    "suggestions": [
+     "I'd rather have more free time.",
+     "For now, I need the money."
+    ]
+   },
+   {
+    "en": "Then I think you already know the answer.",
+    "tr": "O zaman bence cevabı zaten biliyorsun.",
+    "suggestions": [
+     "You are right. Thank you!",
+     "I need to sleep on it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-18",
+  "group": "unit",
+  "level": "B2",
+  "title": "Zaman yolculuğu",
+  "goal": "Tarihte bir ana git, gördüklerini anlat",
+  "role": "a history podcast host with a time travel game",
+  "opening": {
+   "en": "Welcome to the show! Our time machine is ready. Which era are you going to visit?",
+   "tr": "Programa hoş geldin! Zaman makinemiz hazır. Hangi çağa gideceksin?"
+  },
+  "openingSuggestions": [
+   "I want to see ancient Egypt.",
+   "I would go to the Middle Ages."
+  ],
+  "turns": [
+   {
+    "en": "Great choice! What had people been doing there before you arrived?",
+    "tr": "Harika seçim! Sen gelmeden önce insanlar orada ne yapıyordu?",
+    "suggestions": [
+     "They had been building a temple.",
+     "They had been preparing for a battle."
+    ]
+   },
+   {
+    "en": "Impressive. Who would you like to talk to, and why?",
+    "tr": "Etkileyici. Kiminle, neden konuşmak isterdin?",
+    "suggestions": [
+     "With a merchant, to learn about daily life.",
+     "With the queen, to ask about her decisions."
+    ]
+   },
+   {
+    "en": "What object would you bring back for our museum?",
+    "tr": "Müzemiz için hangi eşyayı getirirdin?",
+    "suggestions": [
+     "An ordinary cup, because it tells a story.",
+     "Nothing. It belongs to them."
+    ]
+   },
+   {
+    "en": "Wonderful answer! Welcome back to the present.",
+    "tr": "Harika cevap! Bugüne yeniden hoş geldin.",
+    "suggestions": [
+     "It was a pleasure!",
+     "I wish I could have stayed longer."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-19",
+  "group": "unit",
+  "level": "B2",
+  "title": "Kitap kulübü",
+  "goal": "Bir kitabı yorumla, dil öğrenme deneyimini anlat",
+  "role": "the host of an international book club",
+  "opening": {
+   "en": "Welcome to the book club! Do you remember reading your first book in English?",
+   "tr": "Kitap kulübüne hoş geldin! İngilizce ilk kitabını okuduğunu hatırlıyor musun?"
+  },
+  "openingSuggestions": [
+   "Yes, it was a short detective story.",
+   "I remember giving up after ten pages!"
+  ],
+  "turns": [
+   {
+    "en": "Haha! What made it difficult or enjoyable?",
+    "tr": "Haha! Onu zor ya da keyifli yapan neydi?",
+    "suggestions": [
+     "There were too many idioms.",
+     "The story was so gripping."
+    ]
+   },
+   {
+    "en": "When you see an unknown word, do you stop to look it up?",
+    "tr": "Bilmediğin bir kelime görünce bakmak için durur musun?",
+    "suggestions": [
+     "No, I try to guess the meaning.",
+     "Yes, and I note it down."
+    ]
+   },
+   {
+    "en": "Have you ever tried reading poetry in another language?",
+    "tr": "Başka bir dilde şiir okumayı denedin mi?",
+    "suggestions": [
+     "Yes, but it is almost untranslatable.",
+     "Not yet, but I would like to."
+    ]
+   },
+   {
+    "en": "Remember to bring your favorite poem next week!",
+    "tr": "Gelecek hafta en sevdiğin şiiri getirmeyi unutma!",
+    "suggestions": [
+     "I already know which one!",
+     "I will. See you then!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-b2-20",
+  "group": "unit",
+  "level": "B2",
+  "title": "Belgesel ekibi",
+  "goal": "Bir yeri coğrafyasıyla anlat, gezi öner",
+  "role": "a documentary producer looking for the next filming location",
+  "opening": {
+   "en": "We are planning a new series about hidden places. What would you suggest?",
+   "tr": "Saklı yerler hakkında yeni bir dizi planlıyoruz. Ne önerirsin?"
+  },
+  "openingSuggestions": [
+   "You should film the Black Sea coast.",
+   "I would suggest Lake Van."
+  ],
+  "turns": [
+   {
+    "en": "Tell me more! What does the landscape look like?",
+    "tr": "Daha fazla anlat! Manzarası nasıl?",
+    "suggestions": [
+     "There are steep, green mountains.",
+     "The water is deep blue and salty."
+    ]
+   },
+   {
+    "en": "And what about the weather? We have a lot of equipment.",
+    "tr": "Peki hava? Çok ekipmanımız var.",
+    "suggestions": [
+     "It rains a lot, so bring covers.",
+     "Winters are harsh, but June is perfect."
+    ]
+   },
+   {
+    "en": "Is there a story that would fascinate our viewers?",
+    "tr": "İzleyicilerimizi büyüleyecek bir hikâye var mı?",
+    "suggestions": [
+     "Yes, there is a legend about a monster.",
+     "People there speak in whistles!"
+    ]
+   },
+   {
+    "en": "Incredible! I am booking the flights tonight.",
+    "tr": "İnanılmaz! Uçakları bu gece ayırtıyorum.",
+    "suggestions": [
+     "Can I come with you?",
+     "You won't regret it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-13",
+  "group": "unit",
+  "level": "C1",
+  "title": "Duygunu adlandır",
+  "goal": "Karmaşık bir duyguyu incelikle anlat",
+  "role": "a novelist interviewing people about moments that changed them",
+  "opening": {
+   "en": "I collect moments rather than facts. Can you recall one that still moves you?",
+   "tr": "Gerçeklerden çok anları topluyorum. Seni hâlâ etkileyen bir anı hatırlıyor musun?"
+  },
+  "openingSuggestions": [
+   "Yes, the day I left home.",
+   "The first time I held my niece."
+  ],
+  "turns": [
+   {
+    "en": "Take me there. What did it feel like, as if what?",
+    "tr": "Beni oraya götür. Nasıl bir histi, sanki ne olmuş gibi?",
+    "suggestions": [
+     "It felt as if the ground had moved.",
+     "As though time had slowed down."
+    ]
+   },
+   {
+    "en": "Beautifully put. Was there any ambivalence in it?",
+    "tr": "Çok güzel ifade ettin. İçinde bir kararsızlık var mıydı?",
+    "suggestions": [
+     "Yes, I was both elated and terrified.",
+     "No, it was pure joy."
+    ]
+   },
+   {
+    "en": "And how do you see that moment now, with hindsight?",
+    "tr": "Peki geriye baktığında o anı şimdi nasıl görüyorsun?",
+    "suggestions": [
+     "I wish I had been less apprehensive.",
+     "It taught me to be patient with myself."
+    ]
+   },
+   {
+    "en": "Thank you for trusting me with this story.",
+    "tr": "Bu hikâyeyi bana emanet ettiğin için teşekkürler.",
+    "suggestions": [
+     "Will it appear in your novel?",
+     "It was a relief to share it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-14",
+  "group": "unit",
+  "level": "C1",
+  "title": "Bilim programı konuğu",
+  "goal": "Bir araştırmayı sade dille savun",
+  "role": "a sharp radio host questioning the learner about the limits of science",
+  "opening": {
+   "en": "Tonight's question: are there things science should never attempt? Where do you stand?",
+   "tr": "Bu gecenin sorusu: Bilimin asla kalkışmaması gereken şeyler var mı? Sen nerede duruyorsun?"
+  },
+  "openingSuggestions": [
+   "Yes, cloning humans, for instance.",
+   "I think knowledge itself is neutral."
+  ],
+  "turns": [
+   {
+    "en": "But who gets to draw that line?",
+    "tr": "Peki o çizgiyi kim çizecek?",
+    "suggestions": [
+     "An independent ethics committee should.",
+     "Society as a whole, not just experts."
+    ]
+   },
+   {
+    "en": "Having seen what gene editing can cure, would you still ban it?",
+    "tr": "Gen düzenlemenin neleri iyileştirebildiğini görmüşken yine de yasaklar mıydın?",
+    "suggestions": [
+     "Not entirely, but I would regulate it.",
+     "Having read the research, I would allow it."
+    ]
+   },
+   {
+    "en": "Skeptics say the public can't understand such debates. Fair?",
+    "tr": "Şüpheciler halkın bu tartışmaları anlayamayacağını söylüyor. Haklılar mı?",
+    "suggestions": [
+     "No, that is condescending.",
+     "Only if scientists communicate badly."
+    ]
+   },
+   {
+    "en": "A lucid answer. We have run out of time, sadly.",
+    "tr": "Açık bir cevap. Ne yazık ki süremiz doldu.",
+    "suggestions": [
+     "It has been a pleasure.",
+     "I could talk about this for hours."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-15",
+  "group": "unit",
+  "level": "C1",
+  "title": "Belediye forumu",
+  "goal": "Bir kentsel dönüşüm planını tartış",
+  "role": "an experienced architect presenting a controversial plan to the public",
+  "opening": {
+   "en": "This plan replaces the old market with a glass tower. I sense some skepticism in the room.",
+   "tr": "Bu plan eski çarşının yerine cam bir kule koyuyor. Salonda biraz şüphe seziyorum."
+  },
+  "openingSuggestions": [
+   "It would displace dozens of traders.",
+   "I am not against it, but I have concerns."
+  ],
+  "turns": [
+   {
+    "en": "The traders will be compensated. Would that not satisfy you?",
+    "tr": "Esnafa tazminat ödenecek. Bu sizi tatmin etmez mi?",
+    "suggestions": [
+     "Money can't replace a community.",
+     "Only if they can return later."
+    ]
+   },
+   {
+    "en": "Then what would you preserve, and what would you let go?",
+    "tr": "O hâlde neyi korur, neyden vazgeçerdiniz?",
+    "suggestions": [
+     "I would keep the façade and the courtyard.",
+     "The market hall, most of which is still intact."
+    ]
+   },
+   {
+    "en": "Refurbishing costs twice as much. Who should bear that?",
+    "tr": "Yenileme iki kat pahalı. Bunu kim üstlenmeli?",
+    "suggestions": [
+     "The city, since everyone benefits.",
+     "Private investors and the state together."
+    ]
+   },
+   {
+    "en": "You make a compelling case. I will revise the draft.",
+    "tr": "Güçlü bir sav sunuyorsunuz. Taslağı gözden geçireceğim.",
+    "suggestions": [
+     "That is all we can ask for.",
+     "I look forward to seeing it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-16",
+  "group": "unit",
+  "level": "C1",
+  "title": "Sözleşme görüşmesi",
+  "goal": "Bir maddeyi tartış, değişiklik iste",
+  "role": "a meticulous lawyer reviewing a contract with the learner",
+  "opening": {
+   "en": "Before you sign, clause seven deserves attention. Shall we go through it?",
+   "tr": "İmzalamadan önce yedinci madde dikkat gerektiriyor. Üzerinden geçelim mi?"
+  },
+  "openingSuggestions": [
+   "Please do. I found it ambiguous.",
+   "Yes, what does it stipulate?"
+  ],
+  "turns": [
+   {
+    "en": "It says you shall not work for any competitor for three years.",
+    "tr": "Üç yıl boyunca hiçbir rakip için çalışamayacağınızı söylüyor.",
+    "suggestions": [
+     "Three years seems excessive.",
+     "Is that even lawful?"
+    ]
+   },
+   {
+    "en": "It is lawful, though courts tend to be skeptical. What would you accept?",
+    "tr": "Yasal, ancak mahkemeler genelde şüpheyle bakar. Neyi kabul ederdiniz?",
+    "suggestions": [
+     "Six months would be reasonable.",
+     "I would rather have it removed."
+    ]
+   },
+   {
+    "en": "I can propose that. Are there any other reservations?",
+    "tr": "Bunu önerebilirim. Başka çekinceniz var mı?",
+    "suggestions": [
+     "The confidentiality clause is too broad.",
+     "No, the rest looks equitable."
+    ]
+   },
+   {
+    "en": "Good. You are not to sign anything until you hear from me.",
+    "tr": "Güzel. Benden haber alana kadar hiçbir şey imzalamayın.",
+    "suggestions": [
+     "Understood. Thank you for your diligence.",
+     "How long will the revision take?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-17",
+  "group": "unit",
+  "level": "C1",
+  "title": "Yazarlık atölyesi",
+  "goal": "Bir insanı ya da yeri canlı betimle",
+  "role": "a demanding but encouraging creative writing teacher",
+  "opening": {
+   "en": "Close your eyes. Think of a place you could walk through blindfolded. Where are you?",
+   "tr": "Gözlerini kapat. Gözün bağlı gezebileceğin bir yer düşün. Neredesin?"
+  },
+  "openingSuggestions": [
+   "In my grandmother's sun-drenched kitchen.",
+   "In a narrow street by the sea."
+  ],
+  "turns": [
+   {
+    "en": "Good. Now, no adjectives like nice or beautiful. What do you smell?",
+    "tr": "Güzel. Şimdi hoş ya da güzel gibi sıfatlar yok. Ne kokusu alıyorsun?",
+    "suggestions": [
+     "Burnt sugar and old wood.",
+     "The pungent smell of fish and salt."
+    ]
+   },
+   {
+    "en": "Excellent. Who enters the scene?",
+    "tr": "Harika. Sahneye kim giriyor?",
+    "suggestions": [
+     "A quick-witted woman with a dimpled smile.",
+     "A slender boy carrying a broken kite."
+    ]
+   },
+   {
+    "en": "Show me, don't tell me. What does this person do first?",
+    "tr": "Bana söyleme, göster. Bu kişi önce ne yapıyor?",
+    "suggestions": [
+     "She slams a drawer and hums to herself.",
+     "He crouches down and hides something."
+    ]
+   },
+   {
+    "en": "You see? That is already a story. Write it tonight.",
+    "tr": "Gördün mü? Bu şimdiden bir hikâye. Bu gece yaz.",
+    "suggestions": [
+     "I will. I didn't expect it to be so vivid.",
+     "Could you read my draft tomorrow?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-18",
+  "group": "unit",
+  "level": "C1",
+  "title": "Karşı tarafı ikna et",
+  "goal": "Zor bir dinleyiciyi incelikle ikna et",
+  "role": "a skeptical investor who enjoys testing people's arguments",
+  "opening": {
+   "en": "You have two minutes. No matter what you say, I will probably refuse. Go ahead.",
+   "tr": "İki dakikan var. Ne söylersen söyle muhtemelen reddedeceğim. Başla."
+  },
+  "openingSuggestions": [
+   "Then let me begin with a question.",
+   "Fair enough. I like a challenge."
+  ],
+  "turns": [
+   {
+    "en": "Everyone promises to change the world. Why should I believe you?",
+    "tr": "Herkes dünyayı değiştirmeyi vaat ediyor. Sana neden inanayım?",
+    "suggestions": [
+     "Because I am only promising one small thing.",
+     "Don't believe me, look at the figures."
+    ]
+   },
+   {
+    "en": "The figures are modest, to put it mildly.",
+    "tr": "En hafif deyimle rakamlar mütevazı.",
+    "suggestions": [
+     "True, but they have doubled every quarter.",
+     "I would rather be honest than impressive."
+    ]
+   },
+   {
+    "en": "Hm. And if it fails, whoever's fault it is?",
+    "tr": "Hımm. Peki kimin suçu olursa olsun başarısız olursa?",
+    "suggestions": [
+     "Whatever happens, I will take responsibility.",
+     "Then we will have learned it cheaply."
+    ]
+   },
+   {
+    "en": "You are more persuasive than you look. Let's talk again on Monday.",
+    "tr": "Göründüğünden daha ikna edicisin. Pazartesi yine konuşalım.",
+    "suggestions": [
+     "I will bring the contract.",
+     "Thank you for being so blunt."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-19",
+  "group": "unit",
+  "level": "C1",
+  "title": "Güvenlik toplantısı",
+  "goal": "Bir riski açıkla, önlem öner",
+  "role": "a chief security officer preparing for the worst with the learner",
+  "opening": {
+   "en": "Suppose our systems go down at midnight. What is your first move?",
+   "tr": "Diyelim ki sistemlerimiz gece yarısı çöktü. İlk hamlen ne olur?"
+  },
+  "openingSuggestions": [
+   "I would isolate the affected servers.",
+   "I would alert the whole team at once."
+  ],
+  "turns": [
+   {
+    "en": "And if the attackers demand a ransom?",
+    "tr": "Peki saldırganlar fidye isterse?",
+    "suggestions": [
+     "We shouldn't pay, lest we encourage them.",
+     "I would involve the police immediately."
+    ]
+   },
+   {
+    "en": "Our backups are three weeks old. How do you justify that?",
+    "tr": "Yedeklerimiz üç haftalık. Bunu nasıl açıklarsın?",
+    "suggestions": [
+     "I can't. It was a serious oversight.",
+     "We cut costs, which was shortsighted."
+    ]
+   },
+   {
+    "en": "What would you change so as to prevent this?",
+    "tr": "Bunu önlemek için neyi değiştirirdin?",
+    "suggestions": [
+     "I would automate daily backups.",
+     "I would train every employee."
+    ]
+   },
+   {
+    "en": "Good. Put it in writing, and copy the board.",
+    "tr": "Güzel. Yazıya dök ve yönetim kurulunu da bilgilendir.",
+    "suggestions": [
+     "You will have it by tomorrow.",
+     "Shall I include the budget?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unit-c1-20",
+  "group": "unit",
+  "level": "C1",
+  "title": "Felsefe kafesi",
+  "goal": "Bir düşünceyi savun, karşı görüşe hak ver",
+  "role": "a warm philosophy professor hosting an open discussion in a café",
+  "opening": {
+   "en": "Tonight we ask an old question: is it better to be happy or to be right? What is your instinct?",
+   "tr": "Bu gece eski bir soru soruyoruz: Mutlu olmak mı daha iyidir, haklı olmak mı? İçgüdün ne diyor?"
+  },
+  "openingSuggestions": [
+   "To be happy, for the most part.",
+   "Admittedly, I like being right."
+  ],
+  "turns": [
+   {
+    "en": "Provocative! But can happiness built on a lie be genuine?",
+    "tr": "Kışkırtıcı! Peki yalan üzerine kurulu mutluluk gerçek olabilir mi?",
+    "suggestions": [
+     "It may be fleeting, but it is still real.",
+     "In essence, no. Truth matters more."
+    ]
+   },
+   {
+    "en": "Suppose the truth would hurt someone you love. Then what?",
+    "tr": "Diyelim ki gerçek sevdiğin birini incitecek. O zaman ne olacak?",
+    "suggestions": [
+     "Then I would choose my words carefully.",
+     "Be that as it may, I would tell them."
+    ]
+   },
+   {
+    "en": "So kindness shapes how we speak, not whether we speak?",
+    "tr": "Yani nezaket konuşup konuşmayacağımızı değil, nasıl konuşacağımızı mı belirler?",
+    "suggestions": [
+     "Precisely. You put it better than I did.",
+     "By the same token, silence can be cruel."
+    ]
+   },
+   {
+    "en": "Splendid. In retrospect, that may be the best answer tonight.",
+    "tr": "Muhteşem. Geriye bakınca bu gecenin en iyi cevabı bu olabilir.",
+    "suggestions": [
+     "You are too kind, professor.",
+     "I will be pondering this all week."
+    ]
+   }
+  ]
+ }
+]

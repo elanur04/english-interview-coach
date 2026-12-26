@@ -1,0 +1,92 @@
+[
+ {
+  "level": "A1",
+  "text": "She ___ a doctor.",
+  "answer": "is",
+  "options": [
+   "are",
+   "am"
+  ]
+ },
+ {
+  "level": "A1",
+  "text": "___ you like coffee?",
+  "answer": "Do",
+  "options": [
+   "Does",
+   "Are"
+  ]
+ },
+ {
+  "level": "A2",
+  "text": "We ___ to the beach yesterday.",
+  "answer": "went",
+  "options": [
+   "go",
+   "gone"
+  ]
+ },
+ {
+  "level": "A2",
+  "text": "This hotel is ___ than the other one.",
+  "answer": "cheaper",
+  "options": [
+   "cheap",
+   "more cheap"
+  ]
+ },
+ {
+  "level": "B1",
+  "text": "I have lived here ___ 2018.",
+  "answer": "since",
+  "options": [
+   "for",
+   "from"
+  ]
+ },
+ {
+  "level": "B1",
+  "text": "If it rains, we ___ at home.",
+  "answer": "will stay",
+  "options": [
+   "stayed",
+   "staying"
+  ]
+ },
+ {
+  "level": "B2",
+  "text": "She asked me where I ___.",
+  "answer": "lived",
+  "options": [
+   "did live",
+   "do live"
+  ]
+ },
+ {
+  "level": "B2",
+  "text": "___ it was late, they kept working.",
+  "answer": "Although",
+  "options": [
+   "Despite",
+   "However"
+  ]
+ },
+ {
+  "level": "C1",
+  "text": "Never ___ such a strange film.",
+  "answer": "have I seen",
+  "options": [
+   "I have seen",
+   "I saw"
+  ]
+ },
+ {
+  "level": "C1",
+  "text": "If she had taken the job, she ___ in Berlin now.",
+  "answer": "would be",
+  "options": [
+   "will be",
+   "had been"
+  ]
+ }
+]

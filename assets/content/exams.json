@@ -1,0 +1,722 @@
+[
+ {
+  "level": "A1",
+  "minutes": 20,
+  "reading": [
+   {
+    "title": "A new neighbor",
+    "text": "Hi Maria,\nMy name is Kate and I am your new neighbor. I live in apartment twelve with my husband and our two sons. We are from Chicago. I work in a hospital, and my husband is a chef. We don't know the area very well. Is there a good supermarket near here? Would you like to have tea with us on Sunday afternoon? Our apartment is small, but the balcony is lovely!\nKate",
+    "questions": [
+     {
+      "q": "What is Kate's job?",
+      "answer": "She works in a hospital.",
+      "options": [
+       "She is a chef.",
+       "She works in a supermarket."
+      ]
+     },
+     {
+      "q": "How many children does Kate have?",
+      "answer": "Two",
+      "options": [
+       "One",
+       "Three"
+      ]
+     },
+     {
+      "q": "When does Kate invite Maria?",
+      "answer": "On Sunday afternoon",
+      "options": [
+       "On Saturday evening",
+       "On Sunday morning"
+      ]
+     },
+     {
+      "q": "What does Kate want to know?",
+      "answer": "Where a good supermarket is",
+      "options": [
+       "Where the hospital is",
+       "What time it is"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports center",
+    "text": "CITY SPORTS CENTER\nOpen every day from seven in the morning to ten at night. The pool is closed on Mondays. Children under six can swim for free. Swimming lessons are on Tuesday and Thursday at five o'clock. Please bring your own towel. You can buy water and fruit at the café, but you can't eat near the pool.",
+    "questions": [
+     {
+      "q": "When can you NOT swim?",
+      "answer": "On Monday",
+      "options": [
+       "On Tuesday",
+       "On Sunday"
+      ]
+     },
+     {
+      "q": "Who swims for free?",
+      "answer": "Children under six",
+      "options": [
+       "All students",
+       "People with a towel"
+      ]
+     },
+     {
+      "q": "What must you bring?",
+      "answer": "A towel",
+      "options": [
+       "Water",
+       "Fruit"
+      ]
+     },
+     {
+      "q": "Where can you NOT eat?",
+      "answer": "Near the pool",
+      "options": [
+       "At the café",
+       "At home"
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "title": "",
+    "text": "Hello, this is Peter. I am at the train station, but your train is late. It is raining and very cold, so I am in the café next to the ticket office. I have a black coat and a red umbrella. I have your bag, too. Call me when you arrive.",
+    "questions": [
+     {
+      "q": "Where is Peter now?",
+      "answer": "In a café",
+      "options": [
+       "In the ticket office",
+       "On the train"
+      ]
+     },
+     {
+      "q": "What color is his umbrella?",
+      "answer": "Red",
+      "options": [
+       "Black",
+       "Blue"
+      ]
+     },
+     {
+      "q": "What does Peter have?",
+      "answer": "The listener's bag",
+      "options": [
+       "Two tickets",
+       "A new phone"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "",
+    "text": "Good morning, class. Today is Wednesday, the fifth of May. We don't have a test today. The test is next Friday at ten. Please study pages twenty to thirty. You can use a pen, but you can't use your phone. After the class, please put your chairs on the tables.",
+    "questions": [
+     {
+      "q": "When is the test?",
+      "answer": "Next Friday",
+      "options": [
+       "Today",
+       "On Wednesday"
+      ]
+     },
+     {
+      "q": "Which pages should the students study?",
+      "answer": "Twenty to thirty",
+      "options": [
+       "Ten to twenty",
+       "Five to ten"
+      ]
+     },
+     {
+      "q": "What can't the students use?",
+      "answer": "Their phones",
+      "options": [
+       "Their pens",
+       "Their chairs"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "A2",
+  "minutes": 25,
+  "reading": [
+   {
+    "title": "A postcard from Portugal",
+    "text": "Dear Sam,\nWe arrived in Lisbon three days ago. The flight was delayed, and we lost a suitcase, but the airline found it the next day. The city is more beautiful than I expected, and the food is much cheaper than at home. Yesterday we took an old yellow tram up the hill. While we were waiting for it, we met a couple from our own street! Tomorrow we are going to visit a small town near the ocean. I don't want to come home.\nLove, Nina",
+    "questions": [
+     {
+      "q": "What happened to the suitcase?",
+      "answer": "It was found the next day.",
+      "options": [
+       "It was stolen.",
+       "It was never found."
+      ]
+     },
+     {
+      "q": "How does Nina describe the food?",
+      "answer": "Cheaper than at home",
+      "options": [
+       "Too spicy",
+       "More expensive than at home"
+      ]
+     },
+     {
+      "q": "Who did they meet?",
+      "answer": "People from their own street",
+      "options": [
+       "An old friend from school",
+       "A tour guide"
+      ]
+     },
+     {
+      "q": "What are they going to do tomorrow?",
+      "answer": "Visit a town near the ocean",
+      "options": [
+       "Fly home",
+       "Take the tram again"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "House rules",
+    "text": "Welcome to Green Street Student House! Here are a few rules. You have to clean the kitchen after you cook. You mustn't smoke anywhere in the building. You don't have to pay for the internet, because it is included in the rent. Guests can stay until eleven, but they can't sleep here. If something is broken, tell Mr. Lee on the first floor. There isn't enough parking, so please use public buses if you can.",
+    "questions": [
+     {
+      "q": "What is included in the rent?",
+      "answer": "The internet",
+      "options": [
+       "Parking",
+       "Cleaning"
+      ]
+     },
+     {
+      "q": "What can guests NOT do?",
+      "answer": "Sleep in the building",
+      "options": [
+       "Use the kitchen",
+       "Visit in the evening"
+      ]
+     },
+     {
+      "q": "What should you do if something is broken?",
+      "answer": "Tell Mr. Lee",
+      "options": [
+       "Repair it yourself",
+       "Call the police"
+      ]
+     },
+     {
+      "q": "Why should people use buses?",
+      "answer": "There isn't enough parking.",
+      "options": [
+       "Buses are free.",
+       "Mr. Lee drives one."
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "title": "",
+    "text": "Hi Leo, it's Anna. I'm calling about Saturday. I know we were going to have a barbecue in the park, but the weather is going to be terrible. Why don't we go bowling instead? It's cheaper than the movies, and more fun. Let's meet at the station at half past five, not six, because the bus takes twenty minutes. Can you call Ben and tell him? I lost his number.",
+    "questions": [
+     {
+      "q": "Why did the plan change?",
+      "answer": "Because of the weather",
+      "options": [
+       "Because Ben is busy",
+       "Because the park is closed"
+      ]
+     },
+     {
+      "q": "What time should they meet?",
+      "answer": "Five thirty",
+      "options": [
+       "Six",
+       "Five twenty"
+      ]
+     },
+     {
+      "q": "What should Leo do?",
+      "answer": "Call Ben",
+      "options": [
+       "Buy tickets",
+       "Bring some food"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "",
+    "text": "When I was a child, I used to hate vegetables. My mother tried everything. One day she stopped cooking them and gave me a small piece of the garden. I planted carrots and tomatoes, and I watered them every morning. Two months later I ate my own tomato. It was the best thing I had in my life. Now I am a chef, and vegetables are the most popular dishes on my menu.",
+    "questions": [
+     {
+      "q": "What did the speaker's mother give him?",
+      "answer": "A piece of the garden",
+      "options": [
+       "A cookbook",
+       "Some candy"
+      ]
+     },
+     {
+      "q": "How long did he wait to eat his tomato?",
+      "answer": "Two months",
+      "options": [
+       "Two weeks",
+       "One year"
+      ]
+     },
+     {
+      "q": "What is his job now?",
+      "answer": "A chef",
+      "options": [
+       "A farmer",
+       "A teacher"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B1",
+  "minutes": 35,
+  "reading": [
+   {
+    "title": "Learning at any age",
+    "text": "When Rosa Martin retired at sixty-five, her family expected her to relax. Instead, she applied to university. \"I had left school at fourteen to help my parents,\" she explains. \"I had always wanted to study history, but there was never enough time or money.\"\nThe first semester was hard. Rosa had never used a laptop, and most of her classmates were younger than her grandchildren. She was about to give up when a student named Omar offered to help her with technology. In return, she helped him with his essays. They have been friends since then.\nNext month Rosa will graduate with one of the highest grades in her class. Asked about her plans, she laughs. \"I'm going to do a master's degree. If I stop learning, I'll get old!\"",
+    "questions": [
+     {
+      "q": "Why did Rosa leave school early?",
+      "answer": "To help her parents",
+      "options": [
+       "Because she disliked history",
+       "Because she failed an exam"
+      ]
+     },
+     {
+      "q": "What was difficult for Rosa in the first semester?",
+      "answer": "Using a laptop",
+      "options": [
+       "Making her family agree",
+       "Writing essays"
+      ]
+     },
+     {
+      "q": "How did Rosa and Omar help each other?",
+      "answer": "He taught her technology and she helped with his essays.",
+      "options": [
+       "She paid him for lessons.",
+       "They shared a room."
+      ]
+     },
+     {
+      "q": "What does Rosa plan to do next?",
+      "answer": "Continue studying",
+      "options": [
+       "Relax at home",
+       "Teach history"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Community fridge",
+    "text": "Six months ago a bright yellow fridge appeared outside the library in Milton. Anyone can put food in it, and anyone can take food out. There is no lock, no camera and no form to fill in.\nThe idea came from Dana Cole, a café manager who was tired of throwing away good sandwiches every evening. \"I complained about it for years,\" she says. \"Then I realized that complaining doesn't feed anybody.\"\nSome residents worried that people would take too much. In fact, the opposite happened. The fridge is usually full by noon, and local shops now bring bread that hasn't been sold. The only real problem has been cleaning, so volunteers take turns every morning. Two other towns have already asked Dana for advice.",
+    "questions": [
+     {
+      "q": "Why did Dana start the project?",
+      "answer": "She hated wasting food.",
+      "options": [
+       "She wanted to advertise her café.",
+       "The library asked her."
+      ]
+     },
+     {
+      "q": "What were some residents worried about?",
+      "answer": "People taking too much",
+      "options": [
+       "The color of the fridge",
+       "The cost of electricity"
+      ]
+     },
+     {
+      "q": "What has been the main problem?",
+      "answer": "Keeping the fridge clean",
+      "options": [
+       "Finding enough food",
+       "People breaking the lock"
+      ]
+     },
+     {
+      "q": "What does the last sentence suggest?",
+      "answer": "The idea is spreading.",
+      "options": [
+       "Dana is going to move.",
+       "The project will end soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "title": "",
+    "text": "Welcome back to Work Talk. Today's question is from Emre, who has just started his first job. He writes, my colleagues always have lunch together, but I'm shy, so I eat at my desk. Is that a problem? Well, Emre, it isn't a problem, but it might be a missed opportunity. People often solve problems over lunch, not in meetings. If I were you, I wouldn't try to join the whole group at once. Ask one person to have coffee with you. By the time you have done that three or four times, lunch won't feel so difficult.",
+    "questions": [
+     {
+      "q": "What is Emre's situation?",
+      "answer": "He eats alone because he is shy.",
+      "options": [
+       "His colleagues don't like him.",
+       "He has too much work."
+      ]
+     },
+     {
+      "q": "What advice does the speaker give?",
+      "answer": "Start with one person",
+      "options": [
+       "Join the whole group today",
+       "Keep eating at the desk"
+      ]
+     },
+     {
+      "q": "Why is lunch useful, according to the speaker?",
+      "answer": "People solve problems there.",
+      "options": [
+       "It is free.",
+       "The boss is always there."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "",
+    "text": "I'd like to talk about something that happened on my first business trip. I had prepared my presentation for weeks. On the morning of the meeting, I opened my suitcase and realized I had picked up the wrong one at the airport. It was full of toys! I had no suit and no notes. I went to the meeting in jeans, told them the truth and showed them a toy robot. Everybody laughed, and the meeting went better than any I've had since. We got the contract, and the toys got back to their owner.",
+    "questions": [
+     {
+      "q": "What was in the suitcase?",
+      "answer": "Toys",
+      "options": [
+       "Documents",
+       "Someone's suits"
+      ]
+     },
+     {
+      "q": "What did the speaker do at the meeting?",
+      "answer": "Told the truth",
+      "options": [
+       "Canceled it",
+       "Pretended to be ill"
+      ]
+     },
+     {
+      "q": "What was the result?",
+      "answer": "They got the contract.",
+      "options": [
+       "They lost the client.",
+       "The meeting was postponed."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B2",
+  "minutes": 45,
+  "reading": [
+   {
+    "title": "The quiet return of paper",
+    "text": "For two decades, experts predicted the death of the paper notebook. Yet sales have risen steadily, and not only among older customers. In fact, the fastest growing group of buyers is said to be people in their twenties, who have never known a world without screens.\nOne explanation is attention. A notebook has no notifications, and turning a page doesn't tempt you to check the news. Another is memory. Some studies suggest that writing by hand forces us to summarize, whereas typing allows us to copy without thinking. Critics point out that these experiments were small, and that typing remains far more efficient for long texts.\nPerhaps the most convincing explanation is also the simplest. After a day of looking at glass, people enjoy a different texture. As one designer put it, paper is not competing with the laptop. It is competing with silence, and doing rather well.",
+    "questions": [
+     {
+      "q": "What is surprising about the buyers of notebooks?",
+      "answer": "Many of them are young.",
+      "options": [
+       "They don't own computers.",
+       "They are mostly writers."
+      ]
+     },
+     {
+      "q": "According to some studies, why might handwriting help memory?",
+      "answer": "It makes us summarize.",
+      "options": [
+       "It is faster than typing.",
+       "It is done in silence."
+      ]
+     },
+     {
+      "q": "What do critics say about the studies?",
+      "answer": "They involved few people.",
+      "options": [
+       "They were paid for by paper companies.",
+       "They ignored young people."
+      ]
+     },
+     {
+      "q": "What does the writer consider the most convincing reason?",
+      "answer": "People enjoy a break from screens.",
+      "options": [
+       "Paper is cheaper.",
+       "Laptops are unreliable."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A four-day experiment",
+    "text": "When Harlow Design decided to close its office on Fridays, the managing director had serious doubts. \"I assumed our clients would leave,\" admits Priya Shah. \"If two of my best people hadn't threatened to resign because of burnout, I would never have agreed.\"\nThe company set one condition: revenue had to stay the same. To achieve this, meetings were cut to fifteen minutes, and two hours each morning were reserved for work without interruptions. Clients were given an emergency number, which in the first year was called only four times.\nRevenue didn't stay the same. It rose by eight percent. Still, Shah is careful not to exaggerate. Not only is hers a small company, but its work is also easy to plan. \"A hospital couldn't simply copy us,\" she says. \"What anyone can copy is the question we asked: which parts of the week are actually useful?\"",
+    "questions": [
+     {
+      "q": "Why did Shah agree to the experiment?",
+      "answer": "Two valued employees were ready to leave.",
+      "options": [
+       "Clients demanded it.",
+       "She had always supported the idea."
+      ]
+     },
+     {
+      "q": "What was the condition for the change?",
+      "answer": "Revenue must not fall.",
+      "options": [
+       "Salaries must be cut.",
+       "Staff must work on Saturdays."
+      ]
+     },
+     {
+      "q": "What does the number of emergency calls suggest?",
+      "answer": "Clients managed well without Fridays.",
+      "options": [
+       "The number didn't work.",
+       "Clients were angry."
+      ]
+     },
+     {
+      "q": "What does Shah believe others can copy?",
+      "answer": "The question about which work is useful",
+      "options": [
+       "The exact schedule",
+       "The emergency number"
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "title": "",
+    "text": "So, should cities ban private cars from the center? I used to be completely against it. I run a small bookshop, and I was convinced that no parking would mean no customers. When our street was closed to traffic two years ago, I even signed a petition. Well, I was wrong. After a difficult first three months, our sales went up by a fifth. People walk slowly, and people who walk slowly look in windows. That said, it isn't perfect. Deliveries have to arrive before seven in the morning, and some older customers find it hard to reach us. If the council had asked shop owners first, those problems might have been avoided.",
+    "questions": [
+     {
+      "q": "How did the speaker feel at first?",
+      "answer": "He opposed the change.",
+      "options": [
+       "He supported the change.",
+       "He didn't care."
+      ]
+     },
+     {
+      "q": "Why did sales increase?",
+      "answer": "Pedestrians notice shop windows.",
+      "options": [
+       "Prices were lowered.",
+       "Parking became easier."
+      ]
+     },
+     {
+      "q": "What does he criticize the council for?",
+      "answer": "Not consulting shop owners",
+      "options": [
+       "Opening the street again",
+       "Raising taxes"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "",
+    "text": "People imagine that being a translator is about knowing words. It's really about noticing what isn't said. Last month I was interpreting at a business meeting. One side kept saying, that will be difficult. The other side heard, we need more time. In fact, in that culture it's a polite way of saying absolutely not. I'm not supposed to give opinions, so I faced a dilemma. In the end, I translated the sentence and added quietly that the phrase usually implies refusal. They stopped, laughed, and started talking about what was actually possible. I wish I had done that an hour earlier.",
+    "questions": [
+     {
+      "q": "What did \"that will be difficult\" really mean?",
+      "answer": "No",
+      "options": [
+       "We need more time",
+       "Yes, but later"
+      ]
+     },
+     {
+      "q": "What was the speaker's dilemma?",
+      "answer": "Whether to explain the hidden meaning",
+      "options": [
+       "Whether to leave the meeting",
+       "Which language to use"
+      ]
+     },
+     {
+      "q": "What does the speaker regret?",
+      "answer": "Not explaining sooner",
+      "options": [
+       "Adding a comment",
+       "Taking the job"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "C1",
+  "minutes": 55,
+  "reading": [
+   {
+    "title": "The comfort of being wrong",
+    "text": "We tend to treat certainty as a virtue. Politicians who change their minds are accused of weakness, and experts who say \"it depends\" are rarely invited back. Yet in fields where predictions can actually be scored, a rather different picture emerges. The most accurate forecasters are seldom the most confident. What distinguishes them is a willingness to revise, often in small and unglamorous steps.\nMuch as we may admire this in theory, it is remarkably hard to practice. Part of the difficulty is social. To admit an error is to hand ammunition to one's critics. But there is also a quieter obstacle: being wrong feels exactly like being right, until the moment we find out.\nSome organizations have tried to lower the cost of revision. One engineering firm holds a monthly meeting at which senior staff describe a decision they regret. It was awkward at first, by all accounts. Within a year, however, junior employees were reporting problems weeks earlier than before. Nobody had been told to speak up. They had simply been shown that it was survivable.",
+    "questions": [
+     {
+      "q": "What characterizes the best forecasters?",
+      "answer": "They adjust their views gradually.",
+      "options": [
+       "They never make mistakes.",
+       "They are extremely confident."
+      ]
+     },
+     {
+      "q": "What is the \"quieter obstacle\"?",
+      "answer": "We cannot feel that we are wrong.",
+      "options": [
+       "Critics are too loud.",
+       "Companies punish errors."
+      ]
+     },
+     {
+      "q": "Why did junior employees start reporting problems earlier?",
+      "answer": "Seniors had shown that admitting errors was safe.",
+      "options": [
+       "They were ordered to.",
+       "They received a bonus."
+      ]
+     },
+     {
+      "q": "What is the writer's attitude to certainty?",
+      "answer": "Skeptical",
+      "options": [
+       "Admiring",
+       "Indifferent"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "What maps leave out",
+    "text": "Every map is a set of omissions. A subway map discards geography almost entirely, and we are grateful, for a faithful one would be useless. The trouble begins when we forget that somebody chose what to leave out.\nConsider the informal settlements that house a substantial proportion of the world's city dwellers. For decades many appeared on official maps as blank space, albeit blank space with hundreds of thousands of residents. The consequences were far from abstract. An ambulance cannot be sent to an address that does not exist, nor can a school be planned for children who, on paper, are not there.\nIn recent years residents themselves have begun to fill the gaps, walking the lanes with phones and recording every tap and staircase. Their maps are sometimes less precise than official ones. They have nevertheless changed budgets, moved bus routes and, in at least one case, stopped a demolition. Accuracy matters, but so does the question that precedes it: accurate about what, and for whom?",
+    "questions": [
+     {
+      "q": "Why does the writer mention subway maps?",
+      "answer": "To show that leaving things out can be useful",
+      "options": [
+       "To criticize public transportation",
+       "To prove that maps are always wrong"
+      ]
+     },
+     {
+      "q": "What was a consequence of the blank spaces?",
+      "answer": "Services could not reach residents.",
+      "options": [
+       "People moved away.",
+       "Maps became more expensive."
+      ]
+     },
+     {
+      "q": "What have the residents' maps achieved?",
+      "answer": "They influenced public decisions.",
+      "options": [
+       "They replaced all official maps.",
+       "They proved more precise."
+      ]
+     },
+     {
+      "q": "What is the main point of the final sentence?",
+      "answer": "Accuracy depends on purpose and perspective.",
+      "options": [
+       "Maps should be made by experts.",
+       "Precision is unimportant."
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "title": "",
+    "text": "I've been asked to talk about resilience, which is slightly ironic, since I've come to distrust the word. Let me explain. When a bridge is resilient, engineers get the credit. When a nurse is resilient, she gets another shift. Somewhere along the way, a useful idea turned into a polite method of moving responsibility from systems to individuals. I'm not arguing that personal strength doesn't matter. Of course it does. But if the same department loses six people to burnout in a year, perhaps we needn't run another workshop on breathing. Perhaps we should count the staff.",
+    "questions": [
+     {
+      "q": "Why does the speaker distrust the word \"resilience\"?",
+      "answer": "It shifts blame onto individuals.",
+      "options": [
+       "It is hard to define.",
+       "It belongs to engineering only."
+      ]
+     },
+     {
+      "q": "What does the example of the nurse show?",
+      "answer": "Strong people are given more to carry.",
+      "options": [
+       "Nurses are well rewarded.",
+       "Bridges are safer than hospitals."
+      ]
+     },
+     {
+      "q": "What does \"count the staff\" imply?",
+      "answer": "There may be too few employees.",
+      "options": [
+       "People are not doing their work.",
+       "The workshop was badly attended."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "",
+    "text": "What struck me most, looking back at the project, is how reasonable every bad decision seemed at the time. We were behind schedule, so we skipped user testing. We had skipped testing, so the complaints took us by surprise. Because we were surprised, we rushed out a fix, and the fix broke something else. Not once did anyone say, let's do a poor job. Had a single person been asked to play devil's advocate, I suspect the whole chain might well have been broken at the first link. So that's the role I now assign before every launch. It's the least popular job on the team, and easily the most valuable.",
+    "questions": [
+     {
+      "q": "What does the speaker say about the bad decisions?",
+      "answer": "Each one seemed sensible at the time.",
+      "options": [
+       "They were made by one person.",
+       "They were made on purpose."
+      ]
+     },
+     {
+      "q": "What could have broken the chain?",
+      "answer": "Someone questioning the first decision",
+      "options": [
+       "A faster fix",
+       "A larger team"
+      ]
+     },
+     {
+      "q": "What does the speaker do now before a launch?",
+      "answer": "Gives someone the job of objecting",
+      "options": [
+       "Cancels user testing",
+       "Works overtime"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

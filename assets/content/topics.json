@@ -1,0 +1,1658 @@
+[
+ {
+  "id": "prog",
+  "name": "Programlama temelleri",
+  "description": "Kod yazarken ve anlatırken geçen kelimeler",
+  "words": [
+   {
+    "en": "variable",
+    "level": "A2",
+    "tr": "değişken",
+    "def": "a name that stores a value in a program",
+    "ex": "This variable stores the user's age.",
+    "exTr": "Bu değişken kullanıcının yaşını tutar."
+   },
+   {
+    "en": "function",
+    "level": "A2",
+    "tr": "fonksiyon",
+    "def": "a named block of code that does one job",
+    "ex": "The function returns a list of names.",
+    "exTr": "Fonksiyon bir isim listesi döndürür."
+   },
+   {
+    "en": "loop",
+    "level": "A2",
+    "tr": "döngü",
+    "def": "code that repeats until a condition is met",
+    "ex": "The loop runs ten times.",
+    "exTr": "Döngü on kez çalışır."
+   },
+   {
+    "en": "array",
+    "level": "A2",
+    "tr": "dizi",
+    "def": "a list of values stored in order",
+    "ex": "The array has five elements.",
+    "exTr": "Dizinin beş elemanı var."
+   },
+   {
+    "en": "condition",
+    "level": "A2",
+    "tr": "koşul",
+    "def": "something that must be true for code to run",
+    "ex": "The condition checks if the list is empty.",
+    "exTr": "Koşul, listenin boş olup olmadığını kontrol eder."
+   },
+   {
+    "en": "parameter",
+    "level": "B1",
+    "tr": "parametre",
+    "def": "a value that a function expects to receive",
+    "ex": "This parameter is optional.",
+    "exTr": "Bu parametre isteğe bağlı."
+   },
+   {
+    "en": "class",
+    "level": "B1",
+    "tr": "sınıf",
+    "def": "a template used to create objects",
+    "ex": "The class has two public methods.",
+    "exTr": "Sınıfın iki public metodu var."
+   },
+   {
+    "en": "inheritance",
+    "level": "B1",
+    "tr": "kalıtım",
+    "def": "a way for one class to reuse another class",
+    "ex": "We used inheritance to avoid repeated code.",
+    "exTr": "Tekrar eden kodu önlemek için kalıtım kullandık."
+   },
+   {
+    "en": "exception",
+    "level": "B1",
+    "tr": "istisna, hata",
+    "def": "an error that stops the normal flow of a program",
+    "ex": "The code throws an exception when the file is missing.",
+    "exTr": "Dosya yoksa kod bir istisna fırlatır."
+   },
+   {
+    "en": "debug",
+    "level": "B1",
+    "tr": "hata ayıklamak",
+    "def": "to find and remove errors in code",
+    "ex": "It took an hour to debug this problem.",
+    "exTr": "Bu sorunun hatasını ayıklamak bir saat sürdü."
+   },
+   {
+    "en": "compile",
+    "level": "B1",
+    "tr": "derlemek",
+    "def": "to turn source code into code a machine can run",
+    "ex": "The project does not compile on my computer.",
+    "exTr": "Proje benim bilgisayarımda derlenmiyor."
+   },
+   {
+    "en": "library",
+    "level": "A2",
+    "tr": "kütüphane",
+    "def": "ready code that you can use in your project",
+    "ex": "We use this library to draw charts.",
+    "exTr": "Grafik çizmek için bu kütüphaneyi kullanıyoruz."
+   },
+   {
+    "en": "algorithm",
+    "level": "B1",
+    "tr": "algoritma",
+    "def": "a set of steps that solves a problem",
+    "ex": "This algorithm finds the shortest path.",
+    "exTr": "Bu algoritma en kısa yolu bulur."
+   },
+   {
+    "en": "recursion",
+    "level": "B2",
+    "tr": "özyineleme",
+    "def": "when a function calls itself",
+    "ex": "Recursion needs a base case to stop.",
+    "exTr": "Özyinelemenin durması için bir temel durum gerekir."
+   },
+   {
+    "en": "complexity",
+    "level": "B2",
+    "tr": "karmaşıklık",
+    "def": "how time or memory grows as the input grows",
+    "ex": "The time complexity of binary search is O(log n).",
+    "exTr": "İkili aramanın zaman karmaşıklığı O(log n)'dir."
+   },
+   {
+    "en": "stack",
+    "level": "B1",
+    "tr": "yığın",
+    "def": "a structure where the last item in is the first out",
+    "ex": "The browser keeps visited pages in a stack.",
+    "exTr": "Tarayıcı, gezilen sayfaları bir yığında tutar."
+   },
+   {
+    "en": "queue",
+    "level": "B1",
+    "tr": "kuyruk",
+    "def": "a structure where the first item in is the first out",
+    "ex": "New tasks wait in the queue.",
+    "exTr": "Yeni görevler kuyrukta bekler."
+   },
+   {
+    "en": "refactor",
+    "level": "B2",
+    "tr": "kodu yeniden düzenlemek",
+    "def": "to improve code without changing what it does",
+    "ex": "We should refactor this function before adding features.",
+    "exTr": "Özellik eklemeden önce bu fonksiyonu yeniden düzenlemeliyiz."
+   },
+   {
+    "en": "readable",
+    "level": "B1",
+    "tr": "okunabilir",
+    "def": "easy for people to read and understand",
+    "ex": "Short functions are more readable.",
+    "exTr": "Kısa fonksiyonlar daha okunabilir olur."
+   },
+   {
+    "en": "maintain",
+    "level": "B1",
+    "tr": "bakımını yapmak",
+    "def": "to keep software working and up to date",
+    "ex": "It is hard to maintain code without tests.",
+    "exTr": "Testsiz kodun bakımını yapmak zordur."
+   },
+   {
+    "en": "edge case",
+    "level": "B2",
+    "tr": "uç durum",
+    "def": "an unusual input that may break the code",
+    "ex": "An empty list is an edge case.",
+    "exTr": "Boş liste bir uç durumdur."
+   },
+   {
+    "en": "thread",
+    "level": "B2",
+    "tr": "iş parçacığı",
+    "def": "a part of a program that can run at the same time as others",
+    "ex": "Each request runs in its own thread.",
+    "exTr": "Her istek kendi iş parçacığında çalışır."
+   },
+   {
+    "en": "memory leak",
+    "level": "B2",
+    "tr": "bellek sızıntısı",
+    "def": "memory that a program never gives back",
+    "ex": "The app slowed down because of a memory leak.",
+    "exTr": "Uygulama bir bellek sızıntısı yüzünden yavaşladı."
+   },
+   {
+    "en": "implement",
+    "level": "B1",
+    "tr": "uygulamak, kodlamak",
+    "def": "to write the code for a plan or design",
+    "ex": "I will implement the login page this week.",
+    "exTr": "Giriş sayfasını bu hafta kodlayacağım."
+   },
+   {
+    "en": "dependency",
+    "level": "B2",
+    "tr": "bağımlılık",
+    "def": "outside code that a project needs to work",
+    "ex": "This dependency is no longer updated.",
+    "exTr": "Bu bağımlılık artık güncellenmiyor."
+   }
+  ]
+ },
+ {
+  "id": "db",
+  "name": "Veritabanı",
+  "description": "Tablolar, sorgular ve performans",
+  "words": [
+   {
+    "en": "database",
+    "level": "A2",
+    "tr": "veritabanı",
+    "def": "an organized store of data",
+    "ex": "The database is backed up every night.",
+    "exTr": "Veritabanı her gece yedeklenir."
+   },
+   {
+    "en": "query",
+    "level": "B1",
+    "tr": "sorgu",
+    "def": "a request for data from a database",
+    "ex": "This query returns last month's orders.",
+    "exTr": "Bu sorgu geçen ayın siparişlerini döndürür."
+   },
+   {
+    "en": "row",
+    "level": "A2",
+    "tr": "satır",
+    "def": "one record in a table",
+    "ex": "Each row describes one customer.",
+    "exTr": "Her satır bir müşteriyi tanımlar."
+   },
+   {
+    "en": "column",
+    "level": "A2",
+    "tr": "sütun",
+    "def": "one field that every record in a table has",
+    "ex": "The email column cannot be empty.",
+    "exTr": "E-posta sütunu boş olamaz."
+   },
+   {
+    "en": "primary key",
+    "level": "B1",
+    "tr": "birincil anahtar",
+    "def": "a value that identifies each record and never repeats",
+    "ex": "Every table needs a primary key.",
+    "exTr": "Her tablonun bir birincil anahtarı olmalıdır."
+   },
+   {
+    "en": "foreign key",
+    "level": "B1",
+    "tr": "yabancı anahtar",
+    "def": "a value that points to a record in another table",
+    "ex": "The foreign key links orders to customers.",
+    "exTr": "Yabancı anahtar siparişleri müşterilere bağlar."
+   },
+   {
+    "en": "join",
+    "level": "B1",
+    "tr": "tabloları birleştirmek",
+    "def": "to combine data from two tables",
+    "ex": "We join the two tables on the user id.",
+    "exTr": "İki tabloyu kullanıcı kimliği üzerinden birleştiriyoruz."
+   },
+   {
+    "en": "index",
+    "level": "B2",
+    "tr": "dizin",
+    "def": "a structure that makes searches in a table faster",
+    "ex": "Adding an index made the search faster.",
+    "exTr": "Dizin eklemek aramayı hızlandırdı."
+   },
+   {
+    "en": "schema",
+    "level": "B1",
+    "tr": "şema",
+    "def": "the design of the tables and their relations",
+    "ex": "We changed the schema to support comments.",
+    "exTr": "Yorumları desteklemek için şemayı değiştirdik."
+   },
+   {
+    "en": "normalization",
+    "level": "B2",
+    "tr": "normalizasyon",
+    "def": "organizing tables so that data is not repeated",
+    "ex": "Normalization reduces repeated data.",
+    "exTr": "Normalizasyon tekrar eden veriyi azaltır."
+   },
+   {
+    "en": "transaction",
+    "level": "B2",
+    "tr": "işlem (transaction)",
+    "def": "a group of changes that succeed or fail together",
+    "ex": "The transaction failed, so nothing was saved.",
+    "exTr": "İşlem başarısız oldu, bu yüzden hiçbir şey kaydedilmedi."
+   },
+   {
+    "en": "rollback",
+    "level": "B2",
+    "tr": "geri alma",
+    "def": "going back to the state before a change",
+    "ex": "An error during payment causes a rollback.",
+    "exTr": "Ödeme sırasındaki bir hata geri almaya neden olur."
+   },
+   {
+    "en": "constraint",
+    "level": "B2",
+    "tr": "kısıt",
+    "def": "a rule that data must follow",
+    "ex": "The unique constraint stops duplicate emails.",
+    "exTr": "Benzersizlik kısıtı aynı e-postanın iki kez girilmesini engeller."
+   },
+   {
+    "en": "duplicate",
+    "level": "B1",
+    "tr": "yinelenen kayıt",
+    "def": "a second copy of the same data",
+    "ex": "I removed every duplicate from the table.",
+    "exTr": "Tablodaki bütün yinelenen kayıtları sildim."
+   },
+   {
+    "en": "backup",
+    "level": "A2",
+    "tr": "yedek",
+    "def": "a copy of data kept in case of loss",
+    "ex": "We restore the backup once a month to test it.",
+    "exTr": "Test etmek için yedeği ayda bir geri yüklüyoruz."
+   },
+   {
+    "en": "insert",
+    "level": "A2",
+    "tr": "eklemek",
+    "def": "to add a new record",
+    "ex": "You can insert many records with one command.",
+    "exTr": "Tek komutla birçok kayıt ekleyebilirsin."
+   },
+   {
+    "en": "filter",
+    "level": "A2",
+    "tr": "filtrelemek",
+    "def": "to keep only the records you need",
+    "ex": "We filter the results by date.",
+    "exTr": "Sonuçları tarihe göre filtreliyoruz."
+   },
+   {
+    "en": "sort",
+    "level": "A2",
+    "tr": "sıralamak",
+    "def": "to put data in a certain order",
+    "ex": "Please sort the list by price.",
+    "exTr": "Lütfen listeyi fiyata göre sırala."
+   },
+   {
+    "en": "relationship",
+    "level": "B1",
+    "tr": "ilişki",
+    "def": "how the records of two tables are connected",
+    "ex": "There is a one-to-many relationship between users and posts.",
+    "exTr": "Kullanıcılar ile gönderiler arasında bire çok ilişki var."
+   },
+   {
+    "en": "migration",
+    "level": "B2",
+    "tr": "göç, şema değişikliği",
+    "def": "a saved step that changes the design of a database",
+    "ex": "Run the migration before you start the server.",
+    "exTr": "Sunucuyu başlatmadan önce migration'ı çalıştır."
+   },
+   {
+    "en": "stored procedure",
+    "level": "B2",
+    "tr": "saklı yordam",
+    "def": "code that is kept and run inside the database",
+    "ex": "The report uses a stored procedure.",
+    "exTr": "Rapor bir saklı yordam kullanıyor."
+   },
+   {
+    "en": "scalable",
+    "level": "B2",
+    "tr": "ölçeklenebilir",
+    "def": "able to handle more users or data without big changes",
+    "ex": "This design is more scalable than the old one.",
+    "exTr": "Bu tasarım eskisinden daha ölçeklenebilir."
+   },
+   {
+    "en": "consistency",
+    "level": "B2",
+    "tr": "tutarlılık",
+    "def": "the state in which all data follows the rules and agrees",
+    "ex": "Banks need strong consistency.",
+    "exTr": "Bankaların güçlü tutarlılığa ihtiyacı vardır."
+   },
+   {
+    "en": "retrieve",
+    "level": "B1",
+    "tr": "getirmek, almak",
+    "def": "to get data from where it is stored",
+    "ex": "The app can retrieve old messages quickly.",
+    "exTr": "Uygulama eski mesajları hızla getirebilir."
+   },
+   {
+    "en": "null",
+    "level": "B1",
+    "tr": "boş değer",
+    "def": "a mark that means no value is known",
+    "ex": "A null value is not the same as zero.",
+    "exTr": "Null değer sıfırla aynı şey değildir."
+   }
+  ]
+ },
+ {
+  "id": "web",
+  "name": "Web",
+  "description": "Tarayıcı, sunucu ve API dünyası",
+  "words": [
+   {
+    "en": "server",
+    "level": "A2",
+    "tr": "sunucu",
+    "def": "a computer that answers requests from other computers",
+    "ex": "The server is down at the moment.",
+    "exTr": "Sunucu şu anda çalışmıyor."
+   },
+   {
+    "en": "client",
+    "level": "A2",
+    "tr": "istemci",
+    "def": "a program that asks a server for something",
+    "ex": "The client sends a request every minute.",
+    "exTr": "İstemci her dakika bir istek gönderir."
+   },
+   {
+    "en": "request",
+    "level": "A2",
+    "tr": "istek",
+    "def": "a message that asks a server for data or an action",
+    "ex": "The request takes two seconds.",
+    "exTr": "İstek iki saniye sürüyor."
+   },
+   {
+    "en": "response",
+    "level": "A2",
+    "tr": "yanıt",
+    "def": "the message a server sends back",
+    "ex": "The response contains a list of products.",
+    "exTr": "Yanıt bir ürün listesi içerir."
+   },
+   {
+    "en": "endpoint",
+    "level": "B1",
+    "tr": "uç nokta",
+    "def": "an address where an API can be called",
+    "ex": "This endpoint returns the current user.",
+    "exTr": "Bu uç nokta mevcut kullanıcıyı döndürür."
+   },
+   {
+    "en": "authentication",
+    "level": "B2",
+    "tr": "kimlik doğrulama",
+    "def": "checking who a user is",
+    "ex": "We added authentication with email.",
+    "exTr": "E-postayla kimlik doğrulama ekledik."
+   },
+   {
+    "en": "authorization",
+    "level": "B2",
+    "tr": "yetkilendirme",
+    "def": "checking what a user is allowed to do",
+    "ex": "Authorization decides who can delete a post.",
+    "exTr": "Yetkilendirme, bir gönderiyi kimin silebileceğini belirler."
+   },
+   {
+    "en": "browser",
+    "level": "A2",
+    "tr": "tarayıcı",
+    "def": "a program used to open web pages",
+    "ex": "Try it in another browser.",
+    "exTr": "Bunu başka bir tarayıcıda dene."
+   },
+   {
+    "en": "deploy",
+    "level": "B1",
+    "tr": "yayına almak",
+    "def": "to put software where users can reach it",
+    "ex": "We deploy the site every Friday.",
+    "exTr": "Siteyi her cuma yayına alıyoruz."
+   },
+   {
+    "en": "cache",
+    "level": "B2",
+    "tr": "önbellek",
+    "def": "a fast store for data that is used often",
+    "ex": "Clear the cache and reload the page.",
+    "exTr": "Önbelleği temizle ve sayfayı yeniden yükle."
+   },
+   {
+    "en": "responsive",
+    "level": "B1",
+    "tr": "ekrana uyumlu",
+    "def": "able to fit different screen sizes",
+    "ex": "The menu is responsive on small phones.",
+    "exTr": "Menü küçük telefonlarda ekrana uyum sağlıyor."
+   },
+   {
+    "en": "layout",
+    "level": "A2",
+    "tr": "yerleşim",
+    "def": "how parts of a page are arranged",
+    "ex": "The new layout is easier to use.",
+    "exTr": "Yeni yerleşimin kullanımı daha kolay."
+   },
+   {
+    "en": "frontend",
+    "level": "A2",
+    "tr": "ön yüz",
+    "def": "the part of an app that users see",
+    "ex": "She works on the frontend.",
+    "exTr": "O, ön yüz üzerinde çalışıyor."
+   },
+   {
+    "en": "backend",
+    "level": "A2",
+    "tr": "arka uç",
+    "def": "the part of an app that runs on the server",
+    "ex": "The backend is written in Python.",
+    "exTr": "Arka uç Python ile yazıldı."
+   },
+   {
+    "en": "load time",
+    "level": "B1",
+    "tr": "yüklenme süresi",
+    "def": "how long a page needs before it can be used",
+    "ex": "We cut the load time in half.",
+    "exTr": "Yüklenme süresini yarıya indirdik."
+   },
+   {
+    "en": "session",
+    "level": "B1",
+    "tr": "oturum",
+    "def": "the period in which a user stays logged in",
+    "ex": "Your session ends after thirty minutes.",
+    "exTr": "Oturumun otuz dakika sonra sona erer."
+   },
+   {
+    "en": "token",
+    "level": "B2",
+    "tr": "belirteç",
+    "def": "a piece of text that proves who a user is",
+    "ex": "The app sends the token with every call.",
+    "exTr": "Uygulama her çağrıda belirteci gönderir."
+   },
+   {
+    "en": "encrypt",
+    "level": "B2",
+    "tr": "şifrelemek",
+    "def": "to change data so that others cannot read it",
+    "ex": "We encrypt all messages.",
+    "exTr": "Bütün mesajları şifreliyoruz."
+   },
+   {
+    "en": "vulnerability",
+    "level": "B2",
+    "tr": "güvenlik açığı",
+    "def": "a weak point that an attacker can use",
+    "ex": "The team found a serious vulnerability.",
+    "exTr": "Ekip ciddi bir güvenlik açığı buldu."
+   },
+   {
+    "en": "host",
+    "level": "B1",
+    "tr": "barındırmak",
+    "def": "to keep a site or app on a server",
+    "ex": "We host the project on our own machine.",
+    "exTr": "Projeyi kendi makinemizde barındırıyoruz."
+   },
+   {
+    "en": "domain",
+    "level": "A2",
+    "tr": "alan adı",
+    "def": "the name of a website",
+    "ex": "The domain costs ten dollars a year.",
+    "exTr": "Alan adı yılda on dolar tutuyor."
+   },
+   {
+    "en": "latency",
+    "level": "B2",
+    "tr": "gecikme süresi",
+    "def": "the delay between a request and its answer",
+    "ex": "Users far from the server see higher latency.",
+    "exTr": "Sunucudan uzaktaki kullanıcılar daha yüksek gecikme yaşar."
+   },
+   {
+    "en": "asynchronous",
+    "level": "B2",
+    "tr": "eşzamansız",
+    "def": "running without making the rest of the program wait",
+    "ex": "An asynchronous call does not block the screen.",
+    "exTr": "Eşzamansız bir çağrı ekranı kilitlemez."
+   },
+   {
+    "en": "render",
+    "level": "B1",
+    "tr": "ekrana çizmek",
+    "def": "to draw something on the page",
+    "ex": "The list takes too long to render.",
+    "exTr": "Listenin ekrana çizilmesi çok uzun sürüyor."
+   },
+   {
+    "en": "validate",
+    "level": "B1",
+    "tr": "doğrulamak",
+    "def": "to check that data is correct",
+    "ex": "Always validate the form on the server.",
+    "exTr": "Formu her zaman sunucuda doğrula."
+   }
+  ]
+ },
+ {
+  "id": "git",
+  "name": "Git ve ekip çalışması",
+  "description": "Birlikte kod yazarken konuşulanlar",
+  "words": [
+   {
+    "en": "repository",
+    "level": "B1",
+    "tr": "kod deposu",
+    "def": "the place where a project and its history are kept",
+    "ex": "The repository is public.",
+    "exTr": "Kod deposu herkese açık."
+   },
+   {
+    "en": "branch",
+    "level": "A2",
+    "tr": "dal",
+    "def": "a separate line of work in a project",
+    "ex": "Create a new branch for each feature.",
+    "exTr": "Her özellik için yeni bir dal oluştur."
+   },
+   {
+    "en": "commit",
+    "level": "A2",
+    "tr": "değişikliği kaydetmek",
+    "def": "to save a set of changes with a message",
+    "ex": "I commit my changes several times a day.",
+    "exTr": "Değişikliklerimi günde birkaç kez kaydederim."
+   },
+   {
+    "en": "merge",
+    "level": "B1",
+    "tr": "birleştirmek",
+    "def": "to bring two lines of work together",
+    "ex": "You can merge it after the review.",
+    "exTr": "İncelemeden sonra birleştirebilirsin."
+   },
+   {
+    "en": "conflict",
+    "level": "B1",
+    "tr": "çakışma",
+    "def": "when two changes touch the same lines",
+    "ex": "There is a conflict in this file.",
+    "exTr": "Bu dosyada bir çakışma var."
+   },
+   {
+    "en": "pull request",
+    "level": "B1",
+    "tr": "birleştirme isteği",
+    "def": "a request to add your changes to the main code",
+    "ex": "I opened a pull request this morning.",
+    "exTr": "Bu sabah bir birleştirme isteği açtım."
+   },
+   {
+    "en": "code review",
+    "level": "B1",
+    "tr": "kod incelemesi",
+    "def": "when teammates check your code before it is added",
+    "ex": "The code review took ten minutes.",
+    "exTr": "Kod incelemesi on dakika sürdü."
+   },
+   {
+    "en": "feature",
+    "level": "A2",
+    "tr": "özellik",
+    "def": "something new that software can do",
+    "ex": "This feature lets users share files.",
+    "exTr": "Bu özellik kullanıcıların dosya paylaşmasını sağlar."
+   },
+   {
+    "en": "release",
+    "level": "B1",
+    "tr": "sürüm",
+    "def": "a version of software given to users",
+    "ex": "The next release is planned for March.",
+    "exTr": "Bir sonraki sürüm mart için planlandı."
+   },
+   {
+    "en": "issue",
+    "level": "A2",
+    "tr": "sorun kaydı",
+    "def": "a written report of a bug or a task",
+    "ex": "Please open an issue for this bug.",
+    "exTr": "Lütfen bu hata için bir sorun kaydı aç."
+   },
+   {
+    "en": "backlog",
+    "level": "B2",
+    "tr": "bekleyen işler listesi",
+    "def": "the list of work that is not started yet",
+    "ex": "We added the idea to the backlog.",
+    "exTr": "Fikri bekleyen işler listesine ekledik."
+   },
+   {
+    "en": "sprint",
+    "level": "B1",
+    "tr": "sprint, kısa çalışma dönemi",
+    "def": "a short period in which a team finishes planned work",
+    "ex": "This sprint lasts two weeks.",
+    "exTr": "Bu sprint iki hafta sürüyor."
+   },
+   {
+    "en": "estimate",
+    "level": "B1",
+    "tr": "tahmin etmek",
+    "def": "to guess how long some work will take",
+    "ex": "It is hard to estimate this task.",
+    "exTr": "Bu görevin süresini tahmin etmek zor."
+   },
+   {
+    "en": "blocker",
+    "level": "B2",
+    "tr": "işi durduran engel",
+    "def": "a problem that stops your work",
+    "ex": "My only blocker is the missing test data.",
+    "exTr": "Tek engelim eksik test verisi."
+   },
+   {
+    "en": "teammate",
+    "level": "A2",
+    "tr": "takım arkadaşı",
+    "def": "a person who works in the same team",
+    "ex": "A teammate helped me with the tests.",
+    "exTr": "Bir takım arkadaşım testlerde bana yardım etti."
+   },
+   {
+    "en": "assign",
+    "level": "B1",
+    "tr": "görev vermek, atamak",
+    "def": "to give a piece of work to someone",
+    "ex": "Can you assign this task to me?",
+    "exTr": "Bu görevi bana atar mısın?"
+   },
+   {
+    "en": "prioritize",
+    "level": "B2",
+    "tr": "öncelik sırasına koymak",
+    "def": "to decide what should be done first",
+    "ex": "We prioritize bugs over new ideas.",
+    "exTr": "Hatalara yeni fikirlerden daha çok öncelik veriyoruz."
+   },
+   {
+    "en": "feedback",
+    "level": "A2",
+    "tr": "geri bildirim",
+    "def": "comments that help someone do better",
+    "ex": "Thanks for the quick feedback.",
+    "exTr": "Hızlı geri bildirim için teşekkürler."
+   },
+   {
+    "en": "approve",
+    "level": "B1",
+    "tr": "onaylamak",
+    "def": "to say that something is good enough to go on",
+    "ex": "Two people must approve the change.",
+    "exTr": "Değişikliği iki kişinin onaylaması gerekir."
+   },
+   {
+    "en": "revert",
+    "level": "B2",
+    "tr": "geri almak",
+    "def": "to go back to the earlier version",
+    "ex": "We had to revert the last change.",
+    "exTr": "Son değişikliği geri almak zorunda kaldık."
+   },
+   {
+    "en": "documentation",
+    "level": "B1",
+    "tr": "dokümantasyon",
+    "def": "text that explains how something works",
+    "ex": "The documentation is out of date.",
+    "exTr": "Dokümantasyon güncel değil."
+   },
+   {
+    "en": "collaborate",
+    "level": "B1",
+    "tr": "iş birliği yapmak",
+    "def": "to work together with others",
+    "ex": "We collaborate with the design team.",
+    "exTr": "Tasarım ekibiyle iş birliği yapıyoruz."
+   },
+   {
+    "en": "progress",
+    "level": "A2",
+    "tr": "ilerleme",
+    "def": "movement toward finishing something",
+    "ex": "We made good progress this week.",
+    "exTr": "Bu hafta iyi ilerleme kaydettik."
+   },
+   {
+    "en": "requirement",
+    "level": "B1",
+    "tr": "gereksinim",
+    "def": "something that the software must do",
+    "ex": "This requirement is not clear.",
+    "exTr": "Bu gereksinim net değil."
+   },
+   {
+    "en": "stand-up",
+    "level": "B1",
+    "tr": "günlük kısa toplantı",
+    "def": "a short daily meeting about the team's work",
+    "ex": "Our stand-up starts at nine thirty.",
+    "exTr": "Günlük kısa toplantımız dokuz buçukta başlıyor."
+   }
+  ]
+ },
+ {
+  "id": "data",
+  "name": "Veri analizi",
+  "description": "Veriyi temizleme, yorumlama ve anlatma",
+  "words": [
+   {
+    "en": "dataset",
+    "level": "A2",
+    "tr": "veri kümesi",
+    "def": "a collection of related data",
+    "ex": "The dataset has one million records.",
+    "exTr": "Veri kümesinde bir milyon kayıt var."
+   },
+   {
+    "en": "missing value",
+    "level": "B1",
+    "tr": "eksik değer",
+    "def": "a place in the data where nothing was recorded",
+    "ex": "I replaced each missing value with the median.",
+    "exTr": "Her eksik değerin yerine ortancayı koydum."
+   },
+   {
+    "en": "outlier",
+    "level": "B2",
+    "tr": "aykırı değer",
+    "def": "a value that is far from the others",
+    "ex": "One outlier changed the whole average.",
+    "exTr": "Tek bir aykırı değer bütün ortalamayı değiştirdi."
+   },
+   {
+    "en": "average",
+    "level": "A2",
+    "tr": "ortalama",
+    "def": "the total divided by the number of values",
+    "ex": "The average order is twenty dollars.",
+    "exTr": "Ortalama sipariş yirmi dolar."
+   },
+   {
+    "en": "median",
+    "level": "B1",
+    "tr": "ortanca",
+    "def": "the middle value when data is in order",
+    "ex": "The median is safer when salaries vary a lot.",
+    "exTr": "Maaşlar çok değişkense ortanca daha güvenlidir."
+   },
+   {
+    "en": "trend",
+    "level": "B1",
+    "tr": "eğilim",
+    "def": "the general direction in which something is changing",
+    "ex": "The chart shows a clear trend.",
+    "exTr": "Grafik net bir eğilim gösteriyor."
+   },
+   {
+    "en": "dashboard",
+    "level": "B1",
+    "tr": "gösterge paneli",
+    "def": "a page that shows key numbers in one place",
+    "ex": "Managers check the dashboard every morning.",
+    "exTr": "Yöneticiler gösterge paneline her sabah bakar."
+   },
+   {
+    "en": "insight",
+    "level": "B2",
+    "tr": "içgörü",
+    "def": "a useful idea that you learn from data",
+    "ex": "This insight helped the sales team.",
+    "exTr": "Bu içgörü satış ekibine yardımcı oldu."
+   },
+   {
+    "en": "correlation",
+    "level": "B2",
+    "tr": "korelasyon, ilişki",
+    "def": "when two values tend to change together",
+    "ex": "Correlation does not prove a cause.",
+    "exTr": "Korelasyon bir nedeni kanıtlamaz."
+   },
+   {
+    "en": "sample",
+    "level": "B1",
+    "tr": "örneklem",
+    "def": "a small part taken from a larger group",
+    "ex": "The sample was too small.",
+    "exTr": "Örneklem çok küçüktü."
+   },
+   {
+    "en": "bias",
+    "level": "B2",
+    "tr": "yanlılık",
+    "def": "an error that pushes results in one direction",
+    "ex": "Asking only young users creates bias.",
+    "exTr": "Yalnızca genç kullanıcılara sormak yanlılık yaratır."
+   },
+   {
+    "en": "metric",
+    "level": "B1",
+    "tr": "ölçüt",
+    "def": "a number used to follow how well something is going",
+    "ex": "Choose one metric for each goal.",
+    "exTr": "Her hedef için bir ölçüt seç."
+   },
+   {
+    "en": "aggregate",
+    "level": "B2",
+    "tr": "toplulaştırmak",
+    "def": "to combine many values into one, such as a total",
+    "ex": "We aggregate sales by week.",
+    "exTr": "Satışları haftalık olarak toplulaştırıyoruz."
+   },
+   {
+    "en": "forecast",
+    "level": "B2",
+    "tr": "öngörü",
+    "def": "a statement about what will probably happen",
+    "ex": "The forecast for next month looks good.",
+    "exTr": "Gelecek ayın öngörüsü iyi görünüyor."
+   },
+   {
+    "en": "percentage",
+    "level": "A2",
+    "tr": "yüzde",
+    "def": "a part of a whole, out of one hundred",
+    "ex": "What percentage of users came back?",
+    "exTr": "Kullanıcıların yüzde kaçı geri döndü?"
+   },
+   {
+    "en": "chart",
+    "level": "A2",
+    "tr": "grafik",
+    "def": "a picture that shows numbers",
+    "ex": "A line chart is best for changes over time.",
+    "exTr": "Zaman içindeki değişim için en iyisi çizgi grafiktir."
+   },
+   {
+    "en": "source",
+    "level": "A2",
+    "tr": "kaynak",
+    "def": "the place that data comes from",
+    "ex": "Always write the source of your numbers.",
+    "exTr": "Sayılarının kaynağını her zaman yaz."
+   },
+   {
+    "en": "accurate",
+    "level": "B1",
+    "tr": "doğru, isabetli",
+    "def": "correct and without mistakes",
+    "ex": "The report is not accurate enough.",
+    "exTr": "Rapor yeterince isabetli değil."
+   },
+   {
+    "en": "hypothesis",
+    "level": "B2",
+    "tr": "hipotez",
+    "def": "an idea that you test with data",
+    "ex": "Our hypothesis was wrong.",
+    "exTr": "Hipotezimiz yanlıştı."
+   },
+   {
+    "en": "clean data",
+    "level": "B1",
+    "tr": "temiz veri",
+    "def": "data without errors, copies or empty fields",
+    "ex": "Good models need clean data.",
+    "exTr": "İyi modeller temiz veriye ihtiyaç duyar."
+   },
+   {
+    "en": "pattern",
+    "level": "B1",
+    "tr": "örüntü",
+    "def": "something that repeats in the data",
+    "ex": "We noticed a pattern in weekend sales.",
+    "exTr": "Hafta sonu satışlarında bir örüntü fark ettik."
+   },
+   {
+    "en": "visualize",
+    "level": "B1",
+    "tr": "görselleştirmek",
+    "def": "to show data as a picture",
+    "ex": "It helps to visualize the results.",
+    "exTr": "Sonuçları görselleştirmek işe yarar."
+   },
+   {
+    "en": "retention",
+    "level": "B2",
+    "tr": "elde tutma oranı",
+    "def": "how many users keep coming back",
+    "ex": "Retention dropped after the update.",
+    "exTr": "Güncellemeden sonra elde tutma oranı düştü."
+   },
+   {
+    "en": "stakeholder",
+    "level": "B2",
+    "tr": "paydaş",
+    "def": "a person who is affected by a project",
+    "ex": "Each stakeholder wants a different report.",
+    "exTr": "Her paydaş farklı bir rapor istiyor."
+   },
+   {
+    "en": "interpret",
+    "level": "B1",
+    "tr": "yorumlamak",
+    "def": "to explain what the results mean",
+    "ex": "It is easy to interpret this chart wrongly.",
+    "exTr": "Bu grafiği yanlış yorumlamak kolaydır."
+   }
+  ]
+ },
+ {
+  "id": "intv",
+  "name": "İş görüşmesi",
+  "description": "Kendini anlatırken kullanacağın kelimeler",
+  "words": [
+   {
+    "en": "strength",
+    "level": "B1",
+    "tr": "güçlü yön",
+    "def": "something that you are good at",
+    "ex": "My main strength is patience.",
+    "exTr": "En güçlü yönüm sabır."
+   },
+   {
+    "en": "weakness",
+    "level": "B1",
+    "tr": "zayıf yön",
+    "def": "something that you need to work on",
+    "ex": "I am working on my biggest weakness.",
+    "exTr": "En zayıf yönüm üzerinde çalışıyorum."
+   },
+   {
+    "en": "candidate",
+    "level": "B1",
+    "tr": "aday",
+    "def": "a person who is trying to get a job",
+    "ex": "The best candidate asked smart questions.",
+    "exTr": "En iyi aday akıllıca sorular sordu."
+   },
+   {
+    "en": "background",
+    "level": "B1",
+    "tr": "geçmiş, altyapı",
+    "def": "your education and past work",
+    "ex": "Tell me about your technical background.",
+    "exTr": "Bana teknik altyapından bahset."
+   },
+   {
+    "en": "motivated",
+    "level": "B1",
+    "tr": "istekli",
+    "def": "wanting to work hard and do well",
+    "ex": "We are looking for motivated students.",
+    "exTr": "İstekli öğrenciler arıyoruz."
+   },
+   {
+    "en": "teamwork",
+    "level": "A2",
+    "tr": "takım çalışması",
+    "def": "working well with other people",
+    "ex": "The project needed a lot of teamwork.",
+    "exTr": "Proje çok fazla takım çalışması gerektirdi."
+   },
+   {
+    "en": "contribute",
+    "level": "B1",
+    "tr": "katkıda bulunmak",
+    "def": "to help by adding your own work",
+    "ex": "I would like to contribute to real products.",
+    "exTr": "Gerçek ürünlere katkıda bulunmak isterim."
+   },
+   {
+    "en": "position",
+    "level": "A2",
+    "tr": "pozisyon",
+    "def": "a job in a company",
+    "ex": "Is this position still open?",
+    "exTr": "Bu pozisyon hâlâ açık mı?"
+   },
+   {
+    "en": "hire",
+    "level": "A2",
+    "tr": "işe almak",
+    "def": "to give someone a job",
+    "ex": "They hire ten interns every summer.",
+    "exTr": "Her yaz on stajyer işe alıyorlar."
+   },
+   {
+    "en": "recruiter",
+    "level": "B1",
+    "tr": "işe alım uzmanı",
+    "def": "a person who finds new workers for a company",
+    "ex": "The recruiter called me yesterday.",
+    "exTr": "İşe alım uzmanı dün beni aradı."
+   },
+   {
+    "en": "resume",
+    "level": "A2",
+    "tr": "özgeçmiş",
+    "def": "a short document about your education and work",
+    "ex": "Keep your resume on one page.",
+    "exTr": "Özgeçmişini tek sayfada tut."
+   },
+   {
+    "en": "cover letter",
+    "level": "B1",
+    "tr": "ön yazı",
+    "def": "a letter that you send with an application",
+    "ex": "Your cover letter should be short.",
+    "exTr": "Ön yazın kısa olmalı."
+   },
+   {
+    "en": "graduate",
+    "level": "A2",
+    "tr": "mezun olmak",
+    "def": "to finish university",
+    "ex": "I will graduate in June.",
+    "exTr": "Haziranda mezun olacağım."
+   },
+   {
+    "en": "remote",
+    "level": "A2",
+    "tr": "uzaktan",
+    "def": "done from a place outside the office",
+    "ex": "Is this a remote job?",
+    "exTr": "Bu uzaktan yapılan bir iş mi?"
+   },
+   {
+    "en": "goal",
+    "level": "A2",
+    "tr": "hedef",
+    "def": "something you want to reach",
+    "ex": "My goal is to become a data analyst.",
+    "exTr": "Hedefim veri analisti olmak."
+   },
+   {
+    "en": "expectation",
+    "level": "B1",
+    "tr": "beklenti",
+    "def": "what you think will or should happen",
+    "ex": "What is your main expectation from this internship?",
+    "exTr": "Bu stajdan temel beklentin ne?"
+   },
+   {
+    "en": "communicate",
+    "level": "B1",
+    "tr": "iletişim kurmak",
+    "def": "to share ideas clearly with others",
+    "ex": "Engineers must communicate clearly.",
+    "exTr": "Mühendisler açık iletişim kurmalıdır."
+   },
+   {
+    "en": "adapt",
+    "level": "B2",
+    "tr": "uyum sağlamak",
+    "def": "to change so that you fit a new situation",
+    "ex": "I adapt quickly to new tools.",
+    "exTr": "Yeni araçlara çabuk uyum sağlarım."
+   },
+   {
+    "en": "initiative",
+    "level": "B2",
+    "tr": "inisiyatif",
+    "def": "acting without waiting to be told",
+    "ex": "She took the initiative and wrote the tests.",
+    "exTr": "İnisiyatif aldı ve testleri yazdı."
+   },
+   {
+    "en": "curious",
+    "level": "B1",
+    "tr": "meraklı",
+    "def": "wanting to learn how things work",
+    "ex": "I am curious about how systems fail.",
+    "exTr": "Sistemlerin nasıl çöktüğünü merak ederim."
+   },
+   {
+    "en": "confident",
+    "level": "B1",
+    "tr": "kendinden emin",
+    "def": "sure about what you can do",
+    "ex": "Speak slowly to sound confident.",
+    "exTr": "Kendinden emin görünmek için yavaş konuş."
+   },
+   {
+    "en": "handle",
+    "level": "B1",
+    "tr": "üstesinden gelmek, yönetmek",
+    "def": "to deal with a situation",
+    "ex": "How do you handle stress?",
+    "exTr": "Stresle nasıl başa çıkarsın?"
+   },
+   {
+    "en": "accomplishment",
+    "level": "B2",
+    "tr": "başarı",
+    "def": "something good that you finished with effort",
+    "ex": "What accomplishment are you proud of?",
+    "exTr": "Hangi başarınla gurur duyuyorsun?"
+   },
+   {
+    "en": "career",
+    "level": "A2",
+    "tr": "kariyer",
+    "def": "the jobs a person does over the years",
+    "ex": "I want to start my career in software.",
+    "exTr": "Kariyerime yazılımda başlamak istiyorum."
+   },
+   {
+    "en": "follow up",
+    "level": "B2",
+    "tr": "takip etmek, dönüş yapmak",
+    "def": "to contact someone again after a meeting",
+    "ex": "I will follow up with an email.",
+    "exTr": "Bir e-postayla dönüş yapacağım."
+   }
+  ]
+ },
+ {
+  "id": "meet",
+  "name": "Toplantı ve e-posta",
+  "description": "İş yerinde her gün kullanacağın ifadeler",
+  "words": [
+   {
+    "en": "agenda",
+    "level": "B1",
+    "tr": "gündem",
+    "def": "a list of things to talk about in a meeting",
+    "ex": "The agenda has three items.",
+    "exTr": "Gündemde üç madde var."
+   },
+   {
+    "en": "minutes",
+    "level": "B2",
+    "tr": "toplantı tutanağı",
+    "def": "written notes of what was said in a meeting",
+    "ex": "I will send the minutes tonight.",
+    "exTr": "Tutanağı bu akşam göndereceğim."
+   },
+   {
+    "en": "attend",
+    "level": "B1",
+    "tr": "katılmak",
+    "def": "to go to a meeting or an event",
+    "ex": "Ten people will attend the meeting.",
+    "exTr": "Toplantıya on kişi katılacak."
+   },
+   {
+    "en": "postpone",
+    "level": "B1",
+    "tr": "ertelemek",
+    "def": "to move something to a later time",
+    "ex": "We had to postpone the call.",
+    "exTr": "Görüşmeyi ertelemek zorunda kaldık."
+   },
+   {
+    "en": "cancel",
+    "level": "A2",
+    "tr": "iptal etmek",
+    "def": "to decide that something will not happen",
+    "ex": "Please cancel my booking.",
+    "exTr": "Lütfen rezervasyonumu iptal et."
+   },
+   {
+    "en": "reminder",
+    "level": "B1",
+    "tr": "hatırlatma",
+    "def": "a message that helps you remember something",
+    "ex": "I set a reminder for noon.",
+    "exTr": "Öğlen için bir hatırlatma kurdum."
+   },
+   {
+    "en": "attachment",
+    "level": "B1",
+    "tr": "ek dosya",
+    "def": "a file sent together with an email",
+    "ex": "Please open the attachment.",
+    "exTr": "Lütfen ek dosyayı aç."
+   },
+   {
+    "en": "reply",
+    "level": "A2",
+    "tr": "yanıtlamak",
+    "def": "to answer a message",
+    "ex": "I will reply this afternoon.",
+    "exTr": "Bu öğleden sonra yanıtlayacağım."
+   },
+   {
+    "en": "forward",
+    "level": "B1",
+    "tr": "iletmek",
+    "def": "to send a message on to another person",
+    "ex": "Could you forward that email to me?",
+    "exTr": "O e-postayı bana iletir misin?"
+   },
+   {
+    "en": "regarding",
+    "level": "B2",
+    "tr": "ilgili olarak",
+    "def": "about a certain subject",
+    "ex": "I am writing regarding the internship.",
+    "exTr": "Stajla ilgili olarak yazıyorum."
+   },
+   {
+    "en": "available",
+    "level": "A2",
+    "tr": "müsait",
+    "def": "free to meet or to be used",
+    "ex": "Are you available on Tuesday?",
+    "exTr": "Salı günü müsait misin?"
+   },
+   {
+    "en": "confirm",
+    "level": "B1",
+    "tr": "teyit etmek",
+    "def": "to say that something is certain",
+    "ex": "Please confirm the time.",
+    "exTr": "Lütfen saati teyit et."
+   },
+   {
+    "en": "suggest",
+    "level": "B1",
+    "tr": "önermek",
+    "def": "to offer an idea",
+    "ex": "I suggest a short break.",
+    "exTr": "Kısa bir ara öneriyorum."
+   },
+   {
+    "en": "summary",
+    "level": "B1",
+    "tr": "özet",
+    "def": "a short text with the main points",
+    "ex": "Write a summary of the call.",
+    "exTr": "Görüşmenin özetini yaz."
+   },
+   {
+    "en": "action item",
+    "level": "B2",
+    "tr": "yapılacak iş",
+    "def": "a task that someone must do after a meeting",
+    "ex": "Each action item has an owner.",
+    "exTr": "Yapılacak her işin bir sorumlusu var."
+   },
+   {
+    "en": "brief",
+    "level": "B1",
+    "tr": "kısa",
+    "def": "lasting a short time or using few words",
+    "ex": "Keep your answer brief.",
+    "exTr": "Cevabını kısa tut."
+   },
+   {
+    "en": "interrupt",
+    "level": "B1",
+    "tr": "sözünü kesmek",
+    "def": "to stop someone while they are speaking",
+    "ex": "Sorry to interrupt you.",
+    "exTr": "Sözünü kestiğim için üzgünüm."
+   },
+   {
+    "en": "mute",
+    "level": "B1",
+    "tr": "sesini kapatmak",
+    "def": "to turn off the sound",
+    "ex": "Please mute your microphone.",
+    "exTr": "Lütfen mikrofonunun sesini kapat."
+   },
+   {
+    "en": "share your screen",
+    "level": "B1",
+    "tr": "ekranını paylaşmak",
+    "def": "to show others what is on your computer",
+    "ex": "Can you share your screen?",
+    "exTr": "Ekranını paylaşabilir misin?"
+   },
+   {
+    "en": "sincerely",
+    "level": "B2",
+    "tr": "saygılarımla",
+    "def": "a polite word at the end of a formal letter",
+    "ex": "He ended the letter with the word sincerely.",
+    "exTr": "Mektubu \"saygılarımla\" sözcüğüyle bitirdi."
+   },
+   {
+    "en": "urgent",
+    "level": "B1",
+    "tr": "acil",
+    "def": "needing attention at once",
+    "ex": "This request is urgent.",
+    "exTr": "Bu istek acil."
+   },
+   {
+    "en": "look forward to",
+    "level": "B1",
+    "tr": "dört gözle beklemek",
+    "def": "to be happy about something in the future",
+    "ex": "I look forward to your answer.",
+    "exTr": "Cevabını dört gözle bekliyorum."
+   },
+   {
+    "en": "participant",
+    "level": "B1",
+    "tr": "katılımcı",
+    "def": "a person who takes part in something",
+    "ex": "Every participant got the link.",
+    "exTr": "Her katılımcı bağlantıyı aldı."
+   },
+   {
+    "en": "time zone",
+    "level": "B1",
+    "tr": "saat dilimi",
+    "def": "an area where all clocks show the same hour",
+    "ex": "My manager is in another time zone.",
+    "exTr": "Yöneticim başka bir saat diliminde."
+   },
+   {
+    "en": "agree on",
+    "level": "B1",
+    "tr": "üzerinde anlaşmak",
+    "def": "to have the same decision about something",
+    "ex": "Let's agree on a date.",
+    "exTr": "Bir tarih üzerinde anlaşalım."
+   }
+  ]
+ },
+ {
+  "id": "verbs",
+  "name": "İşte phrasal verb'ler",
+  "description": "Ekiplerin konuşurken en çok kullandığı fiiller",
+  "words": [
+   {
+    "en": "set up",
+    "level": "B1",
+    "tr": "kurmak, ayarlamak",
+    "def": "to make something ready for use",
+    "ex": "I set up the new laptop.",
+    "exTr": "Yeni bilgisayarı kurdum."
+   },
+   {
+    "en": "figure out",
+    "level": "B1",
+    "tr": "çözmek, anlamak",
+    "def": "to find the answer by thinking",
+    "ex": "We need to figure out the reason.",
+    "exTr": "Nedenini çözmemiz gerek."
+   },
+   {
+    "en": "carry out",
+    "level": "B2",
+    "tr": "yürütmek, gerçekleştirmek",
+    "def": "to do a planned task",
+    "ex": "They carry out tests every night.",
+    "exTr": "Her gece test yaparlar."
+   },
+   {
+    "en": "break down",
+    "level": "B1",
+    "tr": "bozulmak, parçalara ayırmak",
+    "def": "to stop working, or to split into parts",
+    "ex": "Let's break down the task into steps.",
+    "exTr": "Görevi adımlara ayıralım."
+   },
+   {
+    "en": "roll back",
+    "level": "B2",
+    "tr": "önceki sürüme dönmek",
+    "def": "to return to the earlier version",
+    "ex": "We had to roll back the update.",
+    "exTr": "Güncellemeden geri dönmek zorunda kaldık."
+   },
+   {
+    "en": "look into",
+    "level": "B1",
+    "tr": "araştırmak",
+    "def": "to try to find out about a problem",
+    "ex": "I will look into it today.",
+    "exTr": "Bugün araştıracağım."
+   },
+   {
+    "en": "point out",
+    "level": "B1",
+    "tr": "dikkat çekmek, belirtmek",
+    "def": "to tell someone about a fact they missed",
+    "ex": "Let me point out one problem.",
+    "exTr": "Bir soruna dikkat çekeyim."
+   },
+   {
+    "en": "take over",
+    "level": "B2",
+    "tr": "devralmak",
+    "def": "to start doing a job in place of someone",
+    "ex": "Can you take over this ticket?",
+    "exTr": "Bu işi devralabilir misin?"
+   },
+   {
+    "en": "run into",
+    "level": "B1",
+    "tr": "(sorunla) karşılaşmak",
+    "def": "to meet a problem by chance",
+    "ex": "You may run into an error here.",
+    "exTr": "Burada bir hatayla karşılaşabilirsin."
+   },
+   {
+    "en": "come up with",
+    "level": "B1",
+    "tr": "(fikir) bulmak",
+    "def": "to think of an idea",
+    "ex": "She will come up with a better plan.",
+    "exTr": "Daha iyi bir plan bulacaktır."
+   },
+   {
+    "en": "catch up",
+    "level": "B1",
+    "tr": "arayı kapatmak",
+    "def": "to reach the same level as others",
+    "ex": "I need a day to catch up.",
+    "exTr": "Arayı kapatmak için bir güne ihtiyacım var."
+   },
+   {
+    "en": "hand over",
+    "level": "B2",
+    "tr": "teslim etmek, devretmek",
+    "def": "to give work or a thing to someone else",
+    "ex": "I will hand over my notes on Friday.",
+    "exTr": "Notlarımı cuma günü devredeceğim."
+   },
+   {
+    "en": "put off",
+    "level": "B1",
+    "tr": "ertelemek, geciktirmek",
+    "def": "to do something later than planned",
+    "ex": "Don't put off the hard part.",
+    "exTr": "Zor kısmı geciktirme."
+   },
+   {
+    "en": "sign up",
+    "level": "A2",
+    "tr": "kaydolmak",
+    "def": "to join by giving your details",
+    "ex": "You can sign up for free.",
+    "exTr": "Ücretsiz kaydolabilirsin."
+   },
+   {
+    "en": "log in",
+    "level": "A2",
+    "tr": "giriş yapmak",
+    "def": "to enter a system with your account",
+    "ex": "I can't log in to the server.",
+    "exTr": "Sunucuya giriş yapamıyorum."
+   },
+   {
+    "en": "speed up",
+    "level": "B1",
+    "tr": "hızlandırmak",
+    "def": "to make something faster",
+    "ex": "This change will speed up the page.",
+    "exTr": "Bu değişiklik sayfayı hızlandıracak."
+   },
+   {
+    "en": "turn out",
+    "level": "B2",
+    "tr": "ortaya çıkmak, sonuçlanmak",
+    "def": "to be found to be true in the end",
+    "ex": "It may turn out to be a small bug.",
+    "exTr": "Küçük bir hata olduğu ortaya çıkabilir."
+   },
+   {
+    "en": "keep up with",
+    "level": "B2",
+    "tr": "ayak uydurmak",
+    "def": "to move at the same speed as something",
+    "ex": "It is hard to keep up with new tools.",
+    "exTr": "Yeni araçlara ayak uydurmak zor."
+   },
+   {
+    "en": "go over",
+    "level": "B1",
+    "tr": "üzerinden geçmek",
+    "def": "to check or read something carefully",
+    "ex": "Let's go over the list again.",
+    "exTr": "Listenin üzerinden yeniden geçelim."
+   },
+   {
+    "en": "get rid of",
+    "level": "B1",
+    "tr": "kurtulmak",
+    "def": "to throw away or remove",
+    "ex": "We should get rid of the old code.",
+    "exTr": "Eski koddan kurtulmalıyız."
+   },
+   {
+    "en": "wrap up",
+    "level": "B2",
+    "tr": "toparlayıp bitirmek",
+    "def": "to finish something such as a meeting",
+    "ex": "Let's wrap up in five minutes.",
+    "exTr": "Beş dakikaya toparlayalım."
+   },
+   {
+    "en": "narrow down",
+    "level": "B2",
+    "tr": "daraltmak",
+    "def": "to make a list or a search smaller",
+    "ex": "Logs help us narrow down the cause.",
+    "exTr": "Günlükler nedeni daraltmamıza yardım eder."
+   },
+   {
+    "en": "phase out",
+    "level": "C1",
+    "tr": "aşamalı olarak kaldırmak",
+    "def": "to stop using something step by step",
+    "ex": "We will phase out the old API.",
+    "exTr": "Eski API'yi aşamalı olarak kaldıracağız."
+   },
+   {
+    "en": "double-check",
+    "level": "B1",
+    "tr": "ikinci kez kontrol etmek",
+    "def": "to look at something again to be sure",
+    "ex": "Please double-check the numbers.",
+    "exTr": "Lütfen sayıları ikinci kez kontrol et."
+   },
+   {
+    "en": "reach out",
+    "level": "B2",
+    "tr": "iletişime geçmek",
+    "def": "to contact someone, often for help",
+    "ex": "Feel free to reach out to me.",
+    "exTr": "Benimle iletişime geçmekten çekinme."
+   }
+  ]
+ }
+]

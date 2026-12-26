@@ -1,0 +1,6 @@
+A1-C1 derslerindeki kelimelerin örnek cümlelerinin bir bölümü Tatoeba'dan
+(https://tatoeba.org) alınmıştır. Cümleler Creative Commons Attribution 2.0 France
+(CC BY 2.0 FR, https://creativecommons.org/licenses/by/2.0/fr/) lisansıyla dağıtılır.
+Cümleler, "Turkish-Sentence-With-English-Translate" adlı açık veri setinden
+(https://github.com/Sh4hYan/711133-Turkish-Sentence-With-English-Translate) seçildi;
+bazı yazımlar Amerikan İngilizcesine çevrildi ve noktalama düzeltildi.
