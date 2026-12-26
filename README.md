@@ -1,4 +1,38 @@
-# Parla
+# Parla: AI English Interview Coach
+
+**English** | [Türkçe](#türkçe)
+
+Parla is a mobile app that helps Turkish-speaking computer engineering students prepare for internship interviews in English. It combines English lessons, technical study topics and mock interviews in one place. It is built with Flutter and targets Android and iOS from a single codebase.
+
+## Features
+
+- **Career roadmaps:** Nine tracks, including Backend, Frontend, Mobile, Data, DevOps, AI and Cyber Security. Each has three levels, and every level ends with a track-specific interview.
+- **Mock interviews:** Questions in English or Turkish, answered by typing or speaking, with a score and a list of missed points at the end.
+- **Stella, the AI tutor:** An animated character who chats, asks interview questions and corrects mistakes with explanations in Turkish. Her lips move to match the sentence being read.
+- **English lessons:** 100 units from A1 to C1, covering 5,000 words, grammar, listening and speaking, with a timed exam at the end of each level.
+- **Spaced repetition:** Word reviews are scheduled with the SM-2 algorithm.
+- **Works without an API key:** Chat falls back to scripted scenarios and answers are checked by keyword. Adding a Gemini API key enables live conversation and AI feedback.
+
+## Tech stack
+
+Flutter, Dart, Gemini API, speech recognition and text-to-speech. Progress is stored on the device.
+
+## Getting started
+
+Requires Flutter 3.47 or later, and Android Studio or a connected phone.
+
+```bash
+dart run tool/kurulum.dart   # first time only: creates the android and ios folders
+flutter run
+```
+
+Run the logic tests with `flutter test`. To enable live AI chat, paste a Gemini API key from aistudio.google.com into the chatbot section of the in-app settings.
+
+Third-party licenses are listed in the `NOTICE` files and in `assets/fonts/`.
+
+---
+
+# Türkçe
 
 Bilgisayar mühendisliği öğrencilerini İngilizce staj görüşmelerine hazırlayan mobil uygulama. Flutter ile yazıldı, tek kodla Android ve iOS'u hedefler.
 
